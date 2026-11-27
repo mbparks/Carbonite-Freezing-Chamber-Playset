@@ -1,0 +1,788 @@
+{
+  "items": [
+    {
+      "name": "30_x_dual_rod_endstand",
+      "instance": 0,
+      "stl": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "source_placement": {
+        "xyz": [
+          -160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -160,
+        -78,
+        6
+      ],
+      "xyz": [
+        -195,
+        -78,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -35,
+        0,
+        -10
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        468.13234090805054,
+        824.7172832489014
+      ],
+      "origin_anchor": [
+        601.9824028015137,
+        817.1072483062744
+      ],
+      "bbox": [
+        375.28724670410156,
+        645.8294868469238,
+        560.9775424003601,
+        1003.6051273345947
+      ]
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "instance": 1,
+      "stl": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "source_placement": {
+        "xyz": [
+          160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        160,
+        -78,
+        6
+      ],
+      "xyz": [
+        195,
+        -78,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        35,
+        0,
+        -10
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1959.6038818359375,
+        1119.2426681518555
+      ],
+      "origin_anchor": [
+        1825.7537841796875,
+        1058.769130706787
+      ],
+      "bbox": [
+        1866.758680343628,
+        940.3548717498779,
+        2052.4489402770996,
+        1298.1305122375488
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 0,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -62,
+        39
+      ],
+      "xyz": [
+        0,
+        -62,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1235.9639167785645,
+        974.2630004882812
+      ],
+      "origin_anchor": [
+        1235.9639167785645,
+        872.1376419067383
+      ],
+      "bbox": [
+        1164.4711017608643,
+        917.780351638794,
+        1307.456874847412,
+        1030.7456016540527
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 1,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -62,
+        61
+      ],
+      "xyz": [
+        0,
+        -62,
+        101
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1235.9639167785645,
+        698.5245704650879
+      ],
+      "origin_anchor": [
+        1235.9639167785645,
+        834.6916675567627
+      ],
+      "bbox": [
+        1164.4711017608643,
+        642.0418739318848,
+        1307.456874847412,
+        755.0071716308594
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 2,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -94,
+        39
+      ],
+      "xyz": [
+        0,
+        -94,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1191.772198677063,
+        1041.1847114562988
+      ],
+      "origin_anchor": [
+        1191.772198677063,
+        939.0594005584717
+      ],
+      "bbox": [
+        1120.279312133789,
+        984.7020626068115,
+        1263.265085220337,
+        1097.6673603057861
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 3,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -94,
+        61
+      ],
+      "xyz": [
+        0,
+        -94,
+        101
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1191.772198677063,
+        765.4462814331055
+      ],
+      "origin_anchor": [
+        1191.772198677063,
+        901.6134262084961
+      ],
+      "bbox": [
+        1120.279312133789,
+        708.9635848999023,
+        1263.265085220337,
+        821.928882598877
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 4,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -62,
+        39
+      ],
+      "xyz": [
+        110,
+        -62,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1656.6354274749756,
+        1057.3342323303223
+      ],
+      "origin_anchor": [
+        1656.6354274749756,
+        955.2089214324951
+      ],
+      "bbox": [
+        1585.142469406128,
+        1000.851583480835,
+        1728.1283855438232,
+        1113.8168811798096
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 5,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -62,
+        61
+      ],
+      "xyz": [
+        110,
+        -62,
+        101
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1656.6354274749756,
+        781.5958023071289
+      ],
+      "origin_anchor": [
+        1656.6354274749756,
+        917.7629470825195
+      ],
+      "bbox": [
+        1585.142469406128,
+        725.1131057739258,
+        1728.1283855438232,
+        838.0784511566162
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 6,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -94,
+        39
+      ],
+      "xyz": [
+        110,
+        -94,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1612.4436378479004,
+        1124.2559909820557
+      ],
+      "origin_anchor": [
+        1612.4436378479004,
+        1022.1306324005127
+      ],
+      "bbox": [
+        1540.9508228302002,
+        1067.7733421325684,
+        1683.936595916748,
+        1180.738639831543
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 7,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -94,
+        61
+      ],
+      "xyz": [
+        110,
+        -94,
+        101
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1612.4436378479004,
+        848.5175609588623
+      ],
+      "origin_anchor": [
+        1612.4436378479004,
+        984.6847057342529
+      ],
+      "bbox": [
+        1540.9508228302002,
+        792.034912109375,
+        1683.936595916748,
+        905.0001621246338
+      ]
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "instance": 0,
+      "stl": "fabrication/stl/32_two_station_shuttle.stl",
+      "source_placement": {
+        "xyz": [
+          55,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        55,
+        0,
+        0
+      ],
+      "xyz": [
+        55,
+        0,
+        115
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        115
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1470.536184310913,
+        431.0235023498535
+      ],
+      "origin_anchor": [
+        1470.536184310913,
+        822.5039958953857
+      ],
+      "bbox": [
+        964.8965120315552,
+        127.99930572509766,
+        1976.1757850646973,
+        734.0476989746094
+      ]
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "instance": 0,
+      "stl": "fabrication/stl/33_belt_clamp_cap.stl",
+      "source_placement": {
+        "xyz": [
+          50.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        50.5,
+        -132.33,
+        47
+      ],
+      "xyz": [
+        50.5,
+        -177.33,
+        162
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -45,
+        115
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1267.0586585998535,
+        721.6148376464844
+      ],
+      "origin_anchor": [
+        1329.203224182129,
+        1018.986701965332
+      ],
+      "bbox": [
+        1226.053762435913,
+        675.8384704589844,
+        1308.0634117126465,
+        767.3912048339844
+      ]
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "instance": 1,
+      "stl": "fabrication/stl/33_belt_clamp_cap.stl",
+      "source_placement": {
+        "xyz": [
+          82.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        82.5,
+        -132.33,
+        47
+      ],
+      "xyz": [
+        82.5,
+        -177.33,
+        162
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -45,
+        115
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1389.4357681274414,
+        745.7810401916504
+      ],
+      "origin_anchor": [
+        1451.5803337097168,
+        1043.152904510498
+      ],
+      "bbox": [
+        1348.430871963501,
+        700.0046730041504,
+        1430.4405212402344,
+        791.5574073791504
+      ]
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "instance": 0,
+      "stl": "fabrication/stl/34_x_motor_cradle.stl",
+      "source_placement": {
+        "xyz": [
+          -108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -108,
+        -138,
+        6
+      ],
+      "xyz": [
+        -153,
+        -163,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -25,
+        -30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        516.408634185791,
+        1118.4758186340332
+      ],
+      "origin_anchor": [
+        723.0262756347656,
+        998.0515956878662
+      ],
+      "bbox": [
+        347.55048751831055,
+        964.1375541687012,
+        685.2668523788452,
+        1272.8140354156494
+      ]
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "instance": 0,
+      "stl": "fabrication/stl/35_x_idler_pedestal.stl",
+      "source_placement": {
+        "xyz": [
+          108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        108,
+        -138,
+        6
+      ],
+      "xyz": [
+        153,
+        -163,
+        -19
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        -25,
+        -25
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        1681.5994262695312,
+        1338.475227355957
+      ],
+      "origin_anchor": [
+        1544.0314292907715,
+        1167.1044826507568
+      ],
+      "bbox": [
+        1577.493953704834,
+        1204.95126247406,
+        1785.705041885376,
+        1471.999204158783
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

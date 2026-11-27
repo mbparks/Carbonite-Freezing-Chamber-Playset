@@ -1,0 +1,1825 @@
+{
+  "revision": "R2",
+  "status": "pass",
+  "method": "Actual STL hashes, image presence, image dimensions, nonempty-content and unclipped-content bounds; final PDF visual review separate.",
+  "part_count": 75,
+  "expected_part_count": 75,
+  "image_count": 150,
+  "missing": [],
+  "extra": [],
+  "geometry_modifications": "none",
+  "renderer_source_sha256": "0a695f3383658c32abe057468d36ec7e0048790f6991c200427076562e3e5bd2",
+  "parts_json_sha256": "96136ad6212de453296068a454c3cb3fe68e97284b66448cff6549bbee64e30d",
+  "checks": [
+    {
+      "name": "01_wall_front_back",
+      "view": "iso",
+      "content_bbox_px": [
+        467,
+        72,
+        920,
+        924
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "01_wall_front_back",
+      "view": "detail",
+      "content_bbox_px": [
+        271,
+        54,
+        729,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "01_wall_sides",
+      "view": "iso",
+      "content_bbox_px": [
+        494,
+        72,
+        893,
+        924
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "01_wall_sides",
+      "view": "detail",
+      "content_bbox_px": [
+        304,
+        54,
+        696,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "01_wall_corners",
+      "view": "iso",
+      "content_bbox_px": [
+        565,
+        72,
+        821,
+        924
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "01_wall_corners",
+      "view": "detail",
+      "content_bbox_px": [
+        384,
+        54,
+        616,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        75,
+        1299,
+        925
+      ],
+      "edge_margin_px": 75,
+      "status": "pass"
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "view": "detail",
+      "content_bbox_px": [
+        221,
+        54,
+        779,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "11_thrust_stool",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        108,
+        1299,
+        892
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "11_thrust_stool",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        155,
+        1299,
+        845
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "view": "iso",
+      "content_bbox_px": [
+        593,
+        72,
+        807,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "view": "detail",
+      "content_bbox_px": [
+        447,
+        54,
+        553,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "view": "iso",
+      "content_bbox_px": [
+        525,
+        72,
+        875,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "view": "detail",
+      "content_bbox_px": [
+        362,
+        54,
+        638,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "15_z_motor_mount",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        212,
+        1299,
+        788
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "15_z_motor_mount",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        191,
+        928,
+        559
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "view": "iso",
+      "content_bbox_px": [
+        128,
+        206,
+        1299,
+        784
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        279,
+        928,
+        471
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "view": "iso",
+      "content_bbox_px": [
+        158,
+        72,
+        1242,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "view": "detail",
+      "content_bbox_px": [
+        259,
+        54,
+        741,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "18_lift_yoke",
+      "view": "iso",
+      "content_bbox_px": [
+        212,
+        129,
+        1299,
+        745
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "18_lift_yoke",
+      "view": "detail",
+      "content_bbox_px": [
+        281,
+        54,
+        719,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        151,
+        1299,
+        849
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        54,
+        928,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "20_pickup_dowel",
+      "view": "iso",
+      "content_bbox_px": [
+        494,
+        112,
+        906,
+        887
+      ],
+      "edge_margin_px": 112,
+      "status": "pass"
+    },
+    {
+      "name": "20_pickup_dowel",
+      "view": "detail",
+      "content_bbox_px": [
+        299,
+        54,
+        701,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "21_manual_parking_bar",
+      "view": "iso",
+      "content_bbox_px": [
+        577,
+        75,
+        823,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "21_manual_parking_bar",
+      "view": "detail",
+      "content_bbox_px": [
+        410,
+        54,
+        590,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "view": "iso",
+      "content_bbox_px": [
+        396,
+        123,
+        1004,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "view": "detail",
+      "content_bbox_px": [
+        386,
+        54,
+        614,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "view": "iso",
+      "content_bbox_px": [
+        125,
+        72,
+        1275,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "view": "detail",
+      "content_bbox_px": [
+        154,
+        54,
+        846,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "view": "iso",
+      "content_bbox_px": [
+        163,
+        163,
+        1299,
+        759
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "view": "detail",
+      "content_bbox_px": [
+        125,
+        54,
+        875,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        127,
+        1299,
+        873
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "view": "iso",
+      "content_bbox_px": [
+        303,
+        72,
+        1167,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        65,
+        928,
+        685
+      ],
+      "edge_margin_px": 65,
+      "status": "pass"
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "view": "iso",
+      "content_bbox_px": [
+        341,
+        143,
+        1059,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "40_han_figure_tray",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        169,
+        1299,
+        803
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "40_han_figure_tray",
+      "view": "detail",
+      "content_bbox_px": [
+        135,
+        54,
+        865,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "41_carbonite_tray",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        206,
+        1299,
+        840
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "41_carbonite_tray",
+      "view": "detail",
+      "content_bbox_px": [
+        135,
+        54,
+        865,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "42_figure_back_support",
+      "view": "iso",
+      "content_bbox_px": [
+        511,
+        88,
+        889,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "42_figure_back_support",
+      "view": "detail",
+      "content_bbox_px": [
+        350,
+        54,
+        650,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "00_dock_fit_coupon",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        184,
+        1299,
+        816
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "00_dock_fit_coupon",
+      "view": "detail",
+      "content_bbox_px": [
+        152,
+        54,
+        848,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "00_bearing_fit_coupon",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        211,
+        1299,
+        789
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "00_bearing_fit_coupon",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        270,
+        928,
+        480
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "02_joint_strap",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        202,
+        1299,
+        797
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "02_joint_strap",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        243,
+        928,
+        507
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "03_m3_angle_bracket",
+      "view": "iso",
+      "content_bbox_px": [
+        293,
+        72,
+        1107,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "03_m3_angle_bracket",
+      "view": "detail",
+      "content_bbox_px": [
+        125,
+        54,
+        875,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        207,
+        1299,
+        793
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        97,
+        928,
+        653
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "51_electronics_standoff",
+      "view": "iso",
+      "content_bbox_px": [
+        355,
+        72,
+        1045,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "51_electronics_standoff",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "52_adjustable_switch_bracket",
+      "view": "iso",
+      "content_bbox_px": [
+        276,
+        72,
+        1125,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "52_adjustable_switch_bracket",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        80,
+        928,
+        670
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "53_limit_switch_striker",
+      "view": "iso",
+      "content_bbox_px": [
+        351,
+        206,
+        1049,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "53_limit_switch_striker",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        141,
+        928,
+        609
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "54_wire_clip",
+      "view": "iso",
+      "content_bbox_px": [
+        212,
+        101,
+        1188,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "54_wire_clip",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        141,
+        928,
+        609
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "view": "iso",
+      "content_bbox_px": [
+        591,
+        99,
+        809,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        194,
+        1299,
+        806
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "view": "detail",
+      "content_bbox_px": [
+        155,
+        54,
+        845,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "view": "iso",
+      "content_bbox_px": [
+        290,
+        153,
+        1110,
+        846
+      ],
+      "edge_margin_px": 153,
+      "status": "pass"
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_NE",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        194,
+        1158,
+        806
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_NE",
+      "view": "detail",
+      "content_bbox_px": [
+        141,
+        54,
+        859,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_NE",
+      "view": "iso",
+      "content_bbox_px": [
+        262,
+        190,
+        1138,
+        810
+      ],
+      "edge_margin_px": 190,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_NE",
+      "view": "detail",
+      "content_bbox_px": [
+        207,
+        102,
+        793,
+        648
+      ],
+      "edge_margin_px": 102,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_NE",
+      "view": "iso",
+      "content_bbox_px": [
+        344,
+        207,
+        956,
+        816
+      ],
+      "edge_margin_px": 184,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_NE",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_NW",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        264,
+        1299,
+        806
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_NW",
+      "view": "detail",
+      "content_bbox_px": [
+        141,
+        54,
+        859,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_NW",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        270,
+        1299,
+        730
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_NW",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        184,
+        928,
+        565
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_NW",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        358,
+        1299,
+        695
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_NW",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_SW",
+      "view": "iso",
+      "content_bbox_px": [
+        242,
+        194,
+        1299,
+        807
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_SW",
+      "view": "detail",
+      "content_bbox_px": [
+        141,
+        54,
+        859,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_SW",
+      "view": "iso",
+      "content_bbox_px": [
+        261,
+        190,
+        1139,
+        810
+      ],
+      "edge_margin_px": 190,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_SW",
+      "view": "detail",
+      "content_bbox_px": [
+        207,
+        102,
+        793,
+        648
+      ],
+      "edge_margin_px": 102,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_SW",
+      "view": "iso",
+      "content_bbox_px": [
+        444,
+        213,
+        1056,
+        816
+      ],
+      "edge_margin_px": 184,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_SW",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_SE",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        194,
+        1299,
+        736
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "04_base_SE",
+      "view": "detail",
+      "content_bbox_px": [
+        141,
+        54,
+        859,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_SE",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        270,
+        1299,
+        730
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "05_deck_SE",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        185,
+        928,
+        565
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_SE",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        317,
+        1299,
+        645
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "07_grille_diffuser_SE",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "08_circular_pit_collar_right",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        150,
+        1060,
+        731
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "08_circular_pit_collar_right",
+      "view": "detail",
+      "content_bbox_px": [
+        339,
+        54,
+        661,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "08_circular_pit_collar_left",
+      "view": "iso",
+      "content_bbox_px": [
+        340,
+        269,
+        1299,
+        850
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "08_circular_pit_collar_left",
+      "view": "detail",
+      "content_bbox_px": [
+        339,
+        54,
+        661,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "06_led_window_cup",
+      "view": "iso",
+      "content_bbox_px": [
+        174,
+        72,
+        1226,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "06_led_window_cup",
+      "view": "detail",
+      "content_bbox_px": [
+        277,
+        54,
+        723,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "view": "iso",
+      "content_bbox_px": [
+        523,
+        81,
+        859,
+        912
+      ],
+      "edge_margin_px": 81,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "view": "detail",
+      "content_bbox_px": [
+        354,
+        54,
+        646,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "view": "iso",
+      "content_bbox_px": [
+        515,
+        106,
+        957,
+        894
+      ],
+      "edge_margin_px": 106,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        278,
+        1299,
+        689
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "view": "iso",
+      "content_bbox_px": [
+        443,
+        106,
+        885,
+        894
+      ],
+      "edge_margin_px": 106,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        329,
+        1299,
+        723
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        127,
+        1299,
+        873
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "view": "detail",
+      "content_bbox_px": [
+        303,
+        54,
+        697,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "view": "iso",
+      "content_bbox_px": [
+        272,
+        245,
+        1128,
+        755
+      ],
+      "edge_margin_px": 245,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "view": "iso",
+      "content_bbox_px": [
+        472,
+        117,
+        928,
+        883
+      ],
+      "edge_margin_px": 117,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "view": "detail",
+      "content_bbox_px": [
+        264,
+        54,
+        736,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "view": "iso",
+      "content_bbox_px": [
+        408,
+        80,
+        992,
+        829
+      ],
+      "edge_margin_px": 80,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "view": "detail",
+      "content_bbox_px": [
+        205,
+        54,
+        795,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "view": "iso",
+      "content_bbox_px": [
+        602,
+        91,
+        798,
+        909
+      ],
+      "edge_margin_px": 91,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        236,
+        1299,
+        764
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        310,
+        928,
+        440
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        236,
+        1299,
+        764
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        310,
+        928,
+        440
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "view": "iso",
+      "content_bbox_px": [
+        492,
+        89,
+        908,
+        891
+      ],
+      "edge_margin_px": 89,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "view": "detail",
+      "content_bbox_px": [
+        302,
+        54,
+        698,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "view": "iso",
+      "content_bbox_px": [
+        286,
+        72,
+        1115,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "view": "detail",
+      "content_bbox_px": [
+        189,
+        54,
+        811,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        252,
+        1299,
+        748
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        320,
+        928,
+        430
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        164,
+        1299,
+        836
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        241,
+        928,
+        509
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        262,
+        1299,
+        738
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        345,
+        928,
+        405
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        184,
+        1299,
+        815
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        217,
+        928,
+        533
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "view": "iso",
+      "content_bbox_px": [
+        117,
+        144,
+        1283,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "view": "detail",
+      "content_bbox_px": [
+        339,
+        54,
+        661,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "view": "iso",
+      "content_bbox_px": [
+        101,
+        136,
+        1299,
+        864
+      ],
+      "edge_margin_px": 101,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "view": "detail",
+      "content_bbox_px": [
+        179,
+        54,
+        821,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "view": "iso",
+      "content_bbox_px": [
+        615,
+        72,
+        785,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "view": "detail",
+      "content_bbox_px": [
+        456,
+        54,
+        544,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "view": "iso",
+      "content_bbox_px": [
+        126,
+        97,
+        1274,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        226,
+        928,
+        524
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "view": "iso",
+      "content_bbox_px": [
+        248,
+        100,
+        1152,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "view": "detail",
+      "content_bbox_px": [
+        339,
+        54,
+        661,
+        696
+      ],
+      "edge_margin_px": 54,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_control_console",
+      "view": "iso",
+      "content_bbox_px": [
+        293,
+        72,
+        1107,
+        928
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    },
+    {
+      "name": "70_scenery_control_console",
+      "view": "detail",
+      "content_bbox_px": [
+        72,
+        102,
+        928,
+        648
+      ],
+      "edge_margin_px": 72,
+      "status": "pass"
+    }
+  ],
+  "catalog_metadata_sha256": "d70b2e9aea0cea8a8327b0158686303896d844760d96d104970a84e91fa56d78",
+  "visual_review": {
+    "status": "pass",
+    "scope": "All 75 principal and all 75 secondary images inspected in fourteen contact sheets; nine revised secondary views inspected together at larger scale. Selected full-resolution views also inspected.",
+    "findings": "Every part is visible, isolated and fully framed; no edge-on-only principal views, missing renders or clipped geometry. Revised underside views show deck recesses and stair wiring access. Render colors are explanatory.",
+    "review_images_retained_outside_package": "Historical external review contact sheets; not included in this package. New contact sheets are written to build/catalog_review/.",
+    "contact_sheet_count": 14,
+    "revised_view_sheet": "detail_revisions.jpg",
+    "reviewed_image_metadata_sha256": "d70b2e9aea0cea8a8327b0158686303896d844760d96d104970a84e91fa56d78"
+  }
+}

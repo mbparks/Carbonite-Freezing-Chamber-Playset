@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "34_x_motor_cradle",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:41.390243+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 50236.56150730317,
+        "bounding_box_mm": {
+          "min": [
+            -35.0,
+            -21.7,
+            0.0
+          ],
+          "max": [
+            35.0,
+            29.0,
+            44.0
+          ],
+          "size": [
+            70.0,
+            50.7,
+            44.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 50236.56150730264,
+          "bounding_box_mm": {
+            "min": [
+              -35.0,
+              -21.700000000000003,
+              0.0
+            ],
+            "max": [
+              35.0,
+              29.0,
+              44.0
+            ],
+            "size": [
+              70.0,
+              50.7,
+              44.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 5.311449058353901e-10,
+          "maximum_bound_error_mm": 3.552713678800501e-15,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 3418,
+          "assembled_vertex_count": 1684,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1684,
+          "triangles": 3404,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 50240.25912047624,
+          "bounding_box_mm": {
+            "min": [
+              -35.0,
+              -21.7,
+              0.0
+            ],
+            "max": [
+              35.0,
+              29.0,
+              44.0
+            ],
+            "size": [
+              70.0,
+              50.7,
+              44.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 7.360402587530393e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1684,
+        "triangles": 3404,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 50240.25979105875,
+        "bounding_box_mm": {
+          "min": [
+            -35.0,
+            -21.700000762939453,
+            0.0
+          ],
+          "max": [
+            35.0,
+            29.0,
+            44.0
+          ],
+          "size": [
+            70.0,
+            50.70000076293945,
+            44.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/34_x_motor_cradle.step",
+      "role": "solid_cad",
+      "bytes": 94116,
+      "sha256": "527a555c1beb52bbe477ea7743322493adb661c569beb4429a46230b140b5554"
+    },
+    {
+      "path": "fabrication/stl/34_x_motor_cradle.stl",
+      "role": "prototype_mesh",
+      "bytes": 170284,
+      "sha256": "bde35d61d621851a67cf8355f3675e72d633038b858a7c5ccd16ae06a260a5a1"
+    },
+    {
+      "path": "previews/parts/34_x_motor_cradle.svg",
+      "role": "undimensioned_preview",
+      "bytes": 63115,
+      "sha256": "8e362a26f440918dd7c4456610e12fa701ccf0495aa2c110d225eb2b6111cd7b"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 50236.56150730317,
+    "bounding_box_mm": {
+      "min": [
+        -35.0,
+        -21.7,
+        0.0
+      ],
+      "max": [
+        35.0,
+        29.0,
+        44.0
+      ],
+      "size": [
+        70.0,
+        50.7,
+        44.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

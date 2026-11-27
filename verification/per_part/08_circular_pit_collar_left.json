@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "08_circular_pit_collar_left",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:52.874326+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 17433.388785153555,
+        "bounding_box_mm": {
+          "min": [
+            -74.0,
+            -74.0,
+            0.0
+          ],
+          "max": [
+            4.531193156845207e-15,
+            74.0,
+            6.0
+          ],
+          "size": [
+            74.0,
+            148.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 17433.38878515442,
+          "bounding_box_mm": {
+            "min": [
+              -74.0,
+              -74.0,
+              0.0
+            ],
+            "max": [
+              4.531193156845207e-15,
+              74.0,
+              6.0
+            ],
+            "size": [
+              74.0,
+              148.0,
+              6.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 8.658389560878277e-10,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1884,
+          "assembled_vertex_count": 934,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 934,
+          "triangles": 1872,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 17430.25879983094,
+          "bounding_box_mm": {
+            "min": [
+              -74.0,
+              -74.0,
+              0.0
+            ],
+            "max": [
+              4.531193156845207e-15,
+              74.0,
+              6.0
+            ],
+            "size": [
+              74.0,
+              148.0,
+              6.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.00017953969599307425
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 934,
+        "triangles": 1872,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 17430.25891298789,
+        "bounding_box_mm": {
+          "min": [
+            -74.0,
+            -74.0,
+            0.0
+          ],
+          "max": [
+            4.531193010457986e-15,
+            74.0,
+            6.0
+          ],
+          "size": [
+            74.0,
+            148.0,
+            6.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/08_circular_pit_collar_left.step",
+      "role": "solid_cad",
+      "bytes": 32957,
+      "sha256": "ba1e2bb8f044aa3fb6cae5b519a520df7aabe3b14a11b1c100223909d08fee68"
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_left.stl",
+      "role": "prototype_mesh",
+      "bytes": 93684,
+      "sha256": "b48d230ffee7b22befd0ff0782092157e832400a32840a83bba4f8b620a4c51a"
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_left.svg",
+      "role": "undimensioned_preview",
+      "bytes": 62358,
+      "sha256": "b7509b62f85d562497974b48d4f14776de8b43e1daa6b59d2d8b414a5f5e72ae"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 17433.388785153555,
+    "bounding_box_mm": {
+      "min": [
+        -74.0,
+        -74.0,
+        0.0
+      ],
+      "max": [
+        4.531193156845207e-15,
+        74.0,
+        6.0
+      ],
+      "size": [
+        74.0,
+        148.0,
+        6.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

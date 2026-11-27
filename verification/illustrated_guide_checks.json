@@ -1,0 +1,544 @@
+{
+  "status": "pass",
+  "revision": "R2",
+  "edition": "Illustrated assembly",
+  "pdf": "drawings/Carbon-Freezing-Chamber-Build-Plan-R2.pdf",
+  "pdf_sha256": "af7519dbfa353cc7511ec9bf4df1c3ec3fdd72ff622e16bc81ad3fb9e71095b4",
+  "page_count": 112,
+  "part_page_count": 75,
+  "part_pages": [
+    {
+      "callout": "A01",
+      "stl": "00_dock_fit_coupon.stl",
+      "page": 19,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A02",
+      "stl": "40_han_figure_tray.stl",
+      "page": 20,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A03",
+      "stl": "00_bearing_fit_coupon.stl",
+      "page": 21,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A04",
+      "stl": "04_base_NE.stl",
+      "page": 22,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A05",
+      "stl": "04_base_NW.stl",
+      "page": 23,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A06",
+      "stl": "04_base_SW.stl",
+      "page": 24,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A07",
+      "stl": "04_base_SE.stl",
+      "page": 25,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A08",
+      "stl": "02_joint_strap.stl",
+      "page": 26,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A09",
+      "stl": "62_base_and_stair_foot.stl",
+      "page": 27,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A10",
+      "stl": "10_z_lower_rod_mount.stl",
+      "page": 28,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A11",
+      "stl": "11_thrust_stool.stl",
+      "page": 29,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A12",
+      "stl": "12_thrust_support_plate.stl",
+      "page": 30,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A13",
+      "stl": "17_z_lower_hard_stop.stl",
+      "page": 31,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A14",
+      "stl": "13_motor_tower_post_half.stl",
+      "page": 32,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A15",
+      "stl": "14_tower_joint_strap.stl",
+      "page": 33,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A16",
+      "stl": "18_lift_yoke.stl",
+      "page": 34,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A17",
+      "stl": "19_t8_nut_adapter.stl",
+      "page": 35,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A18",
+      "stl": "20_pickup_dowel.stl",
+      "page": 36,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A19",
+      "stl": "16_z_top_rod_bridge.stl",
+      "page": 37,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A20",
+      "stl": "15_z_motor_mount.stl",
+      "page": 38,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A21",
+      "stl": "30_x_dual_rod_endstand.stl",
+      "page": 39,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A22",
+      "stl": "31_x_lm8uu_clamp_half.stl",
+      "page": 40,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A23",
+      "stl": "32_two_station_shuttle.stl",
+      "page": 41,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A24",
+      "stl": "34_x_motor_cradle.stl",
+      "page": 42,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A25",
+      "stl": "35_x_idler_pedestal.stl",
+      "page": 43,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A26",
+      "stl": "33_belt_clamp_cap.stl",
+      "page": 44,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A27",
+      "stl": "41_carbonite_tray.stl",
+      "page": 45,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A28",
+      "stl": "42_figure_back_support.stl",
+      "page": 46,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A29",
+      "stl": "70_scenery_carbonite_block_stylized.stl",
+      "page": 47,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A30",
+      "stl": "51_electronics_standoff.stl",
+      "page": 48,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A31",
+      "stl": "50_electronics_mounting_tray.stl",
+      "page": 49,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A32",
+      "stl": "03_m3_angle_bracket.stl",
+      "page": 50,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A33",
+      "stl": "52_adjustable_switch_bracket.stl",
+      "page": 51,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A34",
+      "stl": "53_limit_switch_striker.stl",
+      "page": 52,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A35",
+      "stl": "54_wire_clip.stl",
+      "page": 53,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A36",
+      "stl": "05_deck_NE.stl",
+      "page": 54,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A37",
+      "stl": "05_deck_NW.stl",
+      "page": 55,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A38",
+      "stl": "05_deck_SW.stl",
+      "page": 56,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A39",
+      "stl": "05_deck_SE.stl",
+      "page": 57,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A40",
+      "stl": "07_grille_diffuser_NE.stl",
+      "page": 58,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A41",
+      "stl": "07_grille_diffuser_NW.stl",
+      "page": 59,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A42",
+      "stl": "07_grille_diffuser_SW.stl",
+      "page": 60,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A43",
+      "stl": "07_grille_diffuser_SE.stl",
+      "page": 61,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A44",
+      "stl": "06_led_window_cup.stl",
+      "page": 62,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A45",
+      "stl": "08_circular_pit_collar_right.stl",
+      "page": 63,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A46",
+      "stl": "08_circular_pit_collar_left.stl",
+      "page": 64,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A47",
+      "stl": "01_wall_front_back.stl",
+      "page": 65,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A48",
+      "stl": "01_wall_sides.stl",
+      "page": 66,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A49",
+      "stl": "01_wall_corners.stl",
+      "page": 67,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A50",
+      "stl": "70_scenery_rear_illuminated_stair.stl",
+      "page": 68,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A51",
+      "stl": "70_scenery_stair_riser_diffuser.stl",
+      "page": 69,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A52",
+      "stl": "70_scenery_rear_balcony_half.stl",
+      "page": 70,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A53",
+      "stl": "70_scenery_balcony_fascia_diffuser.stl",
+      "page": 71,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A54",
+      "stl": "70_scenery_balcony_join_strap.stl",
+      "page": 72,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A55",
+      "stl": "70_scenery_stair_balcony_join.stl",
+      "page": 73,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A56",
+      "stl": "70_scenery_rear_leg_foot.stl",
+      "page": 74,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A57",
+      "stl": "70_scenery_rear_leg_half.stl",
+      "page": 75,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A58",
+      "stl": "70_scenery_balcony_triple_rail.stl",
+      "page": 76,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A59",
+      "stl": "70_scenery_tubular_hood_pier.stl",
+      "page": 77,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A60",
+      "stl": "70_scenery_hood_quadrant_NE.stl",
+      "page": 78,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A61",
+      "stl": "70_scenery_hood_quadrant_NW.stl",
+      "page": 79,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A62",
+      "stl": "70_scenery_hood_quadrant_SW.stl",
+      "page": 80,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A63",
+      "stl": "70_scenery_hood_quadrant_SE.stl",
+      "page": 81,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A64",
+      "stl": "70_scenery_hood_seam_strap.stl",
+      "page": 82,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A65",
+      "stl": "70_scenery_hood_downlight_diffuser.stl",
+      "page": 83,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A66",
+      "stl": "70_scenery_hanging_tool_canister.stl",
+      "page": 84,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A67",
+      "stl": "70_scenery_hanging_hose_loop.stl",
+      "page": 85,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A68",
+      "stl": "70_scenery_claw_bridge_standoff.stl",
+      "page": 86,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A69",
+      "stl": "70_scenery_claw_bridge_left.stl",
+      "page": 87,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A70",
+      "stl": "70_scenery_claw_bridge_right.stl",
+      "page": 88,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A71",
+      "stl": "70_scenery_control_console.stl",
+      "page": 89,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A72",
+      "stl": "55_clear_guard_corner.stl",
+      "page": 90,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A73",
+      "stl": "56_clear_guard_lid_frame.stl",
+      "page": 91,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A74",
+      "stl": "70_scenery_retracted_claw_static.stl",
+      "page": 92,
+      "images": 2,
+      "status": "pass"
+    },
+    {
+      "callout": "A75",
+      "stl": "21_manual_parking_bar.stl",
+      "page": 93,
+      "images": 2,
+      "status": "pass"
+    }
+  ],
+  "individual_image_hashes_checked": 150,
+  "exploded_unique_designs": 75,
+  "overview_fixed_instances": 179,
+  "planned_print_quantity": 214,
+  "valid_internal_links": 92,
+  "text_outside_page": [],
+  "scope": "Actual PDF coverage, two images per STL page, filename/page mapping, quantity consistency, source/image identities, internal links and text bounds. No physical build, slice or powered test performed.",
+  "visual_review": "See document_review.json for final rendered-page inspection."
+}

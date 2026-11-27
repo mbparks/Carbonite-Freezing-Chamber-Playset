@@ -1,0 +1,1227 @@
+{
+  "revision": "R2",
+  "units": "mm",
+  "source_sha256": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+  "status": "concept",
+  "scenic_part_count": 24,
+  "model_envelope_including_root_deck_and_feet_mm": [
+    400,
+    477,
+    440
+  ],
+  "z_extent_mm": [
+    -8,
+    432
+  ],
+  "rear_extent_mm": 297,
+  "hood_LED_angles_deg": [
+    15,
+    65,
+    115,
+    165,
+    195,
+    245,
+    295
+  ],
+  "hood_LED_radius_mm": 145,
+  "guard_sheet_top_z_mm": 349.5,
+  "static_claw_lowest_z_mm": 354,
+  "static_claw_clearance_mm": 4.5,
+  "parts": [
+    {
+      "name": "scenery_tubular_hood_pier",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "170 mm one-piece hollow support with OD34 foot, OD16/ID10 stem, twin cantilever webs and open top wire slot. Two base M3 bolts at local radial -7 and tangential +/-10; two top bolts at tangential +/-7.5 on hood radius145. Four piers are engineering supports, not a counted film feature.",
+      "assembly": [
+        {
+          "xyz": [
+            -175,
+            -90,
+            210
+          ],
+          "rotate_z_deg": -152.78388844269253
+        },
+        {
+          "xyz": [
+            -175,
+            90,
+            210
+          ],
+          "rotate_z_deg": 152.78388844269253
+        },
+        {
+          "xyz": [
+            175,
+            -90,
+            210
+          ],
+          "rotate_z_deg": -27.216111557307478
+        },
+        {
+          "xyz": [
+            175,
+            90,
+            210
+          ],
+          "rotate_z_deg": 27.216111557307478
+        }
+      ],
+      "orientation": "Lay on side with webs in bed plane; support stem bore and arm only; deburr wire path",
+      "interfaces": {
+        "base_holes_local_mm": [
+          [
+            -7,
+            -10
+          ],
+          [
+            -7,
+            10
+          ]
+        ],
+        "wire_bore_mm": 8,
+        "arm_holes_local_mm": [
+          [
+            -51.78668654154427,
+            -7.5
+          ],
+          [
+            -51.78668654154427,
+            7.5
+          ]
+        ],
+        "base_flange_thickness_mm": 4,
+        "top_arm_thickness_mm": 8
+      },
+      "bounds_mm": [
+        76.78668654154427,
+        34.0,
+        170.0
+      ]
+    },
+    {
+      "name": "scenery_hood_quadrant_NE",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            380
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "nominal_od_mm": 320,
+        "bead_od_mm": 322,
+        "id_mm": 260,
+        "height_mm": 42,
+        "floor_mm": 8,
+        "wire_trough_radial_mm": [
+          133,
+          157
+        ],
+        "LED_pocket_mm": [
+          20.6,
+          11.4,
+          6
+        ]
+      },
+      "bounds_mm": [
+        160.84993012420844,
+        160.84993012420844,
+        42.0
+      ]
+    },
+    {
+      "name": "scenery_hood_quadrant_NW",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            380
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "nominal_od_mm": 320,
+        "bead_od_mm": 322,
+        "id_mm": 260,
+        "height_mm": 42,
+        "floor_mm": 8,
+        "wire_trough_radial_mm": [
+          133,
+          157
+        ],
+        "LED_pocket_mm": [
+          20.6,
+          11.4,
+          6
+        ]
+      },
+      "bounds_mm": [
+        160.84993012420847,
+        160.84993012420844,
+        42.0
+      ]
+    },
+    {
+      "name": "scenery_hood_quadrant_SW",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            380
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "nominal_od_mm": 320,
+        "bead_od_mm": 322,
+        "id_mm": 260,
+        "height_mm": 42,
+        "floor_mm": 8,
+        "wire_trough_radial_mm": [
+          133,
+          157
+        ],
+        "LED_pocket_mm": [
+          20.6,
+          11.4,
+          6
+        ]
+      },
+      "bounds_mm": [
+        160.84993012420844,
+        160.84993012420853,
+        42.0
+      ]
+    },
+    {
+      "name": "scenery_hood_quadrant_SE",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            380
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "nominal_od_mm": 320,
+        "bead_od_mm": 322,
+        "id_mm": 260,
+        "height_mm": 42,
+        "floor_mm": 8,
+        "wire_trough_radial_mm": [
+          133,
+          157
+        ],
+        "LED_pocket_mm": [
+          20.6,
+          11.4,
+          6
+        ]
+      },
+      "bounds_mm": [
+        160.84993012420856,
+        160.8499301242084,
+        42.0
+      ]
+    },
+    {
+      "name": "scenery_hood_seam_strap",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "22 x 36 x 4 under-seam strap, two M3 holes16 apart tangentially. Eight M3 x 20 nominal bolts clamp 4 mm strap+8 mm drum floor; nuts accessible in open trough.",
+      "assembly": [
+        {
+          "xyz": [
+            145.0,
+            0.0,
+            376
+          ],
+          "rotate_z_deg": 0
+        },
+        {
+          "xyz": [
+            8.878689293818311e-15,
+            145.0,
+            376
+          ],
+          "rotate_z_deg": 90
+        },
+        {
+          "xyz": [
+            -145.0,
+            1.7757378587636622e-14,
+            376
+          ],
+          "rotate_z_deg": 180
+        },
+        {
+          "xyz": [
+            -2.663606788145493e-14,
+            -145.0,
+            376
+          ],
+          "rotate_z_deg": 270
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "hole_centers_mm": [
+          [
+            0,
+            -8
+          ],
+          [
+            0,
+            8
+          ]
+        ],
+        "stack_mm": 12
+      },
+      "bounds_mm": [
+        22.0,
+        36.0,
+        4.0
+      ]
+    },
+    {
+      "name": "scenery_hood_downlight_diffuser",
+      "qty": 7,
+      "material": "Natural translucent PETG",
+      "description": "9 mm diameter x 1 mm translucent disc sits in pocket above 7.5 mm downlight opening. Bond lightly; install bare LED above facing downward. Keep diffuser removable for LED access.",
+      "assembly": [
+        {
+          "xyz": [
+            140.0592448119149,
+            37.528761539865506,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            61.27964795240142,
+            131.41462912031423,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            -61.279647952401405,
+            131.41462912031426,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            -140.05924481191488,
+            37.52876153986555,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            -140.0592448119149,
+            -37.52876153986551,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            -61.279647952401376,
+            -131.41462912031426,
+            382
+          ]
+        },
+        {
+          "xyz": [
+            61.27964795240144,
+            -131.41462912031423,
+            382
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "diameter_mm": 9,
+        "thickness_mm": 1,
+        "angles_deg": [
+          15,
+          65,
+          115,
+          165,
+          195,
+          245,
+          295
+        ]
+      },
+      "bounds_mm": [
+        9.0,
+        9.0,
+        1.0
+      ]
+    },
+    {
+      "name": "scenery_hanging_tool_canister",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "30 mm tall collared industrial housing. Four copies hang below drum, bottom z350. Central M3 through bolt clamps canister30+hood8=38 mm; choose M3 x 45 after washer/nut fit. Decorative only.",
+      "assembly": [
+        {
+          "xyz": [
+            102.5304832720494,
+            102.53048327204938,
+            350
+          ],
+          "rotate_z_deg": 45
+        },
+        {
+          "xyz": [
+            -102.53048327204938,
+            102.5304832720494,
+            350
+          ],
+          "rotate_z_deg": 135
+        },
+        {
+          "xyz": [
+            -102.53048327204941,
+            -102.53048327204938,
+            350
+          ],
+          "rotate_z_deg": 225
+        },
+        {
+          "xyz": [
+            102.53048327204937,
+            -102.53048327204941,
+            350
+          ],
+          "rotate_z_deg": 315
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "body_height_mm": 30,
+        "mount_bore_mm": 3.4,
+        "stack_mm": 38
+      },
+      "bounds_mm": [
+        22.0,
+        22.0,
+        30.0
+      ]
+    },
+    {
+      "name": "scenery_hanging_hose_loop",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "Flat industrial hose-loop silhouette; four continuous printable loops with bolted top lugs. Lowest pointz356, open interior. Print on broad face. Add real flexible cosmetic tubing only outside all moving/guard envelopes.",
+      "assembly": [
+        {
+          "xyz": [
+            83.16858327090169,
+            118.7770464219038,
+            350
+          ],
+          "rotate_z_deg": 55
+        },
+        {
+          "xyz": [
+            -83.16858327090169,
+            118.77704642190379,
+            350
+          ],
+          "rotate_z_deg": 125
+        },
+        {
+          "xyz": [
+            -83.16858327090172,
+            -118.77704642190378,
+            350
+          ],
+          "rotate_z_deg": 235
+        },
+        {
+          "xyz": [
+            83.16858327090168,
+            -118.7770464219038,
+            350
+          ],
+          "rotate_z_deg": 305
+        }
+      ],
+      "orientation": "Lay broad XZ face flat; no support required for loop opening",
+      "interfaces": {
+        "lug_thickness_mm": 4,
+        "mount_bore_mm": 3.4,
+        "stack_mm": 12
+      },
+      "bounds_mm": [
+        22.000000000000004,
+        8.0,
+        24.0
+      ]
+    },
+    {
+      "name": "scenery_claw_bridge_standoff",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "OD8/ID3.4 spacer 34 mm tall, inside hood trough fromz388to422. Shared bolts clamp seam strap, drum, spacer and bridge. Use long M3 bolts/threaded rod; retain open LED access.",
+      "assembly": [
+        {
+          "xyz": [
+            -145,
+            -8,
+            388
+          ]
+        },
+        {
+          "xyz": [
+            -145,
+            8,
+            388
+          ]
+        },
+        {
+          "xyz": [
+            145,
+            -8,
+            388
+          ]
+        },
+        {
+          "xyz": [
+            145,
+            8,
+            388
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "length_mm": 34,
+        "bore_mm": 3.4,
+        "complete_stack_mm": 52
+      },
+      "bounds_mm": [
+        8.0,
+        8.0,
+        34.0
+      ]
+    },
+    {
+      "name": "scenery_claw_bridge_left",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "160 mm half of high cross-bridge. Ends clamp to four trough spacers; center 14 mm bore clears 12 mm static claw stem. Central claw mounting plate joins halves. Topz428, clear of scene below.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            422
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "thickness_mm": 6,
+        "outer_mount_holes_mm": [
+          [
+            -145,
+            -8
+          ],
+          [
+            -145,
+            8
+          ]
+        ],
+        "center_joint_hole_mm": [
+          -12,
+          0
+        ]
+      },
+      "bounds_mm": [
+        160.0,
+        24.0,
+        6.0
+      ]
+    },
+    {
+      "name": "scenery_claw_bridge_right",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "160 mm half of high cross-bridge. Ends clamp to four trough spacers; center 14 mm bore clears 12 mm static claw stem. Central claw mounting plate joins halves. Topz428, clear of scene below.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            422
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "thickness_mm": 6,
+        "outer_mount_holes_mm": [
+          [
+            145,
+            -8
+          ],
+          [
+            145,
+            8
+          ]
+        ],
+        "center_joint_hole_mm": [
+          12,
+          0
+        ]
+      },
+      "bounds_mm": [
+        160.0,
+        24.0,
+        6.0
+      ]
+    },
+    {
+      "name": "scenery_retracted_claw_static",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "Optional static retracted claw, lowest z354; maximum figure envelope z322 and guard frame plus 1.5 mm sheet top349.5. This does not lift the carbonite block. The hidden elevator provides the effect. Two M3 x 16 nominal screws through 4 mm claw plate+6 mm bridge. Remove claw before lifting guard lid.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            0,
+            354
+          ]
+        }
+      ],
+      "orientation": "Lay broad XZ face flat, support transverse stem and top mounting plate as needed",
+      "optional": true,
+      "interfaces": {
+        "bottom_z_mm": 354,
+        "top_z_mm": 432,
+        "guard_gap_mm": 4.5,
+        "plate_holes_mm": [
+          [
+            -12,
+            0
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "stack_mm": 10
+      },
+      "bounds_mm": [
+        48.0,
+        24.0,
+        78.0
+      ]
+    },
+    {
+      "name": "scenery_rear_illuminated_stair",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "90wide x120run x90rise, six 15 mm rises with 20 mm treads. Front worldy125,z210; rear y245,z300. Each riser has one56 x 6 rounded slot plus two 5 mm side lamps. Open underside allows 10 mm bare LED-strip access. Front twoM3 holes in solid 15 mm bosses at x+/-37,y135 bolt to deck; rear joins walkway with stepped straps.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            125,
+            210
+          ]
+        }
+      ],
+      "orientation": "Bottom rails down; inspect supports under treads and remove through open underside",
+      "interfaces": {
+        "front_deck_holes_world_mm": [
+          [
+            -37,
+            135
+          ],
+          [
+            37,
+            135
+          ]
+        ],
+        "rear_tread_holes_world_mm": [
+          [
+            -30,
+            238
+          ],
+          [
+            30,
+            238
+          ]
+        ],
+        "run_mm": 120,
+        "rise_mm": 90,
+        "width_mm": 90
+      },
+      "bounds_mm": [
+        90.0,
+        120.0,
+        90.0
+      ]
+    },
+    {
+      "name": "scenery_stair_riser_diffuser",
+      "qty": 6,
+      "material": "Natural translucent PETG",
+      "description": "79 x 10 x 1.2 translucent strip bridges the three riser openings from behind. Bond to rear face of each 3 mm riser; lowestlocalz1.5. Fit LED behind it with insulating carrier; maintain accessible underside and avoid wire pinch at deck edge.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            129.2,
+            216
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            0,
+            149.2,
+            231
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            0,
+            169.2,
+            246
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            0,
+            189.2,
+            261
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            0,
+            209.2,
+            276
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            0,
+            229.2,
+            291
+          ],
+          "rotate_x_deg": 90
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "bounds_mm": [
+        79.0,
+        10.0,
+        1.2
+      ]
+    },
+    {
+      "name": "scenery_rear_balcony_half",
+      "qty": 2,
+      "material": "PETG, dark charcoal",
+      "description": "160 x 50 x 6 elevated deck with two rounded48 x 7 fascia light windows, open-bottom light channel and backing rail. Two copies make320wide walkway y245..295, top z300. Center seam joins with strap; legs at x+/-138,y280. Inner spare leg holes intentional.",
+      "assembly": [
+        {
+          "xyz": [
+            -80,
+            270,
+            294
+          ]
+        },
+        {
+          "xyz": [
+            80,
+            270,
+            294
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "width_mm": 160,
+        "depth_mm": 50,
+        "deck_mm": 6,
+        "assembled_top_z_mm": 300,
+        "light_window_centers_world_mm": [
+          [
+            -120,
+            245,
+            285
+          ],
+          [
+            -40,
+            245,
+            285
+          ],
+          [
+            40,
+            245,
+            285
+          ],
+          [
+            120,
+            245,
+            285
+          ]
+        ],
+        "leg_world_mm": [
+          [
+            -138,
+            280
+          ],
+          [
+            138,
+            280
+          ]
+        ]
+      },
+      "bounds_mm": [
+        160.0,
+        50.0,
+        24.0
+      ]
+    },
+    {
+      "name": "scenery_balcony_fascia_diffuser",
+      "qty": 2,
+      "material": "Natural translucent PETG",
+      "description": "140 x 9.6 x 1.2 translucent panel behind two walkway fascia windows. Bond behind front wall; light channel remains accessible below. Two LED segments per panel.",
+      "assembly": [
+        {
+          "xyz": [
+            -80,
+            250.2,
+            285
+          ],
+          "rotate_x_deg": 90
+        },
+        {
+          "xyz": [
+            80,
+            250.2,
+            285
+          ],
+          "rotate_x_deg": 90
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "bounds_mm": [
+        140.0,
+        9.6,
+        1.2
+      ]
+    },
+    {
+      "name": "scenery_balcony_join_strap",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "38 x 14 x 4 center seam strap under balcony, bolt holesx+/-12. Two M3 x 16 nominal bolts through4+6 mm stack. No closed cavity.",
+      "assembly": [
+        {
+          "xyz": [
+            0,
+            282,
+            290
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "stack_mm": 10
+      },
+      "bounds_mm": [
+        38.0,
+        14.0,
+        4.0
+      ]
+    },
+    {
+      "name": "scenery_stair_balcony_join",
+      "qty": 2,
+      "material": "PETG, dark charcoal",
+      "description": "Stepped connector under rear stair and balcony:4 mm strap plus 2 mm stair-side shim. Both M3 clamping stacks 10 mm; four M3 x 16 nominal bolts. Install before fastening legs.",
+      "assembly": [
+        {
+          "xyz": [
+            -30,
+            245,
+            290
+          ]
+        },
+        {
+          "xyz": [
+            30,
+            245,
+            290
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "hole_y_world_mm": [
+          238,
+          252
+        ],
+        "stack_mm": 10
+      },
+      "bounds_mm": [
+        14.0,
+        28.0,
+        6.0
+      ]
+    },
+    {
+      "name": "scenery_rear_leg_foot",
+      "qty": 2,
+      "material": "PETG, dark charcoal",
+      "description": "34 x 34 x 6 foot at table plane z-8, underside counterbore diameter7.6 x 3.4deep keeps an M3 nut+washer stack up to 3.4 mm above table. Two rear legs support elevated walkway and rear stair. Add thin nonslip pad consistently to all feet after leveling.",
+      "assembly": [
+        {
+          "xyz": [
+            -138,
+            280,
+            -8
+          ]
+        },
+        {
+          "xyz": [
+            138,
+            280,
+            -8
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "table_z_mm": -8,
+        "thickness_mm": 6
+      },
+      "bounds_mm": [
+        34.0,
+        34.0,
+        6.0
+      ]
+    },
+    {
+      "name": "scenery_rear_leg_half",
+      "qty": 4,
+      "material": "PETG, dark charcoal",
+      "description": "148 mm post with 16 mm body and 20 mm end pads, continuousM3 bore. Stack two fromz-2to294, clamped by one approx 315 mm M3 threaded rod per leg through foot and balcony. Leave at least two thread pitches beyond the upper nut only. At the recessed lower nut use full thread engagement with rod end flush to the nut or recessed above the table; measured complete lower nut/washer/end projection stack must fit the 3.4 mm counterbore. Trim to measured assembly; no load rating.",
+      "assembly": [
+        {
+          "xyz": [
+            -138,
+            280,
+            -2
+          ]
+        },
+        {
+          "xyz": [
+            -138,
+            280,
+            146
+          ]
+        },
+        {
+          "xyz": [
+            138,
+            280,
+            -2
+          ]
+        },
+        {
+          "xyz": [
+            138,
+            280,
+            146
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "height_mm": 148,
+        "body_mm": 16,
+        "end_pad_mm": 20,
+        "rod_bore_mm": 3.4,
+        "assembled_post_top_mm": 294
+      },
+      "bounds_mm": [
+        20.0,
+        20.0,
+        148.0
+      ]
+    },
+    {
+      "name": "scenery_balcony_triple_rail",
+      "qty": 2,
+      "material": "PETG, dark charcoal",
+      "description": "144wide x50high rear balcony railing with three horizontal 4 mm tubes, matching the triple-rail visual language of the set. Scenic railing only; not a pinch guard. Four M3 x 16 nominal mounting bolts through4+6 mm stack.",
+      "assembly": [
+        {
+          "xyz": [
+            -80,
+            290,
+            300
+          ]
+        },
+        {
+          "xyz": [
+            80,
+            290,
+            300
+          ]
+        }
+      ],
+      "orientation": "Lay broad face down; support rounded tube undersides as needed",
+      "interfaces": {
+        "mount_holes_mm": [
+          [
+            -42,
+            0
+          ],
+          [
+            42,
+            0
+          ]
+        ],
+        "height_mm": 50,
+        "stack_mm": 10
+      },
+      "bounds_mm": [
+        144.0,
+        10.0,
+        50.0
+      ]
+    },
+    {
+      "name": "scenery_carbonite_block_stylized",
+      "qty": 1,
+      "material": "Grey PETG or PLA; optional metallic paint",
+      "description": "56 x 112 x 16 mm flat-backed carbonite prop with original simplified human relief, raised hands, inset slab border and side controls. Two lower holes are optional removable mounts. A detailed licensed/scanned portrait is not supplied.",
+      "assembly": [
+        {
+          "xyz": [
+            110,
+            8,
+            75
+          ],
+          "rotate_x_deg": 90
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "width_mm": 56,
+        "height_mm": 112,
+        "maximum_thickness_mm": 16,
+        "optional_mount_holes_local_mm": [
+          [
+            -18,
+            7
+          ],
+          [
+            18,
+            7
+          ]
+        ],
+        "hole_diameter_mm": 3.4,
+        "assembled_face_direction": "negative Y",
+        "datum": "local y=0 is bottom edge; local z=0 is flat back"
+      },
+      "bounds_mm": [
+        56.0,
+        112.0,
+        16.0
+      ]
+    },
+    {
+      "name": "scenery_control_console",
+      "qty": 1,
+      "material": "PETG, dark charcoal",
+      "description": "44 x 28 mm console with a sloping control surface, rear service opening, internal cavity and 8 mm underside cable route. Two floor mounts at x+/-10,y0, with nuts accessible from the rear cavity. Buttons are static scenery; an external pushbutton can be fitted to a revised panel after measuring its datasheet.",
+      "assembly": [
+        {
+          "xyz": [
+            -165,
+            -35,
+            210
+          ]
+        }
+      ],
+      "orientation": "As modeled, flat bottom on bed",
+      "interfaces": {
+        "mount_holes_mm": [
+          [
+            -10,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "hole_diameter_mm": 3.4,
+        "wire_hole_diameter_mm": 8
+      },
+      "bounds_mm": [
+        44.0,
+        28.0,
+        35.0
+      ]
+    }
+  ],
+  "fasteners": [
+    {
+      "joint": "Pier feet to deck",
+      "quantity": 8,
+      "nominal_hardware": "M3x20",
+      "clamped_stack_mm": 12,
+      "note": "4 mm foot plus8 mm deck; full nut/washer engagement"
+    },
+    {
+      "joint": "Pier top arms to drum",
+      "quantity": 8,
+      "nominal_hardware": "M3x25",
+      "clamped_stack_mm": 16,
+      "note": "8 mm arm plus8 mm hood floor"
+    },
+    {
+      "joint": "Ordinary hood seam bolts",
+      "quantity": 4,
+      "nominal_hardware": "M3x20",
+      "clamped_stack_mm": 12,
+      "note": "Only front/rear seams at y+/-145; 4 mm strap plus8 mm hood"
+    },
+    {
+      "joint": "Shared hood/bridge bolts",
+      "quantity": 4,
+      "nominal_hardware": "M3x60",
+      "clamped_stack_mm": 52,
+      "note": "At x+/-145,y+/-8:4 mm seam strap+8 mm hood floor+34 mm spacer+6 mm bridge. Replaces ordinary seam bolt at these four holes"
+    },
+    {
+      "joint": "Hanging canisters",
+      "quantity": 4,
+      "nominal_hardware": "M3x45",
+      "clamped_stack_mm": 38,
+      "note": "30 mm housing plus8 mm hood floor"
+    },
+    {
+      "joint": "Hose-loop lugs",
+      "quantity": 4,
+      "nominal_hardware": "M3x20",
+      "clamped_stack_mm": 12,
+      "note": "4 mm top lug plus8 mm hood floor"
+    },
+    {
+      "joint": "Static claw center join",
+      "quantity": 2,
+      "nominal_hardware": "M3x16",
+      "clamped_stack_mm": 10,
+      "note": "4 mm claw plate plus6 mm bridge"
+    },
+    {
+      "joint": "Stair front to deck",
+      "quantity": 2,
+      "nominal_hardware": "M3x30",
+      "clamped_stack_mm": 23,
+      "note": "Solid15 mm bosses plus8 mm deck, holes x+/-37,y135"
+    },
+    {
+      "joint": "Stair-to-balcony stepped joins",
+      "quantity": 4,
+      "nominal_hardware": "M3x16",
+      "clamped_stack_mm": 10,
+      "note": "Two connectors x+/-30; y238 stair4+shim2+strap4 and y252 balcony6+strap4"
+    },
+    {
+      "joint": "Balcony center join",
+      "quantity": 2,
+      "nominal_hardware": "M3x16",
+      "clamped_stack_mm": 10,
+      "note": "4 mm strap plus6 mm deck"
+    },
+    {
+      "joint": "Balcony rear rail feet",
+      "quantity": 4,
+      "nominal_hardware": "M3x16",
+      "clamped_stack_mm": 10,
+      "note": "4 mm base plus6 mm deck"
+    },
+    {
+      "joint": "Rear leg tie rods",
+      "quantity": 2,
+      "nominal_hardware": "M3 threaded rod approx315 mm, trim after fit",
+      "clamped_stack_mm": 308,
+      "note": "6 mm foot+296 mm posts+6 mm deck; lower nut/washer/end stack must fit3.4 mm recess with complete thread engagement and end flush/recessed; upper nut at least2 thread pitches projection"
+    }
+  ],
+  "limitations": [
+    "All absolute dimensions are toy packaging choices, not measurements of film set",
+    "Four piers are practical model supports, not an asserted film support count",
+    "Claw is optional static scenery; hidden elevator raises carbonite prop",
+    "All nominal screw lengths require measured washer/nut engagement and clearance verification",
+    "No physical printing, slicing, loading or powered tests performed"
+  ],
+  "rail_mount_world_xy_mm": [
+    [
+      -122,
+      290
+    ],
+    [
+      -38,
+      290
+    ],
+    [
+      38,
+      290
+    ],
+    [
+      122,
+      290
+    ]
+  ],
+  "final_fix_notes": [
+    "Nonfirst stair risers overlap preceding treads by 1 mm vertically and 0.2 mm horizontally. Actual export_bundle passed with zero nonmanifold edges.",
+    "Rail holes are local +/-42, clear of rear leg end pads.",
+    "Pier base holes at local radial -7 and tangent +/-10 clear the main chassis wall flanges.",
+    "Console center is (-165,-35,210); its moved mounting and wire paths clear the main chassis wall flange."
+  ]
+}

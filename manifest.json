@@ -1,0 +1,2867 @@
+{
+  "archive_is_supplier_upload": false,
+  "assumptions": [
+    "Indoor adult hobby build",
+    "0.35 kg moving-load allowance, not a rating",
+    "Nominal 60 x 44 x 112 mm maximum standing payload",
+    "No simultaneous axis movement",
+    "43 pixels with 48-pixel electrical allowance",
+    "Film imagery guides visible form and lighting; all dimensions and four support locations are original toy packaging choices"
+  ],
+  "checks": {
+    "drawing": {
+      "evidence": "112-page illustrated build guide rendered and visually inspected; 12 exploded plates and 75 individual STL pages. Unchanged dimension sheets retain the prior verified hashes. See document_review.json.",
+      "status": "pass"
+    },
+    "export_consistency": {
+      "evidence": "75 STEP round trips; source bounds/volume checked and exported bytes hashed.",
+      "status": "pass"
+    },
+    "geometry": {
+      "evidence": "75 valid single solids and reopened STL topology checks.",
+      "status": "pass"
+    },
+    "machine_setup": {
+      "evidence": "Actual printer/nozzle/filament/plate profiles not confirmed; no sliced preview.",
+      "status": "not_checked"
+    },
+    "manufacturability": {
+      "evidence": "Nominal part envelopes reviewed. Actual slicing, supports, material, fit coupons and physical finishing pending.",
+      "status": "not_checked"
+    },
+    "requirements": {
+      "evidence": "CAD and plan address requested functions; actual figure, physical hardware and automation remain to commission.",
+      "status": "not_checked"
+    },
+    "units_revision": {
+      "evidence": "Current sources, exports and drawings use millimeters and revision R2.",
+      "status": "pass"
+    }
+  },
+  "critical_unknowns": [
+    "Exact Han figure envelope and retention",
+    "Physical fits, screw journals, bearing/collar and coupling assembly",
+    "Slicer/toolpath inspection and printed strength",
+    "Real switches, wires and populated electronics fit",
+    "Controller firmware and powered commissioning",
+    "Power-loss restraint and guard validation",
+    "Scenic overhead support stiffness, rear balcony stability and fastener grip after actual printing"
+  ],
+  "drawing_file": "drawings/Carbon-Freezing-Chamber-Dimensioned-Reference-R2.pdf",
+  "files": [
+    {
+      "path": "README.txt",
+      "sha256": "84b789e5c73ab8bfd9ef2d31096d0e3ab6b94c27ac99f68e54adfd7f9ea242ca",
+      "size_bytes": 7862
+    },
+    {
+      "path": "cad/CFC_375_R2_assembly.step",
+      "sha256": "82d47d3aab9a365e92f4e3ff0b83aad39c1733a24a7be974369b56c544850b46",
+      "size_bytes": 23095271
+    },
+    {
+      "path": "cad/step/00_bearing_fit_coupon.step",
+      "sha256": "153a3471e934df242e993b735eb964952fe88f40ca03a663d217a9d90fa500e4",
+      "size_bytes": 33864
+    },
+    {
+      "path": "cad/step/00_dock_fit_coupon.step",
+      "sha256": "cd882773e863c6c6a0ce250bf79c67618271023f2efbb2bac1a8c483c7ac0afa",
+      "size_bytes": 35901
+    },
+    {
+      "path": "cad/step/01_wall_corners.step",
+      "sha256": "243981ac344a0142da82794099a2cac226b47175d58331e799613205520897e4",
+      "size_bytes": 141337
+    },
+    {
+      "path": "cad/step/01_wall_front_back.step",
+      "sha256": "d312bc2909601c2ddaa04580f418cafad6516937f98b88cd2e4dfa6c45cdf780",
+      "size_bytes": 137991
+    },
+    {
+      "path": "cad/step/01_wall_sides.step",
+      "sha256": "87c8b0cd4d7df548cb2327601718ef31c9249c4e78e1411c8ea98e043475cd24",
+      "size_bytes": 138011
+    },
+    {
+      "path": "cad/step/02_joint_strap.step",
+      "sha256": "02ddc4c46556683350c8e97ffb75af0ddc448dbb0c73c71303acfb9ff0df88e4",
+      "size_bytes": 22761
+    },
+    {
+      "path": "cad/step/03_m3_angle_bracket.step",
+      "sha256": "0abb01b9282e57ffd529f132f7b6ccdc230d67cae45cc8535d81e0f2f4973ba4",
+      "size_bytes": 36741
+    },
+    {
+      "path": "cad/step/04_base_NE.step",
+      "sha256": "b8d1c17ad5ac07106bee4eec3e08028a9a586f3bda72c463e5152c08608a93ea",
+      "size_bytes": 161175
+    },
+    {
+      "path": "cad/step/04_base_NW.step",
+      "sha256": "5331ba4b704f3aa1619bb91cd47532644908dd5fde43d2c89f0238ebb0fe3eec",
+      "size_bytes": 207046
+    },
+    {
+      "path": "cad/step/04_base_SE.step",
+      "sha256": "6276dd766659e505214740452994eb4481e367b4ce6e396592ac26b7671db045",
+      "size_bytes": 206963
+    },
+    {
+      "path": "cad/step/04_base_SW.step",
+      "sha256": "c06ed9fed8936635197162348ff977b70e69e08be920b8bbef781fb4dcc431d3",
+      "size_bytes": 161725
+    },
+    {
+      "path": "cad/step/05_deck_NE.step",
+      "sha256": "f78faa3b8825ed0479e8437a00501e83bd7d178a35d0b49d01c6688c08c1bec0",
+      "size_bytes": 1175699
+    },
+    {
+      "path": "cad/step/05_deck_NW.step",
+      "sha256": "e7054dcb7c38ae4b9db9da371a3f87ae2f87586ee2ef05405e18f13e7009f75d",
+      "size_bytes": 1172833
+    },
+    {
+      "path": "cad/step/05_deck_SE.step",
+      "sha256": "237fe624ce320a39b863c8f073da751317875db0aaae2af8e5ba3b4319998be8",
+      "size_bytes": 1067240
+    },
+    {
+      "path": "cad/step/05_deck_SW.step",
+      "sha256": "5cd1cf076937f9a99e393c7412c290788e6338dc8e714261f4d8c5ebb80c7f20",
+      "size_bytes": 1082120
+    },
+    {
+      "path": "cad/step/06_led_window_cup.step",
+      "sha256": "0f99b8ad3922743db0be5d982f298ddfd6e15ac57f19259064ea37f801464e20",
+      "size_bytes": 120268
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_NE.step",
+      "sha256": "770d8bc153de361bef0224b1ac7e54762b2071c8b0f09ba2595aebe5b4f4d9ec",
+      "size_bytes": 1040346
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_NW.step",
+      "sha256": "bc8f3fb4e84e8968d9ce7d745899e3669f5f32a3c8f731996fcc06f6e65c3320",
+      "size_bytes": 1039650
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_SE.step",
+      "sha256": "3cc25521994a28556799749b0ed86007b2a487429481550d1637f83382e5215c",
+      "size_bytes": 958326
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_SW.step",
+      "sha256": "f4f4cebb1fc3ae2082665da487c677eb62ca159059c0cca6f96a4db7ee17c4d7",
+      "size_bytes": 956205
+    },
+    {
+      "path": "cad/step/08_circular_pit_collar_left.step",
+      "sha256": "ba1e2bb8f044aa3fb6cae5b519a520df7aabe3b14a11b1c100223909d08fee68",
+      "size_bytes": 32957
+    },
+    {
+      "path": "cad/step/08_circular_pit_collar_right.step",
+      "sha256": "429c07bcf631be28dbaeaafa0743d95d807d0496a99066ac5a02b1c0a8a167db",
+      "size_bytes": 34192
+    },
+    {
+      "path": "cad/step/10_z_lower_rod_mount.step",
+      "sha256": "da8b14a606a6407362b48373b78a55c10a612c00611efae02dc40763dbc78ab4",
+      "size_bytes": 33607
+    },
+    {
+      "path": "cad/step/11_thrust_stool.step",
+      "sha256": "0090439e5f4b66d4081f44f95692d335c5a0e35f9ee3e13a2891e05aee2022f2",
+      "size_bytes": 40984
+    },
+    {
+      "path": "cad/step/12_thrust_support_plate.step",
+      "sha256": "8dd8f6a839ab65511f4942ad1e9415eb7795b57406433754d6996d64a10d4779",
+      "size_bytes": 40950
+    },
+    {
+      "path": "cad/step/13_motor_tower_post_half.step",
+      "sha256": "7407cfd7d185a33ca58c8e5a26a022de44ebe9b45564de7720a5374a393673e7",
+      "size_bytes": 30048
+    },
+    {
+      "path": "cad/step/14_tower_joint_strap.step",
+      "sha256": "9791687e1c125c8ac9b8cc295479179826449693174da0a050594ce80c92fba1",
+      "size_bytes": 22655
+    },
+    {
+      "path": "cad/step/15_z_motor_mount.step",
+      "sha256": "8ad3f350b7ec7e68561489cacf42c939925ebbfe6b946c133028a7f1ce6d6e73",
+      "size_bytes": 41026
+    },
+    {
+      "path": "cad/step/16_z_top_rod_bridge.step",
+      "sha256": "4b6eb0e1035a4f32ae99c426e119a1fdc8fb3712aca4b9da1a1940a437d3d2fb",
+      "size_bytes": 92669
+    },
+    {
+      "path": "cad/step/17_z_lower_hard_stop.step",
+      "sha256": "53ea2d0c0365f582fa40ecca8c89f0de12eea37c2223bff7d3e5d31178349ba2",
+      "size_bytes": 19061
+    },
+    {
+      "path": "cad/step/18_lift_yoke.step",
+      "sha256": "7086a1bd7e74ad140632a4742995ab69bd6e6d3bad1f38287d5b39e69acef3e1",
+      "size_bytes": 274192
+    },
+    {
+      "path": "cad/step/19_t8_nut_adapter.step",
+      "sha256": "58afc48cb3cb20e84c698398a04af61389ad92ff6e32e7ed340ae93d4d15e34a",
+      "size_bytes": 41000
+    },
+    {
+      "path": "cad/step/20_pickup_dowel.step",
+      "sha256": "991309d9bcd7b231c1f7422f90b7a0ee2912f67db9aac4b77d521ab6c749e592",
+      "size_bytes": 5662
+    },
+    {
+      "path": "cad/step/21_manual_parking_bar.step",
+      "sha256": "6baf8ed73cd970ee1c2d2d0ab8e08f23d1f637e7f91e2d880c613e8f74793596",
+      "size_bytes": 42129
+    },
+    {
+      "path": "cad/step/30_x_dual_rod_endstand.step",
+      "sha256": "c385fa30a230ee608a60657edf04abc3f1f70c661412c2c327dadf53529e6dab",
+      "size_bytes": 103967
+    },
+    {
+      "path": "cad/step/31_x_lm8uu_clamp_half.step",
+      "sha256": "3427035bda25a4b47ac2681a31f46b6f043fc1916dcfb1d72c883bf24dcb7cef",
+      "size_bytes": 52961
+    },
+    {
+      "path": "cad/step/32_two_station_shuttle.step",
+      "sha256": "0b989e7c97d7c041a8f5fe20afbd436ff352685724b53bd51dd1dee850ad4ea3",
+      "size_bytes": 424620
+    },
+    {
+      "path": "cad/step/33_belt_clamp_cap.step",
+      "sha256": "6f0d7835498f08ba66322597fb24538acbe4b252f771073f6e675826669b8f3d",
+      "size_bytes": 29872
+    },
+    {
+      "path": "cad/step/34_x_motor_cradle.step",
+      "sha256": "527a555c1beb52bbe477ea7743322493adb661c569beb4429a46230b140b5554",
+      "size_bytes": 94116
+    },
+    {
+      "path": "cad/step/35_x_idler_pedestal.step",
+      "sha256": "a267a54a6ec4d94f2ae45423c8654edb3519a513a9026a8b05c9cc33c78b1896",
+      "size_bytes": 47493
+    },
+    {
+      "path": "cad/step/40_han_figure_tray.step",
+      "sha256": "c636ecaf2e6a797d562fe5af4ecf6170c75a1ca69335a9faaad83457cf968c11",
+      "size_bytes": 178834
+    },
+    {
+      "path": "cad/step/41_carbonite_tray.step",
+      "sha256": "6b8dd5a9c99d63c4f0a85b8809d3e861d57d5258bc429ac231cd3df2cdcddad1",
+      "size_bytes": 89167
+    },
+    {
+      "path": "cad/step/42_figure_back_support.step",
+      "sha256": "3935570644537b1cd9fc0f8cd81a32fbc7f455ab64b62b5c902a1a49ba1fd2bd",
+      "size_bytes": 57888
+    },
+    {
+      "path": "cad/step/50_electronics_mounting_tray.step",
+      "sha256": "ecbbdce659c84c833959a870d04cbbaff6bbfc36771d852c277a150fdd10c31a",
+      "size_bytes": 106246
+    },
+    {
+      "path": "cad/step/51_electronics_standoff.step",
+      "sha256": "53f2956466ac5714e3de2b622f6acced67a874fc959071413c74dd530cdea7aa",
+      "size_bytes": 19077
+    },
+    {
+      "path": "cad/step/52_adjustable_switch_bracket.step",
+      "sha256": "06fc98aafcc09ec0de68876c205df4c72ae85cd85466473333c45e392b75b036",
+      "size_bytes": 59391
+    },
+    {
+      "path": "cad/step/53_limit_switch_striker.step",
+      "sha256": "5940f823886b94d8d518f50217f60cc1ff3f994ca59390543a85551b393b30bc",
+      "size_bytes": 25892
+    },
+    {
+      "path": "cad/step/54_wire_clip.step",
+      "sha256": "9372ac45ecf561afe8985995e14e75b2fd97f0fd532cb5744229ff9d571796ce",
+      "size_bytes": 45866
+    },
+    {
+      "path": "cad/step/55_clear_guard_corner.step",
+      "sha256": "1b8e131aafa16fffcaf5d6f79c9ef98fc5583048ea38fa9481d5d4f8dbcd85ce",
+      "size_bytes": 64508
+    },
+    {
+      "path": "cad/step/56_clear_guard_lid_frame.step",
+      "sha256": "53b7e4aab722549a0f0b71222d4628085530b21ac236d9d04030399581d89c7a",
+      "size_bytes": 44786
+    },
+    {
+      "path": "cad/step/62_base_and_stair_foot.step",
+      "sha256": "68806c2ac2cec1ce020d5a67f359bfcf054d2daf766381d3a9fc7835649d7513",
+      "size_bytes": 13197
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_fascia_diffuser.step",
+      "sha256": "84ca23d4717cb9b32f3059adcd858ffcc48daa4a41c3a8ef9bd9426a503e3de0",
+      "size_bytes": 15476
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_join_strap.step",
+      "sha256": "e44b0146838256374d1e7fdd13fd6b8d807fc30c55628cad760517ffb4dc637e",
+      "size_bytes": 24899
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_triple_rail.step",
+      "sha256": "d86e48ef538da7ec33fb88a8caf03b5dda05e645cfdd0be81e7d1d1ea67213ea",
+      "size_bytes": 197001
+    },
+    {
+      "path": "cad/step/70_scenery_carbonite_block_stylized.step",
+      "sha256": "135c4017fc7007072c51ed00a255148b2aa939f59894eca281418e64f282f690",
+      "size_bytes": 672484
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_left.step",
+      "sha256": "0795310909236018e8db37d083dfe1f1bd64e7aad03d5506e670eb3410f9f31f",
+      "size_bytes": 38055
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_right.step",
+      "sha256": "a566c47f3361421f61f9bfd7ab0eea7fa0f275093f2f1a66513dfe8d1f7f62f3",
+      "size_bytes": 38014
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_standoff.step",
+      "sha256": "9d1ffe795dec3876ee122dbbc5af41a3ea6d3b21d39badd50273a8da1973672c",
+      "size_bytes": 9566
+    },
+    {
+      "path": "cad/step/70_scenery_control_console.step",
+      "sha256": "c92c8e83f761a103d4c6ef18d090d8390a97088c00f1ecb997fbc734f817db58",
+      "size_bytes": 110437
+    },
+    {
+      "path": "cad/step/70_scenery_hanging_hose_loop.step",
+      "sha256": "a95c6ea23b9ade1720e25b56f44bb83710a8485bae3724ec4fb13937163c5378",
+      "size_bytes": 31689
+    },
+    {
+      "path": "cad/step/70_scenery_hanging_tool_canister.step",
+      "sha256": "209ff54f7213ffbe09cc3bd5a842f51f70e296f8ff114ddb098c7d7a42325ec9",
+      "size_bytes": 69676
+    },
+    {
+      "path": "cad/step/70_scenery_hood_downlight_diffuser.step",
+      "sha256": "945dfd02f9de594f90b5c3840ba41f873b74689ab02c504202441bd62de1e8e2",
+      "size_bytes": 5752
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_NE.step",
+      "sha256": "6e5757b293f5709157b68b7ca1dbecdc27152bd4caffd15e97db2fc1551b09a6",
+      "size_bytes": 141450
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_NW.step",
+      "sha256": "3b267decdd5d58341d57d995010d5e4cfcc33855d05e24bb6c8d8922a41b7d18",
+      "size_bytes": 141768
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_SE.step",
+      "sha256": "3ba01c6ab719bb58246643c13f4da74050a4addcacb102c940b8c26beb9c8d8d",
+      "size_bytes": 121015
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_SW.step",
+      "sha256": "b30260204ba1b3ed04193be754b2eee06a57a5b00c8e05808cde298bb2a13ce8",
+      "size_bytes": 141876
+    },
+    {
+      "path": "cad/step/70_scenery_hood_seam_strap.step",
+      "sha256": "2e42ab08523928261f31252a3c520afd251d6a2f8585f792d7c27841c2a61e2f",
+      "size_bytes": 24947
+    },
+    {
+      "path": "cad/step/70_scenery_rear_balcony_half.step",
+      "sha256": "517b759e2120343c9a01f89da1d07998af158e92ea0301031ccbd9c644fc96d9",
+      "size_bytes": 149351
+    },
+    {
+      "path": "cad/step/70_scenery_rear_illuminated_stair.step",
+      "sha256": "0c30533629b698f39f1033c2248bdd04bd3695012ab9db132e2e1cb67b7d51a6",
+      "size_bytes": 341450
+    },
+    {
+      "path": "cad/step/70_scenery_rear_leg_foot.step",
+      "sha256": "032727d50dbb9ae1c64a0a88cdb4e0ac0db390d4399f8ad5120865ac6b678e81",
+      "size_bytes": 24716
+    },
+    {
+      "path": "cad/step/70_scenery_rear_leg_half.step",
+      "sha256": "744bfd403f0c1f23bdb53a139b0ba00cde86802f71c4a2b92f5d8e56c506bec7",
+      "size_bytes": 48868
+    },
+    {
+      "path": "cad/step/70_scenery_retracted_claw_static.step",
+      "sha256": "7eb8a0f1dd5b27bdb71849ba9d9b993ad237b1a28164d4dbf8d3612eab84a7f5",
+      "size_bytes": 88894
+    },
+    {
+      "path": "cad/step/70_scenery_stair_balcony_join.step",
+      "sha256": "9b36e9295d644f381a296ea1cc0fca32ecc0caae0391b516ad32adcad5d70ad1",
+      "size_bytes": 31532
+    },
+    {
+      "path": "cad/step/70_scenery_stair_riser_diffuser.step",
+      "sha256": "0928bfdbccbf3f357850b4476cfc02bf503800f0b5a6ddc4c656aa1c66e65dc2",
+      "size_bytes": 15472
+    },
+    {
+      "path": "cad/step/70_scenery_tubular_hood_pier.step",
+      "sha256": "bba638f15cc8f479bed6142e24152c1c3d789bc197b4f0e83aa9789e032f1a60",
+      "size_bytes": 128962
+    },
+    {
+      "path": "drawings/Carbon-Freezing-Chamber-Build-Plan-R2.pdf",
+      "sha256": "af7519dbfa353cc7511ec9bf4df1c3ec3fdd72ff622e16bc81ad3fb9e71095b4",
+      "size_bytes": 76450028
+    },
+    {
+      "path": "drawings/Carbon-Freezing-Chamber-Dimensioned-Reference-R2.pdf",
+      "sha256": "b66cf217b4766a91cc385f7b4fa4f186e7f998e4d03a53eff6a57d6e2b661508",
+      "size_bytes": 58671
+    },
+    {
+      "path": "electronics/compile-research.py",
+      "sha256": "7d07157b4181f1b8b0b8df6c3838e4999da6ef7c04c3812fb1e1e0c0e5528379",
+      "size_bytes": 16624
+    },
+    {
+      "path": "electronics/draw-wiring.py",
+      "sha256": "15abebf43f1839efb16453580b9d2d110c8233014250b410eef4f425991c897c",
+      "size_bytes": 5434
+    },
+    {
+      "path": "electronics/electronics-bom.csv",
+      "sha256": "c614dfc2187175e8ad9c7fab84951b50f2f07f8ec0eaec3f6c7e0fb8803d72c6",
+      "size_bytes": 4013
+    },
+    {
+      "path": "electronics/electronics-plan.txt",
+      "sha256": "e1130f079a09b5590c263a43c8332c786c2bf3aef0b851a774d5afc7ac953a53",
+      "size_bytes": 24981
+    },
+    {
+      "path": "electronics/electronics-research.json",
+      "sha256": "0360e81b6bdf78ee8d263bdc7f75ed2c57442c988c7fe5133082db5ec4dd9a6d",
+      "size_bytes": 24487
+    },
+    {
+      "path": "electronics/lighting-layout-R2.csv",
+      "sha256": "eab75f7b322dbd6c57ff0404396f58930c1f2284c94b7815432b24fab7bfa4ab",
+      "size_bytes": 11189
+    },
+    {
+      "path": "electronics/lighting-routing-R2.txt",
+      "sha256": "49c2ef8b54cbaa91bb876e3da4ee24a88ff733924e6fdcd99d9b62e8858cfef2",
+      "size_bytes": 8252
+    },
+    {
+      "path": "electronics/pin-map.csv",
+      "sha256": "906edfa7cf6744c1e6572106e44523924b076db81d072242edb9ac3e8bc03192",
+      "size_bytes": 1141
+    },
+    {
+      "path": "electronics/revision-notes-R2.txt",
+      "sha256": "b9ed44098cc6fdaa7ed68efc4652485680004ac75afe01a4f03b977b83daf9c6",
+      "size_bytes": 3808
+    },
+    {
+      "path": "electronics/sources.csv",
+      "sha256": "6b7cbece9a47fdf03010c96f08e0de689952c3967986fafc2bfad32148e9946f",
+      "size_bytes": 2148
+    },
+    {
+      "path": "electronics/userguide-electronics.txt",
+      "sha256": "9f982d9a77b7c4244282c66eac07cfdd6b67545262f9094f86623a9cd3af555a",
+      "size_bytes": 17354
+    },
+    {
+      "path": "electronics/wiring-overview.pdf",
+      "sha256": "4512d3e45560c6ee04c71a10c244bb4155209a3aaf25052fa1ffe6431a35321b",
+      "size_bytes": 34041
+    },
+    {
+      "path": "electronics/wiring-overview.svg",
+      "sha256": "51ae8e117194ede2e55cb7a00bdfee81fc592c4ba715b4bc031f916f1075ae8d",
+      "size_bytes": 11301
+    },
+    {
+      "path": "electronics/wiring-review.txt",
+      "sha256": "f50fe41eb9fb4166c872bcfe007e2fed18da3de4074786253bad783d1ad53c6e",
+      "size_bytes": 9410
+    },
+    {
+      "path": "fabrication/stl/00_bearing_fit_coupon.stl",
+      "sha256": "3a7252c6fbb454e5ea2e6be6be14158c25304488517e70649780390588d9a2aa",
+      "size_bytes": 85684
+    },
+    {
+      "path": "fabrication/stl/00_dock_fit_coupon.stl",
+      "sha256": "b188adb0fa370275bf3475ab3dbca860b100676e0eb65e6975ca9fdc6ac6eee9",
+      "size_bytes": 1884
+    },
+    {
+      "path": "fabrication/stl/01_wall_corners.stl",
+      "sha256": "8985d82a952a29fa72ec89e6273e9f0341ba93955c60632b1a96dbe1f31794e6",
+      "size_bytes": 74884
+    },
+    {
+      "path": "fabrication/stl/01_wall_front_back.stl",
+      "sha256": "2e443ec2eb8027bc148f8b579ebf9cc75a9a545c2e38de7b35898f8f91065896",
+      "size_bytes": 74884
+    },
+    {
+      "path": "fabrication/stl/01_wall_sides.stl",
+      "sha256": "ab10868658478cbd54c5fc3f6fef4775dc518c305443887b34b81ce84e98e435",
+      "size_bytes": 74884
+    },
+    {
+      "path": "fabrication/stl/02_joint_strap.stl",
+      "sha256": "f14d7b66b7bf43a09de0652c8ab08ac8e88cf261beadbbb5614e7951232fba7c",
+      "size_bytes": 34684
+    },
+    {
+      "path": "fabrication/stl/03_m3_angle_bracket.stl",
+      "sha256": "df245eb323e622df75e94e015cce1632657788bc93ca60f5f0d34a2da211728b",
+      "size_bytes": 69084
+    },
+    {
+      "path": "fabrication/stl/04_base_NE.stl",
+      "sha256": "a39f8d4c575e001f7c3bd2c0ee76a247fe6abc85094977b9fe7f361d4f12822c",
+      "size_bytes": 604484
+    },
+    {
+      "path": "fabrication/stl/04_base_NW.stl",
+      "sha256": "98ffce8208597860ef4c9d04032229f1a0713a24d810371b406fd6423ab04b15",
+      "size_bytes": 604484
+    },
+    {
+      "path": "fabrication/stl/04_base_SE.stl",
+      "sha256": "810e096875fbe72fc481e4f21378fa6c34824dbd6528d22b37293c5e90f095c2",
+      "size_bytes": 604484
+    },
+    {
+      "path": "fabrication/stl/04_base_SW.stl",
+      "sha256": "34dfa6f3d6ea59b8c7cc84e54bea1697937f404669dc7f3af50994fba7da5325",
+      "size_bytes": 604484
+    },
+    {
+      "path": "fabrication/stl/05_deck_NE.stl",
+      "sha256": "7cb2689c3b446f563f72c748bdad1472a24634508ea9ee1bfbe0175214ceab9c",
+      "size_bytes": 469784
+    },
+    {
+      "path": "fabrication/stl/05_deck_NW.stl",
+      "sha256": "f29661f7adccaf0374237198c79aa05676c9649d50d44792d1f42f58f333aa04",
+      "size_bytes": 469584
+    },
+    {
+      "path": "fabrication/stl/05_deck_SE.stl",
+      "sha256": "968e928b441550ccf35fc69c494c47d73650510a189370d2a646234a3c60b4c1",
+      "size_bytes": 381184
+    },
+    {
+      "path": "fabrication/stl/05_deck_SW.stl",
+      "sha256": "02de86c8cba5b05728c39279d569c07278a4ae58af6db56390c0dd97d31e5852",
+      "size_bytes": 425984
+    },
+    {
+      "path": "fabrication/stl/06_led_window_cup.stl",
+      "sha256": "30a1f6aa608d8be8de170b3e41cd5c1617ba0429f80e691bcbf930bd5cfd5e1e",
+      "size_bytes": 6284
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_NE.stl",
+      "sha256": "9caedf09e49399178ac2c8c17787faf2bd994b0dca5728e61412c86d0d983b9c",
+      "size_bytes": 155684
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_NW.stl",
+      "sha256": "1283de65441eeb728579c56c255fd25ccb158641e2a9f410e5e44f6d207619ac",
+      "size_bytes": 155684
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_SE.stl",
+      "sha256": "c699b0bdd79d461cfdf905ec9032b49f2bb466a886e779b8ac9e1baea09eff5e",
+      "size_bytes": 110284
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_SW.stl",
+      "sha256": "6f4b84d94bfa5478ab4e403f3e708fd62d66e0241fa440450623aba42bbfc4fe",
+      "size_bytes": 103484
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_left.stl",
+      "sha256": "b48d230ffee7b22befd0ff0782092157e832400a32840a83bba4f8b620a4c51a",
+      "size_bytes": 93684
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_right.stl",
+      "sha256": "dd0a6b0a1dcf75bb1eed1ccd73be510e572c58b53d567556e8e7d30c40545ec7",
+      "size_bytes": 93684
+    },
+    {
+      "path": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "sha256": "5bda0634be78dff0328decee4e92d993472a4faffcca93ad1153701ad2a1de49",
+      "size_bytes": 85684
+    },
+    {
+      "path": "fabrication/stl/11_thrust_stool.stl",
+      "sha256": "3a1a93f6d7f70fb860b5adc3de3c8e0f218e29f4696d310771aab0a4fc666e01",
+      "size_bytes": 119684
+    },
+    {
+      "path": "fabrication/stl/12_thrust_support_plate.stl",
+      "sha256": "81ec4bdf3d91af2f8504c94e50b122033a39fbc4056c88bfd65cf8d04118d8b3",
+      "size_bytes": 119684
+    },
+    {
+      "path": "fabrication/stl/13_motor_tower_post_half.stl",
+      "sha256": "fae2901348dd437babfd4e3b6dfbded0d60241a40003ec656d05d7f2b07a872a",
+      "size_bytes": 68684
+    },
+    {
+      "path": "fabrication/stl/14_tower_joint_strap.stl",
+      "sha256": "4f81a58b45d37685ad6d385cffe55f387ebde8381fa9c13462d7f3b95eb4f433",
+      "size_bytes": 34684
+    },
+    {
+      "path": "fabrication/stl/15_z_motor_mount.stl",
+      "sha256": "25505e2381721707c2ba9c5a697498ef3cc2997a3f75a131648daef255eb8109",
+      "size_bytes": 119684
+    },
+    {
+      "path": "fabrication/stl/16_z_top_rod_bridge.stl",
+      "sha256": "da1d76208d3e0524cfde5549f33e269f383638763bfd7f3317c10283ae5c9447",
+      "size_bytes": 155684
+    },
+    {
+      "path": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "sha256": "2724f2ca0698d93f7069ea15554772c57d60d2d4d7955e4692d49f4eb50987d3",
+      "size_bytes": 17684
+    },
+    {
+      "path": "fabrication/stl/18_lift_yoke.stl",
+      "sha256": "4a6bdb333a443a7c62ba91c27784245fd999ef3147bd236f9191cea07f8b41c1",
+      "size_bytes": 130484
+    },
+    {
+      "path": "fabrication/stl/19_t8_nut_adapter.stl",
+      "sha256": "da65899be60ae272dd40fac95c2991b7b7b31c9b53fec942397d8d2756a3d136",
+      "size_bytes": 119684
+    },
+    {
+      "path": "fabrication/stl/20_pickup_dowel.stl",
+      "sha256": "6fca200e5bd7d4483a12b0737fd681f77d825313019d12fcfff10e2e351ea13b",
+      "size_bytes": 16684
+    },
+    {
+      "path": "fabrication/stl/21_manual_parking_bar.stl",
+      "sha256": "f1d32fb6c49c72ac19a64dea29284155769ba52ff20dcb71f20e980828d3e1e3",
+      "size_bytes": 2284
+    },
+    {
+      "path": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "sha256": "13dcf44e6f0d62282dab20e8baeb7fc31ce0a3d4a803f0890f03ecdd998c5c42",
+      "size_bytes": 172284
+    },
+    {
+      "path": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "sha256": "5fbd54cf840567c572b396b8ac6cf2c6e054750ead71bd1b532079539c008daa",
+      "size_bytes": 94484
+    },
+    {
+      "path": "fabrication/stl/32_two_station_shuttle.stl",
+      "sha256": "c7d11683c192a6cd0db7f5ee1f1a3ede57faa61ac9a75d9968b1c3446b08616e",
+      "size_bytes": 425884
+    },
+    {
+      "path": "fabrication/stl/33_belt_clamp_cap.stl",
+      "sha256": "4de599f452562edb9a87c0b528cb1ccd37b556fb66feaa486390b5c7f26a6e1a",
+      "size_bytes": 68684
+    },
+    {
+      "path": "fabrication/stl/34_x_motor_cradle.stl",
+      "sha256": "bde35d61d621851a67cf8355f3675e72d633038b858a7c5ccd16ae06a260a5a1",
+      "size_bytes": 170284
+    },
+    {
+      "path": "fabrication/stl/35_x_idler_pedestal.stl",
+      "sha256": "44e919661418a48a0ddb69acb1cdeb12c897a077cc5e03ae677bd2857a8d5781",
+      "size_bytes": 86484
+    },
+    {
+      "path": "fabrication/stl/40_han_figure_tray.stl",
+      "sha256": "47a2e2a16c5a9e614838b907021be71a816921f917b942e907ced03ce67bb51e",
+      "size_bytes": 77484
+    },
+    {
+      "path": "fabrication/stl/41_carbonite_tray.stl",
+      "sha256": "e6384be3b77687ec1e221f699e208b8f869ba16739d66d4d707bc3bd08b4d443",
+      "size_bytes": 71484
+    },
+    {
+      "path": "fabrication/stl/42_figure_back_support.stl",
+      "sha256": "cb71df2233216b29818f16608a1593e957cc3f0508e9814f5cdd52a07f8a77d6",
+      "size_bytes": 44684
+    },
+    {
+      "path": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "sha256": "1d99dd8305eeac16aae40bf666b963416b58eeaea375881272e392968772322c",
+      "size_bytes": 73684
+    },
+    {
+      "path": "fabrication/stl/51_electronics_standoff.stl",
+      "sha256": "d25823763a5a7a63ae288a673fbd5902a13b36e9f7a4fa8ca638fe94e4b17a97",
+      "size_bytes": 17684
+    },
+    {
+      "path": "fabrication/stl/52_adjustable_switch_bracket.stl",
+      "sha256": "7fbdc3e853aaefc509be0844b867080f91fd8e71b3ff8724753a2a1d0d28be47",
+      "size_bytes": 37084
+    },
+    {
+      "path": "fabrication/stl/53_limit_switch_striker.stl",
+      "sha256": "cd937ece206f90fecc3718b3a5a83ec7b774088550e638528ee2499a8f616004",
+      "size_bytes": 18084
+    },
+    {
+      "path": "fabrication/stl/54_wire_clip.stl",
+      "sha256": "1fa63e06179b53f01a673197a48cf81a704fed262aab0e6b12c8a17390c9cf54",
+      "size_bytes": 19284
+    },
+    {
+      "path": "fabrication/stl/55_clear_guard_corner.stl",
+      "sha256": "25c9f8e45526d1101988c1d94e3e36d5dd54127c4738b1f96904a2871704bbe5",
+      "size_bytes": 36884
+    },
+    {
+      "path": "fabrication/stl/56_clear_guard_lid_frame.stl",
+      "sha256": "48d3b80e1047c9adab673e347ee8081167642295a297e2aecec2564b01c0adce",
+      "size_bytes": 69684
+    },
+    {
+      "path": "fabrication/stl/62_base_and_stair_foot.stl",
+      "sha256": "bfcc7d0286283736655e1fecc3799e7731163a52be66c4835ad8b05e6f62c944",
+      "size_bytes": 50484
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "sha256": "47209d027bf7af028318c411d6676a151426f6da3bfed374596b8f805712d41b",
+      "size_bytes": 684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_join_strap.stl",
+      "sha256": "f9b15d059c5908e6340ca057a62e855eb36cd199e0c14e612ae120c5235f0806",
+      "size_bytes": 34684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "sha256": "2796d51eae62419b998a84f2d9547054c46566b21420e8df102a28c8dd221676",
+      "size_bytes": 239884
+    },
+    {
+      "path": "fabrication/stl/70_scenery_carbonite_block_stylized.stl",
+      "sha256": "4912c3e9262bc545dc717c9394da501b95bd6667e099ef9b489a509d34634555",
+      "size_bytes": 347384
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_left.stl",
+      "sha256": "0afb01ab57b22ac8345c438aa51d7b407bd1cf6497e14f0c90e8ae640c19db6f",
+      "size_bytes": 60284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_right.stl",
+      "sha256": "861ac5c37935cadf91c98f0633f8124bc97633bdf2efffa70419e5ef51b57003",
+      "size_bytes": 60284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "sha256": "41747d4bdab38a63638359a342c3a426f33da9ef47ea9b901853cd52719bb1bc",
+      "size_bytes": 33684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_control_console.stl",
+      "sha256": "8ede0c17184677de0a10fef8446107b29f62002c1abb995ce1c9d59d5b4adc35",
+      "size_bytes": 122084
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "sha256": "bda068e7620c2f0b0859b1be61c76321e2bc83691d95f11aa4703bd31fcc2141",
+      "size_bytes": 48284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "sha256": "215288d4efdccdd9422feeba2521b273d24e1397c0b43b590fe8118ea871cdab",
+      "size_bytes": 136384
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "sha256": "dfd8d78060b7726a350018a1e5c868d0512bfeadec0859cf6a0b2a9ace967097",
+      "size_bytes": 16684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_NE.stl",
+      "sha256": "055797e3b650a55ccb186c06a472e50469169d19cc21e5a6b293942074337936",
+      "size_bytes": 217284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_NW.stl",
+      "sha256": "c3fd58bf9df52bada2e6ba1ae9cddccb4393fa8c80b850f7eab7b0f77eeb78bb",
+      "size_bytes": 217284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+      "sha256": "09c6763b37bcf3629f87c763badd720cfe4323f4c2cef72608c9ff6cf62b0e1b",
+      "size_bytes": 199484
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_SW.stl",
+      "sha256": "ccc521a1eae68d84ff40483aa51c360bc04dce2c277912169f52dc846efe9b1f",
+      "size_bytes": 217284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "sha256": "0a4a7a785642e08c3c89fe21f0d2e7c9f3d73e912a00d3ea71acb6b25e5cf619",
+      "size_bytes": 34684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "sha256": "4a665fe58bf4f223fa9addf69fb53856dd3682037585ecb205971302f656f6c9",
+      "size_bytes": 175484
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_illuminated_stair.stl",
+      "sha256": "08b5e308596bb11b1138d159f67765b023434ccccc36f60ef59754ba57325ef2",
+      "size_bytes": 412284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "sha256": "ffdbb4882d26f2fa035ffec4e60a0bb9f894cc104f7276338332e72065de5fc4",
+      "size_bytes": 34484
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "sha256": "d7e7a9bfc1fa17e385bb70a615aab08c88aa25ee7d2821675db38e8ff7027505",
+      "size_bytes": 19284
+    },
+    {
+      "path": "fabrication/stl/70_scenery_retracted_claw_static.stl",
+      "sha256": "89a9cd65b181e4e5a117331e6be25e94340f4f33efe240bea7ad7067b055dae5",
+      "size_bytes": 54684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "sha256": "fb7e558b08b23232296e656a112bc71d00eac75c4d4abd8c1e9fb1415532512f",
+      "size_bytes": 35084
+    },
+    {
+      "path": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "sha256": "2a1617a457a2d288aa45225d64f3bca1d200f54bd9cd0bf191d3666afcff1d02",
+      "size_bytes": 684
+    },
+    {
+      "path": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "sha256": "3d01c4fd6a119f64ed6c5b38626010639537b8031312b8e41eea193410c19ec6",
+      "size_bytes": 154884
+    },
+    {
+      "path": "machine-rules.json",
+      "sha256": "e288d5010bce106cf4d338876f5a105522862d80f265b69fccb4535218aaf325",
+      "size_bytes": 535
+    },
+    {
+      "path": "parts.csv",
+      "sha256": "d83725913ce52d0db444b8f03a4b395f1b0bdb6ad08e7a3adb7ccc381c66f55c",
+      "size_bytes": 22710
+    },
+    {
+      "path": "parts.json",
+      "sha256": "96136ad6212de453296068a454c3cb3fe68e97284b66448cff6549bbee64e30d",
+      "size_bytes": 116576
+    },
+    {
+      "path": "previews/catalog/00_bearing_fit_coupon_detail.png",
+      "sha256": "837c8d3b3545af8b2d31695873f3e9b29fc2d16fa1829edc9883b490d443c938",
+      "size_bytes": 61376
+    },
+    {
+      "path": "previews/catalog/00_bearing_fit_coupon_iso.png",
+      "sha256": "d7c052994f93da0841561ec880a549e38dbe4389ad9e00b4741cd5cc8c1aaf3d",
+      "size_bytes": 159303
+    },
+    {
+      "path": "previews/catalog/00_dock_fit_coupon_detail.png",
+      "sha256": "56b65d83ccbdae223455581e343de19de1b8a82d52471bd8c3947508740505f0",
+      "size_bytes": 82108
+    },
+    {
+      "path": "previews/catalog/00_dock_fit_coupon_iso.png",
+      "sha256": "d8e8417f1052a2fb01688f7ec80c88fcf888322eff36995350ff8dcc79daf8d9",
+      "size_bytes": 130414
+    },
+    {
+      "path": "previews/catalog/01_wall_corners_detail.png",
+      "sha256": "f661a6c63033e4198eacad43010c2f3186de3d8347279a4e9760841989ab73f3",
+      "size_bytes": 53415
+    },
+    {
+      "path": "previews/catalog/01_wall_corners_iso.png",
+      "sha256": "fa87be7eb09ef9e58817ee212abeab533470abbd38fbb0b627833af48594c30f",
+      "size_bytes": 115768
+    },
+    {
+      "path": "previews/catalog/01_wall_front_back_detail.png",
+      "sha256": "9e8173ae1d1ccd137467408fb2b16ae6d39a31827c11ad2dccee40df3a9fbb58",
+      "size_bytes": 93188
+    },
+    {
+      "path": "previews/catalog/01_wall_front_back_iso.png",
+      "sha256": "58ccdf237e754611a3795bdff076b37196aa98ca6bb0874e8eb8a6c8ff5a9e44",
+      "size_bytes": 164376
+    },
+    {
+      "path": "previews/catalog/01_wall_sides_detail.png",
+      "sha256": "b84dc2b2abc5ac8bf80eac471facb1723899cf4559ed198e3609f195165dbe05",
+      "size_bytes": 82388
+    },
+    {
+      "path": "previews/catalog/01_wall_sides_iso.png",
+      "sha256": "719bf0e13dec060642b6b49d857cbe294699d6dcf439f09c95e1ab2a8c43fe53",
+      "size_bytes": 151950
+    },
+    {
+      "path": "previews/catalog/02_joint_strap_detail.png",
+      "sha256": "6e99244e101634a423c63d5dcd0c79de5a23786deef94e344023c3dfaf6750b8",
+      "size_bytes": 71517
+    },
+    {
+      "path": "previews/catalog/02_joint_strap_iso.png",
+      "sha256": "129cbedc22daeed8c5738bc88e28960d9cd222f3d2c165d73a9b2d21b53ef02a",
+      "size_bytes": 165797
+    },
+    {
+      "path": "previews/catalog/03_m3_angle_bracket_detail.png",
+      "sha256": "eb8e6666ac2c8483abda2a42ce88d6f9e9c7f4a2a2b0f1a0084cc8c3e3edaf52",
+      "size_bytes": 145220
+    },
+    {
+      "path": "previews/catalog/03_m3_angle_bracket_iso.png",
+      "sha256": "2d87cfeebbd6d97303ce178802180fe3df1652586f88e12cd37efa01d8c08889",
+      "size_bytes": 218775
+    },
+    {
+      "path": "previews/catalog/04_base_NE_detail.png",
+      "sha256": "0ff6d1d4c8a532d972cf80296c1b384eac6f7847855740eab397b852d252be3c",
+      "size_bytes": 134572
+    },
+    {
+      "path": "previews/catalog/04_base_NE_iso.png",
+      "sha256": "2dd108e31c9a04c92ebdd6785e87f8e835bb663cae34c248dfd6788b556366a0",
+      "size_bytes": 196147
+    },
+    {
+      "path": "previews/catalog/04_base_NW_detail.png",
+      "sha256": "5def7e9693e4b3f6e8af9e2c912413a11b4eddde5e066bccb58c0591d1785944",
+      "size_bytes": 135249
+    },
+    {
+      "path": "previews/catalog/04_base_NW_iso.png",
+      "sha256": "e2022e6429e55df704421df2c0f79ab1c4c32d7d25bebc1f0cdae4654d9e1907",
+      "size_bytes": 197953
+    },
+    {
+      "path": "previews/catalog/04_base_SE_detail.png",
+      "sha256": "e6b3cc78a71d7e8da793ad67f910b9f42c318e874b64c5adb1bad0383387dfd8",
+      "size_bytes": 134925
+    },
+    {
+      "path": "previews/catalog/04_base_SE_iso.png",
+      "sha256": "ddfe3c6243a144eaff50365e84e21a64814c6ce3640e2dcbb75de19f5b2cf2a6",
+      "size_bytes": 196359
+    },
+    {
+      "path": "previews/catalog/04_base_SW_detail.png",
+      "sha256": "4228e8e44720814a5671a71475b3814c332ec04390217703adb21f4603160900",
+      "size_bytes": 134521
+    },
+    {
+      "path": "previews/catalog/04_base_SW_iso.png",
+      "sha256": "2c09f75f47a79ab40e29c5c6c396f75ad7d101947bf7342a26770cb9454417b9",
+      "size_bytes": 196633
+    },
+    {
+      "path": "previews/catalog/05_deck_NE_detail.png",
+      "sha256": "b2e00134f72178e61877e8d38d98d444ece51c78dd51fa0e7b902a7263f0fc6b",
+      "size_bytes": 119909
+    },
+    {
+      "path": "previews/catalog/05_deck_NE_iso.png",
+      "sha256": "48cf25d8e26f70ad5970836f29f9da32b539a5497804a60f9fbba57425170194",
+      "size_bytes": 207948
+    },
+    {
+      "path": "previews/catalog/05_deck_NW_detail.png",
+      "sha256": "36e38dc5d560cd492edf87948bd296e8d19fe67cb9f5a699feba17d5f35076e0",
+      "size_bytes": 120770
+    },
+    {
+      "path": "previews/catalog/05_deck_NW_iso.png",
+      "sha256": "8250304e63e796bcfb3fe983b5892f7e77fd8114b5ec860ac5bb7ff05760de5e",
+      "size_bytes": 211157
+    },
+    {
+      "path": "previews/catalog/05_deck_SE_detail.png",
+      "sha256": "498aa4033bf8ac3b32fc524f012003bdca2d117c9dd8865857620da5abe4c610",
+      "size_bytes": 121960
+    },
+    {
+      "path": "previews/catalog/05_deck_SE_iso.png",
+      "sha256": "3e2f6ba80bc73d5a516a1603099d4a8d4cfc7434e44ca7457f4008d0f5ddf46b",
+      "size_bytes": 210201
+    },
+    {
+      "path": "previews/catalog/05_deck_SW_detail.png",
+      "sha256": "5da6f2625f91360914f3ab2f064e470b70bad7305b858c1be560973319664846",
+      "size_bytes": 118555
+    },
+    {
+      "path": "previews/catalog/05_deck_SW_iso.png",
+      "sha256": "27b6937a4ad3974d761592a2fe597b8cb4cfa9b3680a41295feaa384f5dfb4ff",
+      "size_bytes": 206472
+    },
+    {
+      "path": "previews/catalog/06_led_window_cup_detail.png",
+      "sha256": "ad55a1824e94b38ea41c14747408262ff8e2c1e4a3cbf9a3f973173d179418be",
+      "size_bytes": 107965
+    },
+    {
+      "path": "previews/catalog/06_led_window_cup_iso.png",
+      "sha256": "bc9d550732e4f9135e862d2f595279577a294eafcc536952d9b66defd50dc706",
+      "size_bytes": 270003
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_NE_detail.png",
+      "sha256": "32e961fdc38a6b810d9fc705fc39b2716b0dc9ff367c8e70c4a03798e1402217",
+      "size_bytes": 102741
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_NE_iso.png",
+      "sha256": "4ebfdd3aade393dad401cf5a891d7e78c603d012dc5c367bf4aa145292c27474",
+      "size_bytes": 144414
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_NW_detail.png",
+      "sha256": "cf93c686676966be87d43476c1fcf4b3671f63e7008c7e6676a38cd2b86eccac",
+      "size_bytes": 100124
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_NW_iso.png",
+      "sha256": "6fa68a5543d1a85dc1c59f0650784a9a94d0ba4d3e691df34af404d909cfa566",
+      "size_bytes": 152271
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_SE_detail.png",
+      "sha256": "813b3d01f2af2addd9aec601ac1e2a076051a4d36c1024a5197ff492cd05fd30",
+      "size_bytes": 104350
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_SE_iso.png",
+      "sha256": "ab479ba23af2d505b7ccd5ee4377217980128ea6cc744db2264abd7edeada66a",
+      "size_bytes": 156205
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_SW_detail.png",
+      "sha256": "f41add6328b92df98932a1c32cbf90a4589a3fcb134c208fb54e64b37b81774a",
+      "size_bytes": 102296
+    },
+    {
+      "path": "previews/catalog/07_grille_diffuser_SW_iso.png",
+      "sha256": "31717130fd58a060e5776b290d018d73fe53a343120aba92d4a1689899feee2b",
+      "size_bytes": 141539
+    },
+    {
+      "path": "previews/catalog/08_circular_pit_collar_left_detail.png",
+      "sha256": "bfc113035dadb4988e293b26ab7d03d012b69cec1a3105bf0b64aac49d8030fd",
+      "size_bytes": 29794
+    },
+    {
+      "path": "previews/catalog/08_circular_pit_collar_left_iso.png",
+      "sha256": "e31057d1c778ff916f6b8f7756b6f2fbaabfd774bd7bda780a43de07ce8678ad",
+      "size_bytes": 98648
+    },
+    {
+      "path": "previews/catalog/08_circular_pit_collar_right_detail.png",
+      "sha256": "22d6434862d2ef77ca42cd1c025df85a725d55068a92e0924074d6999310a26e",
+      "size_bytes": 29933
+    },
+    {
+      "path": "previews/catalog/08_circular_pit_collar_right_iso.png",
+      "sha256": "445af94b26ae5298aa2918b3c5d9ef007feabd4d90725ddb60fa9c48301fcd22",
+      "size_bytes": 97858
+    },
+    {
+      "path": "previews/catalog/10_z_lower_rod_mount_detail.png",
+      "sha256": "b24cdc2f188b6e525c2db1a12130b31eb46cce4649a5a7ca9906b41739aeeecb",
+      "size_bytes": 111158
+    },
+    {
+      "path": "previews/catalog/10_z_lower_rod_mount_iso.png",
+      "sha256": "0beba39ffbef99015e157734c7b35ad53a26cf970d15e9227c1f7de439391127",
+      "size_bytes": 340921
+    },
+    {
+      "path": "previews/catalog/11_thrust_stool_detail.png",
+      "sha256": "ca7652f08a947ef9af40c0fe51ea3a431e33f5c423993b6b60a99a791399b0cb",
+      "size_bytes": 112834
+    },
+    {
+      "path": "previews/catalog/11_thrust_stool_iso.png",
+      "sha256": "bd626afd8d17552001df5270592797af1d136504bf818197b224ba6fa16b0cd9",
+      "size_bytes": 304025
+    },
+    {
+      "path": "previews/catalog/12_thrust_support_plate_detail.png",
+      "sha256": "140a6eeb0dbf7d20ba003806e33f4f5278d8cbf454858295f38b85b7291f19ae",
+      "size_bytes": 126270
+    },
+    {
+      "path": "previews/catalog/12_thrust_support_plate_iso.png",
+      "sha256": "adea3ec004d99fa62677bba90f3d69535cb1d3fe104a938300c16681a37e8608",
+      "size_bytes": 242681
+    },
+    {
+      "path": "previews/catalog/13_motor_tower_post_half_detail.png",
+      "sha256": "cb546de01427670d6eb6f91f5c5ac91966c30a5391e126a2f48de4b43ffd5095",
+      "size_bytes": 29291
+    },
+    {
+      "path": "previews/catalog/13_motor_tower_post_half_iso.png",
+      "sha256": "f2428c81e27de086086773d531187fa1d767d8c63af2356d371aefa24e8e2ed9",
+      "size_bytes": 92927
+    },
+    {
+      "path": "previews/catalog/14_tower_joint_strap_detail.png",
+      "sha256": "7cdb3a46e0263e412f71ce9a3606dc875f193244f872004ebad5381f4ae21c16",
+      "size_bytes": 63337
+    },
+    {
+      "path": "previews/catalog/14_tower_joint_strap_iso.png",
+      "sha256": "d024e84cf232785ea5ce155a84865a1cba70a968a225cc9821e24cb76735331d",
+      "size_bytes": 136776
+    },
+    {
+      "path": "previews/catalog/15_z_motor_mount_detail.png",
+      "sha256": "9de7d5c50e729b9f0869d171a5f3b35ab70d4c33d8f25b95649bc0cacebc5000",
+      "size_bytes": 92898
+    },
+    {
+      "path": "previews/catalog/15_z_motor_mount_iso.png",
+      "sha256": "2f4f48292774a3b1b85087a70cdc5f435ac0147ddf2189729cc0c1d740df931b",
+      "size_bytes": 176646
+    },
+    {
+      "path": "previews/catalog/16_z_top_rod_bridge_detail.png",
+      "sha256": "0e3e6a92c100e716807c5906a29b9bee7a46df6ed2c0e68ab11ef133fefacf3f",
+      "size_bytes": 42593
+    },
+    {
+      "path": "previews/catalog/16_z_top_rod_bridge_iso.png",
+      "sha256": "d377d15f69e3f73e684c7fed6bf857d1962291326e1a1fc8deead41789788004",
+      "size_bytes": 146424
+    },
+    {
+      "path": "previews/catalog/17_z_lower_hard_stop_detail.png",
+      "sha256": "4840e952ef53f1ffc9c3de45587755ad07ea5c10f7372ee024cd2ebf5c3f56eb",
+      "size_bytes": 104428
+    },
+    {
+      "path": "previews/catalog/17_z_lower_hard_stop_iso.png",
+      "sha256": "3329fc55dc6d96bd8986ddd1a8da930eb40c31eeebc8b128b235868b15da1b57",
+      "size_bytes": 295631
+    },
+    {
+      "path": "previews/catalog/18_lift_yoke_detail.png",
+      "sha256": "76106fc8134fde5e8389ca6704d1a562a4fe6a184f4013d2367f18e1adf1f44e",
+      "size_bytes": 56226
+    },
+    {
+      "path": "previews/catalog/18_lift_yoke_iso.png",
+      "sha256": "f90fd8a5c5add446334b3fd319f55d59def238288a444c0886d5f4255bd3d64e",
+      "size_bytes": 188954
+    },
+    {
+      "path": "previews/catalog/19_t8_nut_adapter_detail.png",
+      "sha256": "71c4ceb64e3404452984dcb0445e7f1eb36b9203b6d63cb9f69da61c6905c7e6",
+      "size_bytes": 157051
+    },
+    {
+      "path": "previews/catalog/19_t8_nut_adapter_iso.png",
+      "sha256": "5166f0c26e6fc8daa9b5dcb1322853bf8db8cac9cd0e39d414b5af20a4850d97",
+      "size_bytes": 253666
+    },
+    {
+      "path": "previews/catalog/20_pickup_dowel_detail.png",
+      "sha256": "a64cf81e5305f3d8cc3b9d51d17a9bdbd1100a6a7670e255c32412a64c61aa00",
+      "size_bytes": 185482
+    },
+    {
+      "path": "previews/catalog/20_pickup_dowel_iso.png",
+      "sha256": "ef562491adc2db25521065b483a34c5ce7c6d37383084275140a40d8fccea1f9",
+      "size_bytes": 206460
+    },
+    {
+      "path": "previews/catalog/21_manual_parking_bar_detail.png",
+      "sha256": "c0b4e76eef6cd53e01b6e78a0785f9f36c4cfc783a6d3f1753066959a21c7a77",
+      "size_bytes": 19705
+    },
+    {
+      "path": "previews/catalog/21_manual_parking_bar_iso.png",
+      "sha256": "6c81d51c78821ca1f4af31a08eb0346af6c9b8189cd569e2a530c7dae04d3ecb",
+      "size_bytes": 75087
+    },
+    {
+      "path": "previews/catalog/30_x_dual_rod_endstand_detail.png",
+      "sha256": "6addd8951d6f930e04b17211a31c8d25075a2a0bbf4af6d6c3359057896c5fb8",
+      "size_bytes": 59057
+    },
+    {
+      "path": "previews/catalog/30_x_dual_rod_endstand_iso.png",
+      "sha256": "818cab7d57925bba6e387e3a59b594aaaff53ac26f99c1614e0b563441a4925d",
+      "size_bytes": 154620
+    },
+    {
+      "path": "previews/catalog/31_x_lm8uu_clamp_half_detail.png",
+      "sha256": "4656f8f16bb6468cd8f1026f559b4bbb891910cf062bdabedcbc1ff75b2610b7",
+      "size_bytes": 170132
+    },
+    {
+      "path": "previews/catalog/31_x_lm8uu_clamp_half_iso.png",
+      "sha256": "3bf811d92362a385d0ba7ed7dabe2ff06a56d7a488f503eca4648dcafb896bf3",
+      "size_bytes": 378197
+    },
+    {
+      "path": "previews/catalog/32_two_station_shuttle_detail.png",
+      "sha256": "cbb8758224c195e6a0dce99035295328efab2621004bac14d4fafda79426b5e3",
+      "size_bytes": 96837
+    },
+    {
+      "path": "previews/catalog/32_two_station_shuttle_iso.png",
+      "sha256": "d1c9ebe039b5c120c6957883179546754c5c41b700c4183d25a7cc314fc0f11c",
+      "size_bytes": 168914
+    },
+    {
+      "path": "previews/catalog/33_belt_clamp_cap_detail.png",
+      "sha256": "38be8fac314d034e29726e8ca18d11c022d53fb1934ef177ab60be0178b66455",
+      "size_bytes": 129610
+    },
+    {
+      "path": "previews/catalog/33_belt_clamp_cap_iso.png",
+      "sha256": "6c52a2225e324631f7981a5e90f612b33f2ea1246649dcdc1b43e5416a763bd3",
+      "size_bytes": 285115
+    },
+    {
+      "path": "previews/catalog/34_x_motor_cradle_detail.png",
+      "sha256": "abca1ddb447b076797843537d7aed038164ca9c586e465a1bc0cdba494c196a2",
+      "size_bytes": 143900
+    },
+    {
+      "path": "previews/catalog/34_x_motor_cradle_iso.png",
+      "sha256": "e89b9f761a3678b788a398e391c0eb374a0a2cd304b2621be6b7123fd88646ed",
+      "size_bytes": 239237
+    },
+    {
+      "path": "previews/catalog/35_x_idler_pedestal_detail.png",
+      "sha256": "2e6427b261b4e37471566afaf0b94521111b9cf4173d44c13a254030e6db4a7a",
+      "size_bytes": 133103
+    },
+    {
+      "path": "previews/catalog/35_x_idler_pedestal_iso.png",
+      "sha256": "a94a61bc98b286af5ed1ce3535dd07bde5061d7394a17e262420fb4d2aadcd1e",
+      "size_bytes": 175702
+    },
+    {
+      "path": "previews/catalog/40_han_figure_tray_detail.png",
+      "sha256": "f3754ec77bb6a129daa183f5a4afcb40437e96e4ee7c900dc70f3f78019f9519",
+      "size_bytes": 139797
+    },
+    {
+      "path": "previews/catalog/40_han_figure_tray_iso.png",
+      "sha256": "e3e492305a7515a6b9d6c8f9e10c99135cd15191d4b3342849174926295597e4",
+      "size_bytes": 199939
+    },
+    {
+      "path": "previews/catalog/41_carbonite_tray_detail.png",
+      "sha256": "c0447f5acac8c4d6d3f414cafb526ea2ac286a23ba4ee10a8c98ddef57267016",
+      "size_bytes": 143521
+    },
+    {
+      "path": "previews/catalog/41_carbonite_tray_iso.png",
+      "sha256": "3af9676e5c41d1c59e8e44a8bfa5e2a6517bff4d71fbdba9efa9c5ebd6fe9ef2",
+      "size_bytes": 205457
+    },
+    {
+      "path": "previews/catalog/42_figure_back_support_detail.png",
+      "sha256": "afe28c0ee41de651ef2c5f6fe9081774e46c338dcf0587479eeacaae4767f18d",
+      "size_bytes": 25930
+    },
+    {
+      "path": "previews/catalog/42_figure_back_support_iso.png",
+      "sha256": "ff9749e222a58f63056eb6de3fe019df32c6f2cefa59cf2fc7d29776248e16ea",
+      "size_bytes": 69037
+    },
+    {
+      "path": "previews/catalog/50_electronics_mounting_tray_detail.png",
+      "sha256": "c6625b7b5996945c97be6e1619cd6d6f2134b6edeb22323d6bc6fb79a0ff0a5a",
+      "size_bytes": 137408
+    },
+    {
+      "path": "previews/catalog/50_electronics_mounting_tray_iso.png",
+      "sha256": "315cd1cf6c0abfa2b922f75476115d897fabb285cf3cce2ec81b526c00990fa8",
+      "size_bytes": 192836
+    },
+    {
+      "path": "previews/catalog/51_electronics_standoff_detail.png",
+      "sha256": "e464b8b11c2da01154ed1e1a1807976c197c6c956da0a53c8effba7005f403f0",
+      "size_bytes": 133812
+    },
+    {
+      "path": "previews/catalog/51_electronics_standoff_iso.png",
+      "sha256": "a758ff8a615354fb131ea93e897b3c5f8c31b999ae76bbcf4d99821f3e7b8ffb",
+      "size_bytes": 230113
+    },
+    {
+      "path": "previews/catalog/52_adjustable_switch_bracket_detail.png",
+      "sha256": "c3f5c6af53453494cc2936cb8c56fe82cab36a0ce2fb8fd396ab34cbdbf96405",
+      "size_bytes": 143586
+    },
+    {
+      "path": "previews/catalog/52_adjustable_switch_bracket_iso.png",
+      "sha256": "391734ac21f20c830ed94488a7717d0fbf6d00c1a8c1034f941ef93add270f33",
+      "size_bytes": 228894
+    },
+    {
+      "path": "previews/catalog/53_limit_switch_striker_detail.png",
+      "sha256": "478751ef930a1a3815276fecd9c5d74463ba84adef605ef95186a39785695fdd",
+      "size_bytes": 132025
+    },
+    {
+      "path": "previews/catalog/53_limit_switch_striker_iso.png",
+      "sha256": "4952cc105f06833bc710f71618d624ab0d38726d05a55301f9db72866e4a333e",
+      "size_bytes": 162630
+    },
+    {
+      "path": "previews/catalog/54_wire_clip_detail.png",
+      "sha256": "e4fd6966feb1687c468f5599ee6c9a29e9d6fc655e6a5de2b5b0e865a4e5a90d",
+      "size_bytes": 134062
+    },
+    {
+      "path": "previews/catalog/54_wire_clip_iso.png",
+      "sha256": "bf94d9a3de198dd6535498e62ff7a0fcb2e0344599d4ce3b47b579df69966ffa",
+      "size_bytes": 252198
+    },
+    {
+      "path": "previews/catalog/55_clear_guard_corner_detail.png",
+      "sha256": "877afe1c33fa47039b0452f57efbb9f917aed043af40fff52f10d44f0eb4767b",
+      "size_bytes": 137514
+    },
+    {
+      "path": "previews/catalog/55_clear_guard_corner_iso.png",
+      "sha256": "53e88e5883b43b6dda151c3a020cb43e1eed3b0ce2471596f57cc12777b6e477",
+      "size_bytes": 62938
+    },
+    {
+      "path": "previews/catalog/56_clear_guard_lid_frame_detail.png",
+      "sha256": "e18531f6e88c04f3f0965d46e16ee88b38320678e44ed543cff89afd4ed3493d",
+      "size_bytes": 51657
+    },
+    {
+      "path": "previews/catalog/56_clear_guard_lid_frame_iso.png",
+      "sha256": "11df636ceacdcf1dc121aa8275329576ab6049ad6f57bd68d2eded007fb58673",
+      "size_bytes": 101146
+    },
+    {
+      "path": "previews/catalog/62_base_and_stair_foot_detail.png",
+      "sha256": "5a86a5f2ca10edce1e362c6a018742b00264e68325bc4290d759e04b02b102c4",
+      "size_bytes": 109353
+    },
+    {
+      "path": "previews/catalog/62_base_and_stair_foot_iso.png",
+      "sha256": "10dd2c8381894871bf4116f943cca55a4635b106b5457ebbd96f3c1157355f72",
+      "size_bytes": 289036
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_fascia_diffuser_detail.png",
+      "sha256": "7eb6040d0d5443a300d9d446e0beb3acee05e4dd4b8ca54dfa84d92e61b35449",
+      "size_bytes": 18704
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_fascia_diffuser_iso.png",
+      "sha256": "93282525f5cb1f13f80528efda0ee84adf818d37c9bacba7a0fde32a0bf23953",
+      "size_bytes": 57838
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_join_strap_detail.png",
+      "sha256": "e97e418cda53375a3e2a77fc15dab4ece6ed48e4e74008068835fac2283dcd21",
+      "size_bytes": 85340
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_join_strap_iso.png",
+      "sha256": "cf19a81fedaf1eb3af49537a1ae982cec935a218e60b15fe54f68b58c211edd8",
+      "size_bytes": 204578
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_triple_rail_detail.png",
+      "sha256": "7726b3ca068fec1320ab4795ae8d544e0e7398fc1cbb5bdae1b7ffbd89115cd5",
+      "size_bytes": 49989
+    },
+    {
+      "path": "previews/catalog/70_scenery_balcony_triple_rail_iso.png",
+      "sha256": "0ec82b34b6235fe76f944202ee0913f5346fd552a7d9a5e047670ccd20e1c633",
+      "size_bytes": 196643
+    },
+    {
+      "path": "previews/catalog/70_scenery_carbonite_block_stylized_detail.png",
+      "sha256": "5f29e4eb21a50440119714ba1d7310254f11eaf783b419fc6f3513902d717b04",
+      "size_bytes": 84322
+    },
+    {
+      "path": "previews/catalog/70_scenery_carbonite_block_stylized_iso.png",
+      "sha256": "e8e06f16958b151f079796b9fa693fc99ab56de9463f35483fc5b3fb2fe0f961",
+      "size_bytes": 225986
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_left_detail.png",
+      "sha256": "2f83ca4c57d3babdb9d9db7d15a9eb0bec4247a2e200523cc9dbf5e4d938cdde",
+      "size_bytes": 37482
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_left_iso.png",
+      "sha256": "ea89485906f84f388fe8ed53ae363ed19624f23adf697cbd29e4ab883dfeedbb",
+      "size_bytes": 110978
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_right_detail.png",
+      "sha256": "6a09a1ddf36024ae151c9c5bb131df1d6dbc07307c86a4d792608a1afc1e8368",
+      "size_bytes": 37440
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_right_iso.png",
+      "sha256": "e4315280f27b0b39ec6e31833e6675c09aab7e297415b3323c878525394cd29c",
+      "size_bytes": 110551
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_standoff_detail.png",
+      "sha256": "2fd9c8eb6ea8a80dea485da65c2b9bca0679c7c50f8d5c3603cac5de36cc6a59",
+      "size_bytes": 111757
+    },
+    {
+      "path": "previews/catalog/70_scenery_claw_bridge_standoff_iso.png",
+      "sha256": "097e7282f9048639f68af705c6a7937c1c83ca22566a65a3e76150cd1f067834",
+      "size_bytes": 129274
+    },
+    {
+      "path": "previews/catalog/70_scenery_control_console_detail.png",
+      "sha256": "fde719b8d8c1cc9299acc15fc839627913f649d4c1dc0f423d4de430f13328a5",
+      "size_bytes": 209524
+    },
+    {
+      "path": "previews/catalog/70_scenery_control_console_iso.png",
+      "sha256": "103ef7e1d62ec03cff32789039ef9ebf00fa7a9cf2113002565bc900a5660323",
+      "size_bytes": 255887
+    },
+    {
+      "path": "previews/catalog/70_scenery_hanging_hose_loop_detail.png",
+      "sha256": "4c6c21bed69971fc8a386c490a42f2a28c389fe55f2c82c04c878ce1e8cc9152",
+      "size_bytes": 86022
+    },
+    {
+      "path": "previews/catalog/70_scenery_hanging_hose_loop_iso.png",
+      "sha256": "6807396fe92577976772a9e8aa278da5d9c94474cbf6f3ccc17e3ca8e1893aff",
+      "size_bytes": 163173
+    },
+    {
+      "path": "previews/catalog/70_scenery_hanging_tool_canister_detail.png",
+      "sha256": "2063795cb0d0da641af71c7087e131224c0fcab23a33c2d6254f2f292595fcaf",
+      "size_bytes": 194590
+    },
+    {
+      "path": "previews/catalog/70_scenery_hanging_tool_canister_iso.png",
+      "sha256": "3e4c74715f6046153d11fa65b34cfb1fc878d96f1d30240f2269f6a78a121379",
+      "size_bytes": 217885
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_downlight_diffuser_detail.png",
+      "sha256": "fa7f83a812fde2eefd032d622243ae01255a7a2d62c0866977241028f3ba6472",
+      "size_bytes": 114089
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_downlight_diffuser_iso.png",
+      "sha256": "1fc2efae72cff9718a7d24ae4db34f3e1bcc9172584bc5ebd0d9d07281659e98",
+      "size_bytes": 171597
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_NE_detail.png",
+      "sha256": "7d385845ed2ac52a14456c5b551994e9d4c95f2837617e5c6015d51f1a901b7f",
+      "size_bytes": 47537
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_NE_iso.png",
+      "sha256": "a830772ed93c5ed7808151b2729254346502dd22be31635e6c42994d071e7450",
+      "size_bytes": 137018
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_NW_detail.png",
+      "sha256": "d9c2e6be9bffbbf49a9ed5c6f17a6b0d4f4bb0e5681a2e2478bcf5668992ca08",
+      "size_bytes": 47650
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_NW_iso.png",
+      "sha256": "285c20a602b9488776ef9caa4dca826cef48315c317a09f2e85dc2b837ca1ebb",
+      "size_bytes": 201272
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_SE_detail.png",
+      "sha256": "d29c5eebcf56a76d6e860e1d96c092c4409596b141cc7227250bf7bd9dff9c09",
+      "size_bytes": 47196
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_SE_iso.png",
+      "sha256": "670bac22b49727d92248de75e27a31951fdc4394abda1ce0a00c6d27242f0316",
+      "size_bytes": 191164
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_SW_detail.png",
+      "sha256": "76acf2eacd37a4424e9889872a8a52bfea08c7f7e2590f020f006b02ed6818f2",
+      "size_bytes": 47597
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_quadrant_SW_iso.png",
+      "sha256": "bbcb42c83ed10114c7af7308cc4d71a506085fe44b2e272d4040f1bb12df9493",
+      "size_bytes": 133785
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_seam_strap_detail.png",
+      "sha256": "cc7290a4408f05bc6f863a9f74a174662ccfded807ff432d9758f9979525ee7f",
+      "size_bytes": 84826
+    },
+    {
+      "path": "previews/catalog/70_scenery_hood_seam_strap_iso.png",
+      "sha256": "aea4f8e03a73531f39205d838bbeaea491c1ee34addb82cba513162065af2c92",
+      "size_bytes": 256900
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_balcony_half_detail.png",
+      "sha256": "859836ee35306ff638698aa828c6b5f798ca6519ab2b37a0caf93e17aedb18a1",
+      "size_bytes": 71371
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_balcony_half_iso.png",
+      "sha256": "3e656fe6f6517406330deef38b81c3ed737210bfe9f0821c53b16b7176b4d526",
+      "size_bytes": 208553
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_illuminated_stair_detail.png",
+      "sha256": "76d0e1e97cf56c6427880e49e6a56978a95a65c2d4875b075ac97bc994310ff6",
+      "size_bytes": 158767
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_illuminated_stair_iso.png",
+      "sha256": "b9dfba8875e612d413a630c12f3278ad54d5887350278703eab4e8c554f63ad3",
+      "size_bytes": 264969
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_leg_foot_detail.png",
+      "sha256": "bc76c1b511b906db13937b612831e87dcf0fc92c518afd8a20b5383dec680d8e",
+      "size_bytes": 125874
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_leg_foot_iso.png",
+      "sha256": "a85e3ecadfbae034467559ae7ebe8e01ef2ba9389d7fecfe23266034dec481c2",
+      "size_bytes": 246514
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_leg_half_detail.png",
+      "sha256": "31a51c5ee324af1c3947a0441ed9e213f54a35418c3d944f61112dca9e3a7234",
+      "size_bytes": 22363
+    },
+    {
+      "path": "previews/catalog/70_scenery_rear_leg_half_iso.png",
+      "sha256": "99f4e53582b30f33bd1ca08ca56bcf58382406a673c37e8e87ee47fee4232037",
+      "size_bytes": 70114
+    },
+    {
+      "path": "previews/catalog/70_scenery_retracted_claw_static_detail.png",
+      "sha256": "21ca66c3a0035398e61bffb9ceb1cb27d3e503ea421db7c60b2ea42552aa9f5a",
+      "size_bytes": 48946
+    },
+    {
+      "path": "previews/catalog/70_scenery_retracted_claw_static_iso.png",
+      "sha256": "a87cca5a24b25729f472495cfe0fad3159f7d15c0f4b68bc93d2c190b44d4635",
+      "size_bytes": 99150
+    },
+    {
+      "path": "previews/catalog/70_scenery_stair_balcony_join_detail.png",
+      "sha256": "f1dc1efa22ac73d9db89592ed8846a6a973a3eac325530d917cd80804c7ec715",
+      "size_bytes": 74930
+    },
+    {
+      "path": "previews/catalog/70_scenery_stair_balcony_join_iso.png",
+      "sha256": "8c447eed007e83a2fe6fd9a40d778429b31637427ac17818af8c3b3cd2932b0f",
+      "size_bytes": 271103
+    },
+    {
+      "path": "previews/catalog/70_scenery_stair_riser_diffuser_detail.png",
+      "sha256": "896e60377c6afcb6faf0cb3ee912895de7c17a1c04100b896c1d62b9cacac84b",
+      "size_bytes": 31623
+    },
+    {
+      "path": "previews/catalog/70_scenery_stair_riser_diffuser_iso.png",
+      "sha256": "7030f14644c43a299bd3f4eac7af8614ee1b12b37b2489ca3e9755c686b1c6b5",
+      "size_bytes": 88400
+    },
+    {
+      "path": "previews/catalog/70_scenery_tubular_hood_pier_detail.png",
+      "sha256": "8b2b95208fa0e9eedb829594b7aba54e26ca3893dc8ed2112841898694df7683",
+      "size_bytes": 41592
+    },
+    {
+      "path": "previews/catalog/70_scenery_tubular_hood_pier_iso.png",
+      "sha256": "b04e1f70157b994fcb6250bb5e1ca38cab4ee5f1066ea33dbd77c9079fd90853",
+      "size_bytes": 77601
+    },
+    {
+      "path": "previews/catalog/catalog_views.json",
+      "sha256": "d70b2e9aea0cea8a8327b0158686303896d844760d96d104970a84e91fa56d78",
+      "size_bytes": 114124
+    },
+    {
+      "path": "previews/chamber_carbonite.png",
+      "sha256": "ad2d6b6ffbda53740cab01ea58ae08f783ecb2933029acec6d354670a4a5e35c",
+      "size_bytes": 2489849
+    },
+    {
+      "path": "previews/chamber_han.png",
+      "sha256": "b1effbd53f0939b8594a3278f3f33af5047f98ebcf224101131833a2d32e6f67",
+      "size_bytes": 2482702
+    },
+    {
+      "path": "previews/exploded/00_overall.png",
+      "sha256": "36a515ede2d5f8f5f109c8625af79225b58fc9b798a0cc8215fddc2f86a6352e",
+      "size_bytes": 1594654
+    },
+    {
+      "path": "previews/exploded/00_overall_anchors.json",
+      "sha256": "986848a0477890ff6483d8d7c18def00bfc7e504aa92570a6fd4f10d1ad4801d",
+      "size_bytes": 169019
+    },
+    {
+      "path": "previews/exploded/01_chassis.png",
+      "sha256": "3e1417416678f9436aa1975f9821e1d33ff2d466c963aa8f708f51312e15f7e0",
+      "size_bytes": 1342569
+    },
+    {
+      "path": "previews/exploded/01_chassis_anchors.json",
+      "sha256": "4eb0bf1608b28624f61676b7fdc10a5127717da4498e5b2d2b0e29623a0b1a71",
+      "size_bytes": 25387
+    },
+    {
+      "path": "previews/exploded/02_z_lift.png",
+      "sha256": "207a8464909fe18ac8f47170a1526966f76a36959942eb7129c86a4a3f47776d",
+      "size_bytes": 1276508
+    },
+    {
+      "path": "previews/exploded/02_z_lift_anchors.json",
+      "sha256": "7aa43ca2a000866f90e72d1241746ab3984ff1e6e363291ec3dd9aeb240ce808",
+      "size_bytes": 16358
+    },
+    {
+      "path": "previews/exploded/03_x_shuttle.png",
+      "sha256": "80865f121cd8d71b7d9168e28f59a51f8fb5f1d72b2573f5ae80cdd0d8d1edf3",
+      "size_bytes": 1424271
+    },
+    {
+      "path": "previews/exploded/03_x_shuttle_anchors.json",
+      "sha256": "171b2fac073c2abc0d4084b1f76522dbbdb0e03ffb0c6238fb1e4eb2f50d0fc2",
+      "size_bytes": 13757
+    },
+    {
+      "path": "previews/exploded/04_payloads.png",
+      "sha256": "9a3ddea3fe3355daf24231e8bf144d13a775941a8dbfcca7f3fe390b4efe818d",
+      "size_bytes": 1379575
+    },
+    {
+      "path": "previews/exploded/04_payloads_anchors.json",
+      "sha256": "b32b42b6f71e34f38b30e0d5f33761cbefc168a5abebae7b734932dd97de19b1",
+      "size_bytes": 3680
+    },
+    {
+      "path": "previews/exploded/05_electronics.png",
+      "sha256": "95f7eead7a9a3ba219fa6da127be6e2db9c848acd6a4170ce8bccc044e16df07",
+      "size_bytes": 1291476
+    },
+    {
+      "path": "previews/exploded/05_electronics_anchors.json",
+      "sha256": "3b8ed58a97edc18db429a8bb9c91a58cb16b1ca5367923d23ec8591a55089c40",
+      "size_bytes": 13011
+    },
+    {
+      "path": "previews/exploded/06_deck.png",
+      "sha256": "3173e58fe61b1a0492b371c0cdb1a990ffcee7af05a451a154c87495567883c6",
+      "size_bytes": 1382888
+    },
+    {
+      "path": "previews/exploded/06_deck_anchors.json",
+      "sha256": "2f8bb62edb95304f06189abede5740aaf1f2fa28c0d77278d01c63f3f36ce535",
+      "size_bytes": 40665
+    },
+    {
+      "path": "previews/exploded/07_rear_walkway.png",
+      "sha256": "ae030eb646d26f3f7895a67f2de570456155538bf0bd830fb0462175f71f9442",
+      "size_bytes": 1296997
+    },
+    {
+      "path": "previews/exploded/07_rear_walkway_anchors.json",
+      "sha256": "61adaed88728795e8a4cb2c625290f939d84319c191e7b5039fdf1301b178626",
+      "size_bytes": 20669
+    },
+    {
+      "path": "previews/exploded/08_hood.png",
+      "sha256": "b63bcd4648038cff1e4eb2a17bca5ef32e4b0274d20133e09300b175947ae2b6",
+      "size_bytes": 1372459
+    },
+    {
+      "path": "previews/exploded/08_hood_anchors.json",
+      "sha256": "1dbe512b752be654157ed4c9e57ba7efdd26d4cde90303749f7709f6bbba8da9",
+      "size_bytes": 27235
+    },
+    {
+      "path": "previews/exploded/09_claw.png",
+      "sha256": "5fd72c6bfbd6beeb132e8cf4275b5bedc56083a7560e67cbc0bd870eb0140c44",
+      "size_bytes": 1278728
+    },
+    {
+      "path": "previews/exploded/09_claw_anchors.json",
+      "sha256": "9c3da27544cbbd5e1097cfdce0d3db37798e07e43f5df94eb29bf4ed95acaecb",
+      "size_bytes": 6599
+    },
+    {
+      "path": "previews/exploded/10_guard.png",
+      "sha256": "a08887c9167924f2f4c4b7b9e339082c15326ee52258da7283d254e83a175984",
+      "size_bytes": 1329715
+    },
+    {
+      "path": "previews/exploded/10_guard_anchors.json",
+      "sha256": "fca1db1921555ad45787ad954664a27c96419815e7db121b843abe8c7627f48b",
+      "size_bytes": 5602
+    },
+    {
+      "path": "previews/exploded/11_fit_tools.png",
+      "sha256": "6e11e2da2bbd83ca4d61cd4320235eacd1bcce7c5e69cde7d47b1b20ccdd45cf",
+      "size_bytes": 1279857
+    },
+    {
+      "path": "previews/exploded/11_fit_tools_anchors.json",
+      "sha256": "200a7f2c9fdc83ac5bdde8dd0f0044421063cf8b1c74f3eb0fb33529a1633e93",
+      "size_bytes": 2850
+    },
+    {
+      "path": "previews/exploded/hardware_reference.json",
+      "sha256": "99090f37296c22475822dc4fef2e453f2e07438f8f1858e88a10e313fcb6b158",
+      "size_bytes": 485427
+    },
+    {
+      "path": "previews/exploded/plates.json",
+      "sha256": "c53966471e566b0f3e8c0782ad75331eae8213236f67ab6e5eb11a221a910d4b",
+      "size_bytes": 42452
+    },
+    {
+      "path": "previews/exploded/scene_specs.json",
+      "sha256": "ff57c70a7a5c62066130b98e63922398e204b6387baad74c3e306f82c96b27e0",
+      "size_bytes": 1644927
+    },
+    {
+      "path": "previews/freezing_sequence.gif",
+      "sha256": "ffd3e99fe7323494edd251e73df54b513b45b682fa10c97b6b8341b029513091",
+      "size_bytes": 2601915
+    },
+    {
+      "path": "previews/mechanism_cutaway.png",
+      "sha256": "9bd1bbafbe716b396708df96edd86f4aa05043905150955e993bbc1383ab659e",
+      "size_bytes": 3093387
+    },
+    {
+      "path": "previews/parts/00_bearing_fit_coupon.svg",
+      "sha256": "a5337d7776e81a9054d28f96ce93ec348d57d0593389a530261069bbbd3e2ef1",
+      "size_bytes": 46584
+    },
+    {
+      "path": "previews/parts/00_dock_fit_coupon.svg",
+      "sha256": "c800a3d04ca22899056f7b08ffa831a82d25311f15ea116b0ce76164af33da60",
+      "size_bytes": 2605
+    },
+    {
+      "path": "previews/parts/01_wall_corners.svg",
+      "sha256": "8e11de3102308dc2f6eb8abdbad478fe0dd626e93d3e4274306ce4257599d8a9",
+      "size_bytes": 14017
+    },
+    {
+      "path": "previews/parts/01_wall_front_back.svg",
+      "sha256": "9d8bb0fdff55f12031d1091a1270d0712f7ccdab5436ee9d35f36e527ef58ca6",
+      "size_bytes": 14040
+    },
+    {
+      "path": "previews/parts/01_wall_sides.svg",
+      "sha256": "e3a9ccf4e9450c372eb0ee65d0ee07651ceae85993a50298854f1248202e4852",
+      "size_bytes": 14148
+    },
+    {
+      "path": "previews/parts/02_joint_strap.svg",
+      "sha256": "0042b2977f5d371d1ea606b05c9a987b057ae2eb60c0aa1cbea8c87a8cd5697f",
+      "size_bytes": 10888
+    },
+    {
+      "path": "previews/parts/03_m3_angle_bracket.svg",
+      "sha256": "3d42d27055d542a708aa03f5cb5eb27ad41db8e81fd20323ce6f65d3507ee200",
+      "size_bytes": 20980
+    },
+    {
+      "path": "previews/parts/04_base_NE.svg",
+      "sha256": "19bf82977a4f69660d8239c567fda8a5adbf4c05fdbeaa5788510fdf30f0b7f7",
+      "size_bytes": 170209
+    },
+    {
+      "path": "previews/parts/04_base_NW.svg",
+      "sha256": "72e77a16997f67fe0f2e5203843e79bddc1c933b52b3b823722449920afb9409",
+      "size_bytes": 176209
+    },
+    {
+      "path": "previews/parts/04_base_SE.svg",
+      "sha256": "d84a50d61b8e110c4b08c52901192af872b282a03711bbf80bc54d29d59922fa",
+      "size_bytes": 172825
+    },
+    {
+      "path": "previews/parts/04_base_SW.svg",
+      "sha256": "214004db655f16292eaac45f80e26dbf2c76ec6df51c420503d0acded3800d8c",
+      "size_bytes": 181100
+    },
+    {
+      "path": "previews/parts/05_deck_NE.svg",
+      "sha256": "b8e96d247ca06a510f8500aaccd501e53006968ef3dc94de518a6995eea367fe",
+      "size_bytes": 135413
+    },
+    {
+      "path": "previews/parts/05_deck_NW.svg",
+      "sha256": "028f4837cb184e4014d52516765d0a77d6af5a157dbf7c0e2927c69be87b1714",
+      "size_bytes": 145406
+    },
+    {
+      "path": "previews/parts/05_deck_SE.svg",
+      "sha256": "b29a395c5a84f251585831051b124546e245bfa20b7d46b6eb322e9b89416267",
+      "size_bytes": 116759
+    },
+    {
+      "path": "previews/parts/05_deck_SW.svg",
+      "sha256": "2ca4b2df14b5655e7d68fd4f9feeaccca9fd36c3aff764bd38a81e09d1b0befa",
+      "size_bytes": 137404
+    },
+    {
+      "path": "previews/parts/06_led_window_cup.svg",
+      "sha256": "9354186149396e326637aad05e1bd71c63a900944149f8c51da45d5005c9fc92",
+      "size_bytes": 7173
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_NE.svg",
+      "sha256": "d7c1c9eaf64c4eed93d252226bcbf3b4e444d9d17b968778b35c3bc7a51d4de2",
+      "size_bytes": 105300
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_NW.svg",
+      "sha256": "51503aca6ab7377c8a671cc4e23a762d52c028a5b0b0cf51b09741eddcfdf988",
+      "size_bytes": 118982
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_SE.svg",
+      "sha256": "b06ed7cc7bbf84d056628849edb69b434e4f5c7bd8b461ce8fc9a0faab273d74",
+      "size_bytes": 87850
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_SW.svg",
+      "sha256": "ed0d8163479727706d053f942ebca5bb10159f254739665a03c1912011c61911",
+      "size_bytes": 91923
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_left.svg",
+      "sha256": "b7509b62f85d562497974b48d4f14776de8b43e1daa6b59d2d8b414a5f5e72ae",
+      "size_bytes": 62358
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_right.svg",
+      "sha256": "7bbdff4786e788161570ef7fcb904ef1484d0edfcdcc5e92cfaecb42ae5ccee9",
+      "size_bytes": 58019
+    },
+    {
+      "path": "previews/parts/10_z_lower_rod_mount.svg",
+      "sha256": "22fc668826bac243880a91a752d5dcfefa8c25f3fabf5070274cae657ae7991d",
+      "size_bytes": 27774
+    },
+    {
+      "path": "previews/parts/11_thrust_stool.svg",
+      "sha256": "b8f33ac0682318719a64f7aa46449bd54698eb82bca3ce31f645945d07dcab02",
+      "size_bytes": 43660
+    },
+    {
+      "path": "previews/parts/12_thrust_support_plate.svg",
+      "sha256": "a5cc2aeb7fbf7a8da2a9571b22d53d3178f51d45469227e68815a4993d673d78",
+      "size_bytes": 38518
+    },
+    {
+      "path": "previews/parts/13_motor_tower_post_half.svg",
+      "sha256": "10e9e9aa27c339fed7f450b23418038964536de3f144464a74a6450e9e5ee294",
+      "size_bytes": 20354
+    },
+    {
+      "path": "previews/parts/14_tower_joint_strap.svg",
+      "sha256": "2fa5f7416255043847ee17844beb7dc6f9ff731dd6fbdf8655117a9b46c12e32",
+      "size_bytes": 11039
+    },
+    {
+      "path": "previews/parts/15_z_motor_mount.svg",
+      "sha256": "a6db100d994d92ff3abe1ebb526efd0c069c9c7b04bda361ac8b046cffdf347a",
+      "size_bytes": 46328
+    },
+    {
+      "path": "previews/parts/16_z_top_rod_bridge.svg",
+      "sha256": "8dde4d717007a224fcb195a6e4e1f75a0c5554f69567818fb709a36dd48e838e",
+      "size_bytes": 61046
+    },
+    {
+      "path": "previews/parts/17_z_lower_hard_stop.svg",
+      "sha256": "69eabf0b7ae90445b19cc4f3e5246c0545b507e1400318fd62b28bdb76d15348",
+      "size_bytes": 6105
+    },
+    {
+      "path": "previews/parts/18_lift_yoke.svg",
+      "sha256": "660dae2ec51a8e82e5b3ddc174ae9af4e46d01cdb9ecddc12eac03a30de100ea",
+      "size_bytes": 55684
+    },
+    {
+      "path": "previews/parts/19_t8_nut_adapter.svg",
+      "sha256": "df088c38c6890c37c8a6364138921812f155430ddc94d1542922f7040d8e3e80",
+      "size_bytes": 39643
+    },
+    {
+      "path": "previews/parts/20_pickup_dowel.svg",
+      "sha256": "0a35f16abb1aee79718d5c80fc98a64123c36e4b3b599e5bc2fbbe0ad39e155f",
+      "size_bytes": 9225
+    },
+    {
+      "path": "previews/parts/21_manual_parking_bar.svg",
+      "sha256": "37ae2f5f7eb45226bd38caef9ebe9c13a74bb9e0f01c33a0bb3223426b1b0307",
+      "size_bytes": 3271
+    },
+    {
+      "path": "previews/parts/30_x_dual_rod_endstand.svg",
+      "sha256": "6a119b099d1f33efb329fce6256b6618d3bb7745e0f0ad913534eec979a135af",
+      "size_bytes": 40862
+    },
+    {
+      "path": "previews/parts/31_x_lm8uu_clamp_half.svg",
+      "sha256": "f4416edf39aa7d69314410f69e3358cda912c386ca88ba6d9e766de5b77e9f84",
+      "size_bytes": 36990
+    },
+    {
+      "path": "previews/parts/32_two_station_shuttle.svg",
+      "sha256": "17d451484598c19c1441321899e2f732bd73a4bec80b7668883caa892887ce60",
+      "size_bytes": 129726
+    },
+    {
+      "path": "previews/parts/33_belt_clamp_cap.svg",
+      "sha256": "f800aa2fa2a52790825c0c01f12ffc226e717966a61e19ac0f217cdf017fdb39",
+      "size_bytes": 20311
+    },
+    {
+      "path": "previews/parts/34_x_motor_cradle.svg",
+      "sha256": "8e362a26f440918dd7c4456610e12fa701ccf0495aa2c110d225eb2b6111cd7b",
+      "size_bytes": 63115
+    },
+    {
+      "path": "previews/parts/35_x_idler_pedestal.svg",
+      "sha256": "1c1cad25e553fcba8416d3c9958522f55db9cdb1755833abd5bcc48dff8fe054",
+      "size_bytes": 22322
+    },
+    {
+      "path": "previews/parts/40_han_figure_tray.svg",
+      "sha256": "2f38a7b3aadc0708fd30c01528d84807a258839ba030328959976b5434ea972f",
+      "size_bytes": 12783
+    },
+    {
+      "path": "previews/parts/41_carbonite_tray.svg",
+      "sha256": "f3452d6706827309da079e290eae677516fbfde95cc12fb7fabdccf40a6622a9",
+      "size_bytes": 12490
+    },
+    {
+      "path": "previews/parts/42_figure_back_support.svg",
+      "sha256": "ca15c3cb654b491326cb7efde97c0e22fe68c45b188a8c955c77661633ed2ccc",
+      "size_bytes": 16525
+    },
+    {
+      "path": "previews/parts/50_electronics_mounting_tray.svg",
+      "sha256": "655bbccc190fb3b140b9c875f6c936b7d7f7ce0cb05190ab6abca1993a1f59fe",
+      "size_bytes": 23687
+    },
+    {
+      "path": "previews/parts/51_electronics_standoff.svg",
+      "sha256": "155b1090a9e93e176651d8efec1e898519941a0e873b69dfec17b430c3222d61",
+      "size_bytes": 6116
+    },
+    {
+      "path": "previews/parts/52_adjustable_switch_bracket.svg",
+      "sha256": "66f5212b41d4e24bcc57bfd856a0d80db720adf1eedcdefc6e40288f38cede47",
+      "size_bytes": 11060
+    },
+    {
+      "path": "previews/parts/53_limit_switch_striker.svg",
+      "sha256": "ab25462eec7eef580c234afd4067c563d56fc3f52b67f734c948a3084f226c8c",
+      "size_bytes": 6669
+    },
+    {
+      "path": "previews/parts/54_wire_clip.svg",
+      "sha256": "0b07c3c9a649c3f091588e6772fad525d0f215c9c201a528a2a44dd166a65a4b",
+      "size_bytes": 5558
+    },
+    {
+      "path": "previews/parts/55_clear_guard_corner.svg",
+      "sha256": "3c83456021b30258e9bf2e624b260b715c96d328a3340d5f3b79008009c7e882",
+      "size_bytes": 12373
+    },
+    {
+      "path": "previews/parts/56_clear_guard_lid_frame.svg",
+      "sha256": "e74dd1e03aec435bacb38e4ef1428ea08706d1a0d01f8a088aa0e6946cbfe1f0",
+      "size_bytes": 20924
+    },
+    {
+      "path": "previews/parts/62_base_and_stair_foot.svg",
+      "sha256": "52556771d7e856b0f3bf7b7b36146b3c2cf74dd1d45e887dad7b7ebe8495513a",
+      "size_bytes": 22108
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_fascia_diffuser.svg",
+      "sha256": "b84047780718e5c1dd5c2fba44f606698fe7226cfd8ab9280e3620c7a05bf32b",
+      "size_bytes": 1435
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_join_strap.svg",
+      "sha256": "58a6ac0533a5b28b0181d44b880e62ca6d98749542abddb9b8de855f24cfd5b8",
+      "size_bytes": 10929
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_triple_rail.svg",
+      "sha256": "983d1fb96a771521f5426aa02a286c0d441f7842fd2910f8e368ad7a15641d09",
+      "size_bytes": 62058
+    },
+    {
+      "path": "previews/parts/70_scenery_carbonite_block_stylized.svg",
+      "sha256": "3d0330adb4fb98f848a56cf521de81b4d708b0faa03405ddb29c0c01c93ff30a",
+      "size_bytes": 119214
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_left.svg",
+      "sha256": "c2a9d02595988fa86c24f90ef7894de46823a61e4f52c1533a562662f71e8fe6",
+      "size_bytes": 23446
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_right.svg",
+      "sha256": "009fd3681bd9e97194aaddd19ed740bb533b44cd9fa5244339cb5ceb618021c7",
+      "size_bytes": 19743
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_standoff.svg",
+      "sha256": "46fc08c7abb00fc590786f608f055f280f1dcf663becfcd5046b4b21aa8441d8",
+      "size_bytes": 16251
+    },
+    {
+      "path": "previews/parts/70_scenery_control_console.svg",
+      "sha256": "143888364fb696f646f10943a2eb84c1a55f2eede6b8ad72c600877b7878e72e",
+      "size_bytes": 30635
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_hose_loop.svg",
+      "sha256": "378bcdba910ad5e3a27a72dfac75933a73b5b9fc666255cfb6cb320dc485e24b",
+      "size_bytes": 28442
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_tool_canister.svg",
+      "sha256": "96de472f01c6ee05a447f6022211f872a0450cfa0f0e9a6b6de41c2a4d954424",
+      "size_bytes": 70859
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_downlight_diffuser.svg",
+      "sha256": "bdc339b5783f98404fbb82add0edd3808b2a5eb0ff44fcba244af1cec0643d71",
+      "size_bytes": 12031
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_NE.svg",
+      "sha256": "7a029e92413c8c34fcabe941ca69b045386bda00dc9288afbb9b2550aaabcfff",
+      "size_bytes": 110484
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_NW.svg",
+      "sha256": "7aeb1db4dce6f9dc9fe293f5f84f3fd78abd1a49a232144f47acf0d32fc5b324",
+      "size_bytes": 66561
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_SE.svg",
+      "sha256": "24c7464dbbd4e46dc5796467fc901fee50e40b2ee2cffcda7f9dc18e390d3762",
+      "size_bytes": 110857
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_SW.svg",
+      "sha256": "aad50c89c1e812df3a87dc47447b9506e9fcf89b86c888c300c032cfb12f7481",
+      "size_bytes": 115977
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_seam_strap.svg",
+      "sha256": "12da32d03136738c875844ad9b909e42c6a6ca69a76ccbb194f6c19cd7d5dd61",
+      "size_bytes": 10991
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_balcony_half.svg",
+      "sha256": "f40b2f44ddacd692fa6c46b21a76a6394b69d97f43afa8672bab8b1eef1dba29",
+      "size_bytes": 58505
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_illuminated_stair.svg",
+      "sha256": "e7b025c0ef862c5d4ed0aa962df855af82f4a61beb8e0b1df04ca2a3c4297f7b",
+      "size_bytes": 146421
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_leg_foot.svg",
+      "sha256": "2625e6c026cdc6fc84fce3159a36ede6ef23cfbfc8bdffeb34392f622b47f836",
+      "size_bytes": 6199
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_leg_half.svg",
+      "sha256": "23ed8beeb28ff00b6a0f28a8ae22d64d5722cf7bfe0a5ef5f30979f81928e1c6",
+      "size_bytes": 7540
+    },
+    {
+      "path": "previews/parts/70_scenery_retracted_claw_static.svg",
+      "sha256": "2ded7d5456510b552f2006c7d9cd5a1d7d86d8f62e45d37b73784af8a3279766",
+      "size_bytes": 17702
+    },
+    {
+      "path": "previews/parts/70_scenery_stair_balcony_join.svg",
+      "sha256": "accc72f6a72011487c90c7aacbd5cb7b70d3eae48b3946a8be177c0493874e8f",
+      "size_bytes": 11358
+    },
+    {
+      "path": "previews/parts/70_scenery_stair_riser_diffuser.svg",
+      "sha256": "cceb09c29cb78d09bf1e4ff994bc3b1c48ce7d3a57887df20aae137c8d5613a5",
+      "size_bytes": 1459
+    },
+    {
+      "path": "previews/parts/70_scenery_tubular_hood_pier.svg",
+      "sha256": "b22b2db76cd44c4e65c3c2396ed9e2123d8875617a959fdf448f146337ee9c18",
+      "size_bytes": 46671
+    },
+    {
+      "path": "previews/render_provenance.json",
+      "sha256": "31991ce354eb00a6701a483f93a8820d28ee8af0f1ba09e6be471ebf40cdfde5",
+      "size_bytes": 671
+    },
+    {
+      "path": "references/R1-to-R2-parts.csv",
+      "sha256": "d0e80c1652e6b663f7787ec99032fb73c70fe1782f73f7f94e13a659ac6758f7",
+      "size_bytes": 12754
+    },
+    {
+      "path": "references/film_sources.json",
+      "sha256": "75b11df37d83853001d96e3be61d9a4dbc1ca6b832b02855a6389a7e1e45c7a2",
+      "size_bytes": 2606
+    },
+    {
+      "path": "references/scenery_interfaces_R2.json",
+      "sha256": "b68557db88288e63e899a8d225eda3f42b713bbf0141861f937c214279a1d3ff",
+      "size_bytes": 30313
+    },
+    {
+      "path": "references/scenery_revision_note_R2.txt",
+      "sha256": "f5162a00888ed15f31c206bfaf6c6b04beb438a74b2e9d08da77a4eaeb457121",
+      "size_bytes": 1486
+    },
+    {
+      "path": "release.json",
+      "sha256": "a343747f763715edb07647cc1078997e708e38e38ce46e84c79c1a34c9a392e1",
+      "size_bytes": 3321
+    },
+    {
+      "path": "setup/assembly-order.csv",
+      "sha256": "4541029208dafade5fc0232a37e60d1ffb39676180cb3e3c773cd6fbc3fc9154",
+      "size_bytes": 10610
+    },
+    {
+      "path": "setup/commissioning-acceptance.txt",
+      "sha256": "e3027fe880be1ca46b001d8a3143242f49ee5296dab1122e48fdcd7f6bf3a742",
+      "size_bytes": 17239
+    },
+    {
+      "path": "setup/hardware-fastener-schedule.csv",
+      "sha256": "d745588104401e7ef977475c6267fe3e62a230adb4a3f4820f14a8134c7d60b6",
+      "size_bytes": 30880
+    },
+    {
+      "path": "setup/machine_setup.json",
+      "sha256": "3b258b5cbfe8a926ddcfb8858c0d893d84bae160a8e66d498c07371eaaefb3c7",
+      "size_bytes": 643
+    },
+    {
+      "path": "setup/make-hardware-schedule.py",
+      "sha256": "31b94b43d0c004755d2d948905a401bc80146aee34c702903252aceadec2a9f2",
+      "size_bytes": 19692
+    },
+    {
+      "path": "setup/print-setup.txt",
+      "sha256": "01ee057cf85f2928b7cf701ba2d345d7aa9545e7b1726fa4cbf8197978590e1c",
+      "size_bytes": 3414
+    },
+    {
+      "path": "setup/r2-scenic-fastener-crosscheck.json",
+      "sha256": "4833cd4e78c0e2fae6171d4c1a711b4291df8335bfe5fcc8c308066d6a0b3d43",
+      "size_bytes": 3590
+    },
+    {
+      "path": "source/__pycache__/cad_bundle.cpython-312.pyc",
+      "sha256": "e3beafbf94664b3155444dde1955ffc1aa3b3c3c695575ce5a196956d4feebd3",
+      "size_bytes": 46416
+    },
+    {
+      "path": "source/__pycache__/make_guide.cpython-312.pyc",
+      "sha256": "81b31b2cf62b7845521648d46fe2e9bfe23fa9c2756ff89d99d16b56ae60271f",
+      "size_bytes": 106204
+    },
+    {
+      "path": "source/__pycache__/make_illustrated_guide.cpython-312.pyc",
+      "sha256": "53eabca8e6ae16faa26f33cc13deafb66b0f9d59acccedbe3ae6391423dfc4f6",
+      "size_bytes": 40473
+    },
+    {
+      "path": "source/__pycache__/model.cpython-312.pyc",
+      "sha256": "f539bc7786bb90cc3393912e0594584c27564a4fb95fff9860f87447109cdf93",
+      "size_bytes": 52131
+    },
+    {
+      "path": "source/__pycache__/render_exploded.cpython-312.pyc",
+      "sha256": "524f2dc0eccc429769aada85f6f2d69d39e45e7659cc31175033eb7a1d1dcae7",
+      "size_bytes": 56111
+    },
+    {
+      "path": "source/assembly_sequence.json",
+      "sha256": "5a37009c10c5a8b18837b5e310147acf110f4fd2b843f70d3db246433945299f",
+      "size_bytes": 72023
+    },
+    {
+      "path": "source/cad_bundle.py",
+      "sha256": "42bfb6e5579bd5954f5a8a60288c48bd509b1182478bf7c7ae90cd93820e8844",
+      "size_bytes": 26344
+    },
+    {
+      "path": "source/finalize_release.py",
+      "sha256": "1612d779e3aee6ef1021f55f78bc8b2127ffaf5bb7a23a51131247295eee6e18",
+      "size_bytes": 15725
+    },
+    {
+      "path": "source/make_guide.py",
+      "sha256": "c29196aecf26c1f32c73c217643a731e3d39772ecf9a696c3e395c0e49693dc3",
+      "size_bytes": 74556
+    },
+    {
+      "path": "source/make_illustrated_guide.py",
+      "sha256": "def8b6250206588e1309f9be9cfd219e024274c89fa68582eecb3f558d7ff5f7",
+      "size_bytes": 25265
+    },
+    {
+      "path": "source/model.py",
+      "sha256": "afbda65faffc69559abc249f6ef828e07781d470e2902f801c469eff2715f3e6",
+      "size_bytes": 31186
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "79acb9273dda7a2f55430a05666fb5134ddc1292440347b5b991edfef45d84bd",
+      "size_bytes": 3194
+    },
+    {
+      "path": "source/render_exploded.py",
+      "sha256": "5267ae23c7d6da280c4b1cd744025d3f0598d98d698537df28c5f59d3c912a11",
+      "size_bytes": 32226
+    },
+    {
+      "path": "source/render_part_catalog.py",
+      "sha256": "0a695f3383658c32abe057468d36ec7e0048790f6991c200427076562e3e5bd2",
+      "size_bytes": 14304
+    },
+    {
+      "path": "source/render_preview.py",
+      "sha256": "9417a8193280218342d750b1e1883c6b16e83e13446fd8f544b186a90b2417ba",
+      "size_bytes": 15559
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "d0989f53596a76f81bbc550e3f8bc75ccdb71621506582d39f9b54c8409298e6",
+      "size_bytes": 134
+    },
+    {
+      "path": "source/scenery_source.py",
+      "sha256": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+      "size_bytes": 21521
+    },
+    {
+      "path": "source/verify_illustrated_guide.py",
+      "sha256": "aad67661b216c21fcbf8bfd7c40ddde966fdd85bb72d56acc94bb594521844b5",
+      "size_bytes": 5475
+    },
+    {
+      "path": "source/verify_mechanism.py",
+      "sha256": "d4dc3946ac347ef61d9b8d31def087d15d9f4f2954687dedc4d3a1c1832dae7d",
+      "size_bytes": 6356
+    },
+    {
+      "path": "source/verify_scenery_interfaces.py",
+      "sha256": "be55e9004754875db5ffe80ac67988852552b99b1ee701653838192bba8e7b47",
+      "size_bytes": 8533
+    },
+    {
+      "path": "specification.json",
+      "sha256": "f4c1414900c96786f37c3e0314862c2d7810969147466b0c58705bc8e7378095",
+      "size_bytes": 2968
+    },
+    {
+      "path": "verification/assembly_bounds.json",
+      "sha256": "005fced0f407680f9882d7b6dcc0b5b326b9a76bd8a7d738fbb7cdb76ef34d73",
+      "size_bytes": 303
+    },
+    {
+      "path": "verification/assembly_export_report.json",
+      "sha256": "2f4f7084c56149d2217b00079c575c1d36444f7e246b00a1d24bd587848c25f0",
+      "size_bytes": 59187
+    },
+    {
+      "path": "verification/assembly_sequence_review.json",
+      "sha256": "290065296b5695974f265b0584a9fd302a24fc98447482acc52ae62a694801b1",
+      "size_bytes": 2353
+    },
+    {
+      "path": "verification/document_review.json",
+      "sha256": "ad407c8d62e7e0077bc8514e453edc7ebe190ca1b462a70ea0454e65d6813750",
+      "size_bytes": 6006
+    },
+    {
+      "path": "verification/exploded_view_coverage.json",
+      "sha256": "98e3e7d883bf34b32938a06ae7349f4f9d9485fe921ca2321340ba750a512b62",
+      "size_bytes": 53454
+    },
+    {
+      "path": "verification/final_file_consistency.json",
+      "sha256": "c55a01d2d3d866056f3af9943d2cf4bab92e3a2e501553914d0649594f260697",
+      "size_bytes": 538
+    },
+    {
+      "path": "verification/geometry_preservation.json",
+      "sha256": "4b77e435b78ef10f26b99e62843aa10c7c04b737bf050f6b1165bdd3c5227aeb",
+      "size_bytes": 42687
+    },
+    {
+      "path": "verification/geometry_summary.json",
+      "sha256": "37640ab452486e965a9af603178b4457d45ca845204601536fe5b86eaf0e1a37",
+      "size_bytes": 5892
+    },
+    {
+      "path": "verification/illustrated_guide_checks.json",
+      "sha256": "c046fd0083ea5e151a3de736fcb14b4301cd4fcc33f7a6a99e818000818c6509",
+      "size_bytes": 11271
+    },
+    {
+      "path": "verification/illustrated_guide_pages.json",
+      "sha256": "4bfa3df85db430501a88ec763471183efb965fdbe9d183d7058904c428ecb30a",
+      "size_bytes": 236470
+    },
+    {
+      "path": "verification/illustrated_guide_visual_comparison.json",
+      "sha256": "94bb5d4b6e462989c37af165957b99940761f0cbff41b99e0cc8fcb6eb8ce824",
+      "size_bytes": 1148
+    },
+    {
+      "path": "verification/mechanism_assembly_checks.json",
+      "sha256": "bde2c4f4dae6020ef6f641ca06fb01daaec986163287ac6305e5a390ab571c8e",
+      "size_bytes": 4508
+    },
+    {
+      "path": "verification/part_catalog_render_checks.json",
+      "sha256": "507bf142c06cc1d6d29bc9ea537554b30feac9da312f9922e461deefbf1e06d2",
+      "size_bytes": 33424
+    },
+    {
+      "path": "verification/per_part/00_bearing_fit_coupon.json",
+      "sha256": "dd88fd37fbf76b3d1b1642596f9ee594555191cc53bbaa5d238926766ec1f4eb",
+      "size_bytes": 5719
+    },
+    {
+      "path": "verification/per_part/00_dock_fit_coupon.json",
+      "sha256": "670696b3ec1ac74fce3900faf717798ae024cbff73133740f0db289d36a57e5e",
+      "size_bytes": 5605
+    },
+    {
+      "path": "verification/per_part/01_wall_corners.json",
+      "sha256": "73a3573ffe4784edb64af3af90548fcbb28b2b8cd18985beffecd22555982701",
+      "size_bytes": 5934
+    },
+    {
+      "path": "verification/per_part/01_wall_front_back.json",
+      "sha256": "6dbe766d20ffa99d94fd3d1f5c90a88f640c912a4eea4793b90adae3c4fd2e31",
+      "size_bytes": 5853
+    },
+    {
+      "path": "verification/per_part/01_wall_sides.json",
+      "sha256": "050c8ced75ac364da1ab97ba6a25c8b610c71571f5d6242c30479a9881b70f71",
+      "size_bytes": 5818
+    },
+    {
+      "path": "verification/per_part/02_joint_strap.json",
+      "sha256": "779b8c4dc8d9d41928430321738924d7d32136407cee387726435fc9e1589dbe",
+      "size_bytes": 5679
+    },
+    {
+      "path": "verification/per_part/03_m3_angle_bracket.json",
+      "sha256": "6a9763c02030097f08b7481bda9970f22a719066a85c8578b3c5cf49ffd6f84d",
+      "size_bytes": 5717
+    },
+    {
+      "path": "verification/per_part/04_base_NE.json",
+      "sha256": "699645d76c964f90c9c2ad3961fb2cbd5586add2e4fdc2333cf908489fc87b02",
+      "size_bytes": 5685
+    },
+    {
+      "path": "verification/per_part/04_base_NW.json",
+      "sha256": "29cd8519f0508ee3fd4737b078221747f3fbe2f0b52f4a2c6ac9924c52630558",
+      "size_bytes": 5691
+    },
+    {
+      "path": "verification/per_part/04_base_SE.json",
+      "sha256": "95e04938c79a8422bdf91760f6e357ca547a69ef20ef715505fb3409b1f99528",
+      "size_bytes": 5691
+    },
+    {
+      "path": "verification/per_part/04_base_SW.json",
+      "sha256": "42bcf716b93bc1f6ea723f546b9b343c8382ff9c8d8506d992f0e894a280c2ec",
+      "size_bytes": 5696
+    },
+    {
+      "path": "verification/per_part/05_deck_NE.json",
+      "sha256": "5399c83b66a7dc5e9462ba8310aeae69014bb4f0b1c08896508c71f0948344f7",
+      "size_bytes": 5952
+    },
+    {
+      "path": "verification/per_part/05_deck_NW.json",
+      "sha256": "f838270c8d13dc18cf93b84fa968911820902fb4cfd866242d99a9912ac6ed1f",
+      "size_bytes": 5774
+    },
+    {
+      "path": "verification/per_part/05_deck_SE.json",
+      "sha256": "b02613828eff7ce7aa77677837b9684a8fb8c39d0ddb43108643522087a5a2d9",
+      "size_bytes": 5786
+    },
+    {
+      "path": "verification/per_part/05_deck_SW.json",
+      "sha256": "0a5d38c8e0705f8776958fbc9a3daeb359ee5494a0adca5bfecb49a3a33be1a8",
+      "size_bytes": 5775
+    },
+    {
+      "path": "verification/per_part/06_led_window_cup.json",
+      "sha256": "42a8c05e0f97fd0ff7eaabb897dafed81b346600cd1faee2afd2122d2fec4d79",
+      "size_bytes": 5678
+    },
+    {
+      "path": "verification/per_part/07_grille_diffuser_NE.json",
+      "sha256": "9f90a674efdb88bc5955cffeb551582d1ffef82e39a4fd6e492b9d06ad41acf8",
+      "size_bytes": 6073
+    },
+    {
+      "path": "verification/per_part/07_grille_diffuser_NW.json",
+      "sha256": "661f5346e2d450809b41b96087043e13b8b86a508db84a8a5ac8e93265861140",
+      "size_bytes": 6096
+    },
+    {
+      "path": "verification/per_part/07_grille_diffuser_SE.json",
+      "sha256": "12e2649ec1a63f10397e26c440f10a37effd8cd43de0936b7ec31b211aca386a",
+      "size_bytes": 6141
+    },
+    {
+      "path": "verification/per_part/07_grille_diffuser_SW.json",
+      "sha256": "58d87cb61221603af86d9637383cf7274eb0a077c1ba71f0f2d1ebd6d43ccdc5",
+      "size_bytes": 6107
+    },
+    {
+      "path": "verification/per_part/08_circular_pit_collar_left.json",
+      "sha256": "2b28d9e249993635bb54ecc6d10cf8e06c0d912a0f6d57be2af8b049510e54f0",
+      "size_bytes": 5831
+    },
+    {
+      "path": "verification/per_part/08_circular_pit_collar_right.json",
+      "sha256": "124f023971e7860c19278c14f03f70c2c0e1b4bd48aa3383a7387cad884f9ea2",
+      "size_bytes": 5919
+    },
+    {
+      "path": "verification/per_part/10_z_lower_rod_mount.json",
+      "sha256": "a572ecb2cd5ca09b44f9801da14bd777b63ae937a790b9bb5713822512ed86c3",
+      "size_bytes": 5708
+    },
+    {
+      "path": "verification/per_part/11_thrust_stool.json",
+      "sha256": "df3d6c64e8025c158ba507c63b053a047e8431a0092f12f45128dcc3a40ebd9d",
+      "size_bytes": 5710
+    },
+    {
+      "path": "verification/per_part/12_thrust_support_plate.json",
+      "sha256": "32d1ba67958ba4cb4a35c57d3de5554ffebac38756b399cb48536e9a9f356f5f",
+      "size_bytes": 5728
+    },
+    {
+      "path": "verification/per_part/13_motor_tower_post_half.json",
+      "sha256": "6a19846d03a79a53060f77da2ab526b8f5027a524207a2a7951219cf046f5373",
+      "size_bytes": 5748
+    },
+    {
+      "path": "verification/per_part/14_tower_joint_strap.json",
+      "sha256": "e9e556064d36a4c77c4249f83db26486ffecc6ebe556a6d56c9cffd2644260cf",
+      "size_bytes": 5693
+    },
+    {
+      "path": "verification/per_part/15_z_motor_mount.json",
+      "sha256": "9420a81fd16600158cf05fc4380809cf09e380915154a50b4c03b7b5108d1b6d",
+      "size_bytes": 5703
+    },
+    {
+      "path": "verification/per_part/16_z_top_rod_bridge.json",
+      "sha256": "807e92e401ae54994e349f039c11bcf5dd932e1009204ae32e78db5d4f368e93",
+      "size_bytes": 5730
+    },
+    {
+      "path": "verification/per_part/17_z_lower_hard_stop.json",
+      "sha256": "9e4f4b347910f6d3f5caa05b4bde24cf46eddabebc74090939fc59ee484dd6b7",
+      "size_bytes": 5690
+    },
+    {
+      "path": "verification/per_part/18_lift_yoke.json",
+      "sha256": "c8ae49ade4c2eb6ad3bf46c4af0401f12551d7316302f05ac98291922421a7d2",
+      "size_bytes": 5714
+    },
+    {
+      "path": "verification/per_part/19_t8_nut_adapter.json",
+      "sha256": "bda7061858ce0621e251a68a2071708794cb184ae9737796fcd3b41a38e24617",
+      "size_bytes": 5703
+    },
+    {
+      "path": "verification/per_part/20_pickup_dowel.json",
+      "sha256": "e161d3d162fac5f2aceb9e90fcc5fc56a85b9a4e768b2b1d183db429b6096679",
+      "size_bytes": 5659
+    },
+    {
+      "path": "verification/per_part/21_manual_parking_bar.json",
+      "sha256": "0319e29a7674f0ac168b7881678d219250fd999edafd4e46ab9a65689242dc06",
+      "size_bytes": 5637
+    },
+    {
+      "path": "verification/per_part/30_x_dual_rod_endstand.json",
+      "sha256": "48b78e768f0182b2cbe21b971cd5051adf1f66885391e322f626bc1603f9a1b0",
+      "size_bytes": 5736
+    },
+    {
+      "path": "verification/per_part/31_x_lm8uu_clamp_half.json",
+      "sha256": "30c2b775019ed0b071bcec885dde1ed88e580f6e5e6f818dc91f9fa3cf996ee5",
+      "size_bytes": 5724
+    },
+    {
+      "path": "verification/per_part/32_two_station_shuttle.json",
+      "sha256": "229bed23adc2ab845c7afc2f8b0c304bf83e761f4f313d2cb9c41972b3fedca7",
+      "size_bytes": 5796
+    },
+    {
+      "path": "verification/per_part/33_belt_clamp_cap.json",
+      "sha256": "9b110cf0a3a95042891851bab005507d4c26b801aa4c71141384ac1dcd2d4fe8",
+      "size_bytes": 5693
+    },
+    {
+      "path": "verification/per_part/34_x_motor_cradle.json",
+      "sha256": "f72b69be7cf86a315191637fe30f5be40758b0944e1b6c46d3b211ec9da90c22",
+      "size_bytes": 5771
+    },
+    {
+      "path": "verification/per_part/35_x_idler_pedestal.json",
+      "sha256": "be1b7194ea613396b5ab100c70c3a73a6deb32cad75c2ec1a5a01d42a548e1e4",
+      "size_bytes": 5716
+    },
+    {
+      "path": "verification/per_part/40_han_figure_tray.json",
+      "sha256": "52bff06dbe40f5c3828561ce4d475330a30d36a478899035ecd423c0729e5460",
+      "size_bytes": 5691
+    },
+    {
+      "path": "verification/per_part/41_carbonite_tray.json",
+      "sha256": "8718587d29825ac5a03e407caf508e8a3c51e47a74f44d6f39b45d15a13fcfc4",
+      "size_bytes": 5715
+    },
+    {
+      "path": "verification/per_part/42_figure_back_support.json",
+      "sha256": "507636fc54893bd8f5a5b4991d96f4f09403a7e23db38e70c1a1de2b79826e16",
+      "size_bytes": 5717
+    },
+    {
+      "path": "verification/per_part/50_electronics_mounting_tray.json",
+      "sha256": "2270dd9e1f5ba70e364d6d305297eded925b2f258d932e4e263781b527a30de1",
+      "size_bytes": 5749
+    },
+    {
+      "path": "verification/per_part/51_electronics_standoff.json",
+      "sha256": "d73efd1052a092b45e93301cf01f964c23e303512fb3d1f8d12641d9cb4afcbb",
+      "size_bytes": 5712
+    },
+    {
+      "path": "verification/per_part/52_adjustable_switch_bracket.json",
+      "sha256": "a86d08fc95167afc230a3f5f92cd24a7592c2445764f588613d3663f108fc927",
+      "size_bytes": 5750
+    },
+    {
+      "path": "verification/per_part/53_limit_switch_striker.json",
+      "sha256": "206a5e6b01f511782767223de5584b23c62c10a49209103c9e5a4154d8e1c535",
+      "size_bytes": 5721
+    },
+    {
+      "path": "verification/per_part/54_wire_clip.json",
+      "sha256": "37ef02f6b0488ca1903811c32cbd8001a23d4972488740923fbb17cb84c6ba1c",
+      "size_bytes": 5679
+    },
+    {
+      "path": "verification/per_part/55_clear_guard_corner.json",
+      "sha256": "929069599957eb50aef942e4ac4dccc4f4ea00607c111aa100eece1f0b7c6d44",
+      "size_bytes": 5733
+    },
+    {
+      "path": "verification/per_part/56_clear_guard_lid_frame.json",
+      "sha256": "98fbb1f5706ca0de7f738b943054a14e3f02269d9744274b773323dc8162870a",
+      "size_bytes": 5738
+    },
+    {
+      "path": "verification/per_part/62_base_and_stair_foot.json",
+      "sha256": "bbed5cb12745f77b81529d9b8f72a4bee4fb070a26c095336d401bc152f91a14",
+      "size_bytes": 5719
+    },
+    {
+      "path": "verification/per_part/70_scenery_balcony_fascia_diffuser.json",
+      "sha256": "bfb29c9d15defb7d5baa17cee6f8ebdf7ad6fc1131e0fa497be5d30d2eb4650d",
+      "size_bytes": 5788
+    },
+    {
+      "path": "verification/per_part/70_scenery_balcony_join_strap.json",
+      "sha256": "374ed9d69c5ad0882dce9ab1e6e0c312ce7be1339a2acaddb8764cf77c0e5f29",
+      "size_bytes": 5738
+    },
+    {
+      "path": "verification/per_part/70_scenery_balcony_triple_rail.json",
+      "sha256": "5a7637947dc0cf8ce62b4472c0b19f9d634a005f05df736bdbc67a0f8c3e83d3",
+      "size_bytes": 5766
+    },
+    {
+      "path": "verification/per_part/70_scenery_carbonite_block_stylized.json",
+      "sha256": "382d035994dc32dc3b409e0c6e95bc8cefc31a2e06632d0f9a0aed790fc66e57",
+      "size_bytes": 5785
+    },
+    {
+      "path": "verification/per_part/70_scenery_claw_bridge_left.json",
+      "sha256": "87674ec7a7680cccccedd83613793a89122659cc510f51786e8a3244b54c46b1",
+      "size_bytes": 5802
+    },
+    {
+      "path": "verification/per_part/70_scenery_claw_bridge_right.json",
+      "sha256": "66a0b55aedc67b2e1ac989665ca864fc718dbd80eac75c9b2f7f38926c9c5c59",
+      "size_bytes": 5747
+    },
+    {
+      "path": "verification/per_part/70_scenery_claw_bridge_standoff.json",
+      "sha256": "9633e7d9346830c36d1968ef088993cb1e3344df379499cc8cebadea8d5b2baa",
+      "size_bytes": 5734
+    },
+    {
+      "path": "verification/per_part/70_scenery_control_console.json",
+      "sha256": "cdc6af6edbe99857bebca6f3b4c4aebfef3d58d7ad45c84bebda105064ae6f0c",
+      "size_bytes": 5800
+    },
+    {
+      "path": "verification/per_part/70_scenery_hanging_hose_loop.json",
+      "sha256": "65af56a79c72015f314654eccb63e668b81137842b30a0f97dba99ed6b3aead9",
+      "size_bytes": 6008
+    },
+    {
+      "path": "verification/per_part/70_scenery_hanging_tool_canister.json",
+      "sha256": "02e65af5e471d22e0a9eec7d1a2efa8630425d2f0a909eb3682fe8cee5591455",
+      "size_bytes": 5770
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_downlight_diffuser.json",
+      "sha256": "58ea6dcb55f838030f478dd97cfa534b5087274df1981d82d7f5921dadc54eac",
+      "size_bytes": 5714
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_quadrant_NE.json",
+      "sha256": "1a1f63a337816840622a4999c51764a7dd96425e78cb3b54c6e0f8045f686eb5",
+      "size_bytes": 6173
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_quadrant_NW.json",
+      "sha256": "a030ebc8cf39a14bd7f49e0ab4f15b5d6d80bb66a419727550e23f28c17e32c9",
+      "size_bytes": 6182
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_quadrant_SE.json",
+      "sha256": "72a6a8bb338b4d6057fea2fddf3b21e51286ded330c6ea5682329e78476e892b",
+      "size_bytes": 6182
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_quadrant_SW.json",
+      "sha256": "adfc47b9432e94f1732e260e1d712bd0ca63105672eb9ae345030b9eb3953eb7",
+      "size_bytes": 6192
+    },
+    {
+      "path": "verification/per_part/70_scenery_hood_seam_strap.json",
+      "sha256": "eeb2dc90cd4f288eb7690b014d9bede0fe60cc09d652d6fc0b8a637e48b9c70e",
+      "size_bytes": 5737
+    },
+    {
+      "path": "verification/per_part/70_scenery_rear_balcony_half.json",
+      "sha256": "d3f842c40f88464fabad294226f9e537486cc1b8e17c572cdd6bf2b5398224c8",
+      "size_bytes": 5769
+    },
+    {
+      "path": "verification/per_part/70_scenery_rear_illuminated_stair.json",
+      "sha256": "8b10f402be663dadc56614c431a25993b3ac435f2a329e1ee86cd83da59435bc",
+      "size_bytes": 5782
+    },
+    {
+      "path": "verification/per_part/70_scenery_rear_leg_foot.json",
+      "sha256": "851d0ba83be44f370ea4a55f51556cad9b97522080d44930492b30fb2488b155",
+      "size_bytes": 5723
+    },
+    {
+      "path": "verification/per_part/70_scenery_rear_leg_half.json",
+      "sha256": "35f1452e13c3b5fae16bda35d9740bd50314d732793a813c25faa03888ee9986",
+      "size_bytes": 5743
+    },
+    {
+      "path": "verification/per_part/70_scenery_retracted_claw_static.json",
+      "sha256": "9213342c77d96278e0524249d6c4583846f5447228c27cb8b2a58e85afdc4df6",
+      "size_bytes": 5832
+    },
+    {
+      "path": "verification/per_part/70_scenery_stair_balcony_join.json",
+      "sha256": "b4f96608a97fd0d9f6ce15eb9732e6353a0fa8f490887913465cd89164e4a587",
+      "size_bytes": 5736
+    },
+    {
+      "path": "verification/per_part/70_scenery_stair_riser_diffuser.json",
+      "sha256": "c5f3a0d102a54d27c29039b6a01e4be6db293a2dfdb15f7a6febe7f575846216",
+      "size_bytes": 5675
+    },
+    {
+      "path": "verification/per_part/70_scenery_tubular_hood_pier.json",
+      "sha256": "6200576600a34a82c93051bc20d6c8d046a7ce792094b24509fb669635c4278d",
+      "size_bytes": 5906
+    },
+    {
+      "path": "verification/revision_comparison.json",
+      "sha256": "7f03365e3da703ace10f40c8e6dde51b45f494bd47dbe0c789082576917f1415",
+      "size_bytes": 20911
+    },
+    {
+      "path": "verification/scenery_interface_checks.json",
+      "sha256": "faf25de9d84d1c9a2f2bc89c7d75b5154e2b22022dda91804dcadd054a084fc0",
+      "size_bytes": 26812
+    }
+  ],
+  "geometry_report": "verification/assembly_export_report.json",
+  "geometry_report_scope": "Separate exported solids; see exact part count below",
+  "geometry_report_unchecked": [
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance."
+  ],
+  "machine_setup": {
+    "assumed_starting_nozzle_diameter_mm": 0.4,
+    "build_plate": null,
+    "configuration_evidence": "User requested STL playset. FDM route chosen; actual machine configuration not confirmed. H2S official envelope checked for reference only.",
+    "filament": null,
+    "filament_profile": null,
+    "machine_preview": "not_checked",
+    "max_part_dimension_mm": 202,
+    "minimum_nominal_bed_mm": [
+      220,
+      220
+    ],
+    "model": null,
+    "nozzle_diameter_mm": null,
+    "printer_profile": null,
+    "process_profile": null,
+    "proposed_filament": "PETG mechanisms; PLA/PETG scenery; translucent PETG diffusers",
+    "sliced": false,
+    "target": "bambulab"
+  },
+  "machine_setup_file": "setup/machine_setup.json",
+  "material": "PETG mechanical parts; PLA/PETG scenery; translucent PETG diffusers; actual filament unconfirmed",
+  "model_source": "source/model.py",
+  "parameters_file": "source/parameters.json",
+  "part_id": "CFC-375",
+  "primary_upload": "fabrication/stl/00_dock_fit_coupon.stl",
+  "process": "3d_printing",
+  "release_notice": "Concept package; unresolved checks or assumptions may remain. No fabrication readiness is claimed.",
+  "revision": "R2",
+  "schema_version": 2,
+  "status": "concept",
+  "stock_thickness_mm": null,
+  "supplier": "In-house",
+  "target": "bambulab",
+  "units": "mm",
+  "validation_scope": "Package structure, declared check evidence, and geometry-report file hashes. This tool does not independently validate engineering, CAD, drawings, supplier acceptance, slicing, toolpaths, or machine operation.",
+  "vendor_sources": [
+    {
+      "checked_date": "2026-11-26",
+      "evidence": "Published H2S build volume 340 x 320 x 340 mm; geometry fits nominal envelope, actual setup unresolved.",
+      "url": "https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/"
+    }
+  ]
+}

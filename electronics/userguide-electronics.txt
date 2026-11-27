@@ -1,0 +1,153 @@
+ELECTRONICS, LIGHTING AND AUTOMATION
+Carbon-Freezing Chamber - Revision R2
+
+This chapter defines the electronics and control sequence for the printable playset. The mechanism uses two motors: one lowers and raises a removable figure tray, while the second exchanges the Han and carbonite trays beneath the deck. The package includes the mechanical files and this implementation plan. It does not include controller firmware, and the complete electromechanical assembly has not been physically tested.
+
+The effect
+
+At the start of the scene, Han stands on a tray level with the chamber floor. Pressing START begins an amber-to-orange light sequence while the elevator lowers him into the chamber. At the bottom, his tray settles into the shuttle. The pickup moves another 15 mm down, leaving the tray supported by the shuttle and clearing the moving interface.
+
+Only after that clearance is confirmed does the shuttle move 110 mm, bringing the carbonite tray beneath the same opening. The elevator picks up the second tray and raises the frozen prop into view. A separate RESET command reverses the exchange. The two motors never move simultaneously.
+
+Use the space already provided
+
+The rear of the base has two service bays, each with a 110 x 72 x 50 mm envelope. Each printed tray is 108 x 70 mm and mounts at z18 mm; the bay centers are x=+/-126 mm, y=85 mm. The 50 mm height includes the tray, standoffs, modules and connectors. Put the Arduino in one bay and the motor drivers, lighting regulator and power terminals in the other. This arrangement keeps the module adjustments accessible and leaves the central space clear for the lift.
+
+The reference controller is an Arduino UNO R4 Minima. Allow an 80 x 65 x 30 mm installed envelope around it, including headers and normal cable clearance. Its 5 V logic is compatible with the selected driver modules. Power it through VIN or the barrel input from the 12 V supply. Leave the USB connector accessible for the later firmware work. [S3]
+
+Use two Pololu DRV8825 carriers, mounted in sockets or on a properly wired carrier board. Allow about 35 x 30 x 25 mm per installed driver, including a heat sink if fitted. The selected LED regulator is a Pololu D36V50F5, nominally 5 V / 5.5 A. Its board is 25.4 x 25.4 x 9.5 mm; allow 40 x 35 x 22 mm with wiring. Keep the drivers and regulator ventilated and use standoffs rather than pressing their undersides against printed plastic. Use compact socket strips on a carrier/protoboard and trial-fit the real terminals and cable bends on the 108 x 70 mm tray. These are nominal layout envelopes, not a verified populated carrier design; oversized driver-base boards may require a different mounting arrangement. [S4, S5]
+
+Route wiring around the rear perimeter. Secure it at intervals, provide strain relief at external connectors and leave only the service loops actually needed. Check that no wire can enter the swept volume of the shuttle, trays, elevator, lead screw or belt. Plug-in connectors between scenic sections make later servicing easier.
+
+Motors and drive hardware
+
+The same motor footprint is used for both axes: Pololu 2267 / SOYO SY42STH38-1684A, a 200-step NEMA17 with a 42.3 mm square by 38 mm body and a 5 mm shaft. The face mounts use M3 screws on a 31 mm square. Do not exceed the published 4.5 mm thread penetration after accounting for bracket thickness and washers. [S1, S2]
+
+The vertical drive uses a T8x2 single-start screw: 8 mm nominal diameter and 2 mm travel per revolution. The finished screw length is 229 mm. The two 8 mm Z guides are each 220 mm long, spanning z6..226 mm; two 270 mm M3 tie rods secure the tower. There are six LM8UU bearings in all, four on X and two on Z, plus a 608 upper radial bearing. The 6 mm lower hard stops span z21..27 mm, below the z28 mm CLEAR work position. The corresponding brass nut, support bearings and 8 mm-wide collars are specified in the mechanical assembly schedule. A generic T8x8 screw is not an interchangeable replacement because it changes travel calibration and power-loss behavior. [S11, S12, S13, S15]
+
+The horizontal drive uses a 6 mm wide, open-ended GT2 belt, a 20-tooth drive pulley and a matching idler. Buy at least 700 mm of belt and cut the ends after the shuttle clamps and tension adjustment are assembled. The pulley axes are at x=+/-108 mm, y=-138 mm, 216 mm apart and the belt center is z56 mm in the assembly coordinate system. The motor shaft, pulley and plate must be aligned before the belt is tensioned.
+
+Power distribution
+
+Use an external regulated 12 V DC, 5 A adapter, with only low voltage entering the playset. The proposed input has a master switch and a preliminary 4 A fuse. Use an input connector, switch and power trunk rated for at least 5 A; a 20 AWG or larger trunk is a practical starting choice. Confirm the actual startup and operating current before finalizing fuse selection.
+
+After the input fuse, split the supply into three branches:
+
+1. A motor branch feeding VMOT on both drivers. Its positive wire passes through the latching STOP switch.
+2. A controller branch feeding the UNO VIN or barrel input.
+3. A lighting branch feeding the 5 V buck regulator.
+
+Ground stays connected when STOP is pressed. Join the branch grounds at the power distribution point, and avoid sending motor return current through the Arduino wiring. The external LED regulator supplies the LEDs directly; its 5 V output is not connected to the UNO 5 V pin in this arrangement.
+
+Place a 100 uF, 25 V electrolytic capacitor directly across VMOT and GND beside each driver, observing polarity. The carrier manufacturer calls for at least 47 uF to reduce damaging supply spikes; the larger specified value gives a useful local reservoir. Connect and disconnect motor wiring only with power removed. [S7]
+
+Start with a driver current limit of 0.70 A per phase. On a genuine Pololu 2133 with 0.100 ohm sense resistors, that corresponds to a VREF target of 0.35 V. Confirm the actual carrier before using this formula: clone boards can use different sense resistors. Increase current only if a measured functional need remains after correcting binding and alignment, and stay within the motor and installed driver's thermal capability. [S7]
+
+Lighting layout and power budget
+
+The chamber has 43 planned RGB pixels:
+
+Zone                          Pixels
+Three radial floor bands      24
+Overhead hood downlights       7
+Six rear stair risers          6
+Rear balcony fascia            4
+Blue background washes         2
+Total                         43
+
+The four floor diffuser quarters have 1.2 mm backing plates and 6.2 mm raised translucent keys in the grille slots, for 7.4 mm total height. Print flat backing down with keys upward and no supports on these parts. Each 2.6 mm key fits a 3.2 mm slot with 0.3 mm nominal clearance per side. The keys end at z209.4, below the z210 deck surface, to improve visibility at shallow angles. Optical performance remains a physical acceptance item.
+
+The film references guide placement and color; these counts and dimensions are model design choices. The former four luminous square columns are removed. See lighting-layout-R2.csv for the reserved data ranges and floor positions.
+
+At the conservative full-white allowance of 60 mA per pixel, the installed layout can require 2.58 A at 5 V. Size the wiring for up to 48 pixels, or 2.88 A and 14.4 W, so a few extra indicators do not immediately require rebuilding the power distribution. The selected regulator provides a nominal 5.5 A capability; require at least 4 A sustained output at 12 V input in the actual enclosure and verify its temperature. [S5, S9]
+
+Buy one metre of 60 LED/m strip. The 43 pixels occupy about 717 mm of strip, with wires connecting the separate sections. Cut only at the strip's marked cut points. Use nominal 10 mm-wide bare strip in individually wired cut sections; do not assume the silicone jacket fits the scenic recesses. Trial-fit a real segment with its solder joints and insulation before committing to all parts. The final CAD and parts.json govern each pocket. [S6, S16]
+
+The future firmware should cap global brightness at 80/255. Use warm amber behind the radial floor grilles and rear stair risers, a restrained blue wash in the upper/background area, and deeper orange during lowering. Keep any brief pale reveal dim enough that the floor pattern remains visible, then return to a subdued display. The black platform with orange light and distant blue illumination is documented in the official scene analysis. [F1] Size the hardware for the full-white allowance even though normal operation is dimmer.
+
+Feed the floor, hood, rear stairs/balcony and background washes through separate power branches from a 5 V terminal block. The data line can continue in sequence between sections, but do not expect the narrow copper on a long strip to distribute every section's current. Connect every section to common ground. At the LED power input, fit a 1000 uF, 10 V capacitor; place a 330 ohm series resistor near the first pixel's data input. [S10]
+
+For planning, the 48-pixel allowance requires about 17 W from 12 V if the buck operates at an assumed 85% efficiency. Adding a 24 W motor-branch allowance and 2.4 W for logic gives approximately 43.4 W against the adapter's 60 W rating. These are design allowances, not measurements. Verify actual input current, voltage sag and temperature with motion and bright lighting together. Do not add the stepper phase-current settings and treat that sum as adapter current.
+
+Controller connections
+
+The complete connection table is supplied in pin-map.csv. The main allocation is:
+
+D2 / D3     Z STEP / DIR
+D4 / D5     X STEP / DIR
+D6          Z active-low ENABLE
+D7          X active-low ENABLE, through the separate Z-clear permission switch
+D8 / D9     Z bottom-clear / Z top NC travel inputs
+D10 / D11   Han / carbonite NC index inputs
+D12         LED data, through the 330 ohm resistor
+A0          START button
+A1          STOP auxiliary contact
+A2          Guard-loop voltage sense
+A3 / A4     Z / X driver fault inputs
+A5          ACKNOWLEDGE / HOME button
+
+Each active-low ENABLE input gets its own 10 kohm pull-up to UNO 5 V at the driver. This leaves both drivers disabled during MCU reset. Set MODE0 and MODE1 HIGH and MODE2 LOW for 1/8 microstepping. The future program should use STEP high and low intervals of at least 3 microseconds. [S8]
+
+Travel inputs use NC contacts to ground and pull-ups. LOW means an intact, unactuated circuit; HIGH can mean either a pressed limit or a broken wire. A valid home must include the expected release-and-reapproach transition. A static HIGH signal at startup is not proof that the mechanism is at the bottom.
+
+START and ACK/HOME use normally open buttons to ground. The STOP auxiliary circuit is closed to ground while healthy and opens when STOP is pressed. A2, A3 and A4 use plain INPUT mode, without internal pull-ups. The guard-sense polarity is deliberately different: HIGH means guards secured, LOW means inhibited.
+
+Hardware interlocks
+
+Automatic operation needs a clear removable guard over the moving pit and a secured rear service cover. The interlock contacts must be closed only when their guards are properly secured. Check their actual installed action with a meter rather than assuming that the terminal marked NC gives the required behavior.
+
+Wire UNO 5 V through the pit-guard contact and then the rear-cover contact to a node named GUARDED_5V. Connect that node to both drivers' RESET and SLEEP pins and to A2. Add a 1 kohm pull-down to ground at the drivers. With both guards closed, the node is HIGH. Removing either guard or breaking a series wire pulls it LOW, resetting and disabling both drivers independently of the MCU.
+
+A separate NO microswitch provides permission for the shuttle. It closes only when the lift pickup has reached the full CLEAR position below the shuttle. Put that contact in series between D7 and X ENABLE, retaining the ENABLE pull-up at the driver. An open contact disables the shuttle even if software requests movement. Keep this switch separate from the NC bottom-position switch.
+
+These are hobby-level, single-channel interlocks. A shorted contact or incorrectly mounted switch can defeat them, so the software must also check state and position. Opening a guard or pressing STOP removes Z holding torque. Before loaded automatic operation, demonstrate that the lift cannot descend under gravity when power is lost; fit a mechanical catch or brake if it can. A small screw lead is not a tested brake.
+
+Work positions and sequence
+
+The CAD uses the bridge underside as its elevator reference:
+
+State           Bridge underside        Tray condition
+CLEAR           z28 mm                  Trays remain at z75 mm; pickup reference is z60 mm.
+DOCK            z43 mm                  Selected tray is seated at z75 mm.
+SHOW            z178 mm                 Selected tray top is level with the z210 mm deck.
+
+The elevator travels 150 mm from CLEAR to SHOW; the actual tray rises 135 mm from DOCK to SHOW. The shuttle indexes 110 mm. With 200-step motors and 1/8 microsteps, the initial calculations are 800 microsteps/mm for Z and 40 microsteps/mm for X. That gives 120000 commanded microsteps across the Z range and 4400 per shuttle index. Use signed 32-bit or wider counters and measure real travel during commissioning. Command resolution is not a measurement of achieved accuracy.
+
+Power-up must remain motionless. After deliberate HOME, the controller establishes the Z-clear position, checks the independent permission contact, homes the shuttle to Han and raises the selected tray. START then runs LOWER, DOCK, CLEAR, INDEX and REVEAL. RESET deliberately lowers the frozen tray and returns Han. Do not add automatic repeated cycling until the individual cycle has been physically validated.
+
+Any STOP, open guard, driver fault, implausible limit combination, absent index transition or motion timeout latches a fault. Releasing STOP or replacing a guard must not resume the interrupted movement. Driver reset invalidates the previous microstep state. Keep enables inactive, allow at least 5 ms after wake-up, inspect the mechanism and require a deliberate new homing cycle.
+
+Commissioning order
+
+First check mechanical movement by hand with power removed. The pickup must settle each tray into its pocket, withdraw fully and pick it up again without scraping. Verify both end positions and the entire swept volume with the intended figure and frozen prop.
+
+Next check wiring with the motors disconnected. Confirm rail polarity and voltages, capacitor polarity, the STOP branch, both guards, the Z-clear permission and every limit input. Opening either guard must take GUARDED_5V low. An open Z-clear contact must leave X ENABLE high.
+
+Set the driver current limit according to the actual carrier instructions. Commission at low speed with empty trays before adding props. Test a single pickup and a single index before a full show. Then run repeated complete cycles while watching for missed pickup, belt slip, binding, heat and wiring movement.
+
+Finally test the failure cases: STOP during a move, either guard removed, each limit disconnected, an expected index missing, and total power interruption. Confirm that none causes an automatic restart. Resolve any gravity descent before demonstrating the loaded mechanism.
+
+This release provides the wiring plan and mechanical provisions needed for that work. It does not contain firmware, a verified electrical assembly or a physically validated automatic sequence.
+
+SOURCE REFERENCES
+
+[S1] Pololu 2267 motor: https://www.pololu.com/product/2267
+[S2] SOYO motor dimensions: https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf
+[S3] UNO R4 Minima datasheet: https://docs.arduino.cc/resources/datasheets/ABX00080-datasheet.pdf
+[S4] DRV8825 carrier dimensions: https://www.pololu.com/file/0J1075/drv8825-stepper-motor-driver-carrier-high-current-dimension-diagram.pdf
+[S5] Pololu D36V50F5: https://www.pololu.com/product/4091
+[S6] Adafruit strip dimensions: https://www.adafruit.com/product/3919
+[S7] DRV8825 carrier integration: https://www.pololu.com/product/2133
+[S8] TI DRV8825 datasheet: https://www.ti.com/lit/ds/symlink/drv8825.pdf
+[S9] NeoPixel power budget: https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels
+[S10] NeoPixel wiring: https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices
+[S11] T8x2 brass nut: https://www.hta3d.com/en/t8-2-brass-flange-nut-for-8-mm-trapezoidal-lead-screw
+[S12] T8x2 screw: https://www.hta3d.com/en/t8-2-o8-mm-trapezoidal-lead-screw-with-brass-nut-select-length
+[S13] EZO thrust bearing: https://www.ezo-brg.co.jp/english/product/spec.php?eid=02422&unit=mm
+[S15] RS PRO 8236941 collar: https://media.distrelec.com/Web/Downloads/_t/ds/8236976_eng_tds.pdf
+[S16] Adafruit 2508 one-metre strip: https://www.adafruit.com/product/2508
+
+[F1] StarWars.com, Studying Skywalkers: Anatomy of a Scene - The Carbon Freeze Aftermath: https://www.starwars.com/news/studying-skywalkers-carbon-freeze
+[F2] Lucasfilm, Defining Moments: I Know (set photograph): https://www.lucasfilm.com/news/defining-moments-i-know/
+
+Sources checked 2026-11-26. Numerical motion, clearance and power calculations are design calculations for this revision; they are not physical test results.

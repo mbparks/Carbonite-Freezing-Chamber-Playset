@@ -1,0 +1,18 @@
+pin,signal,direction,connection
+D2,Z_STEP,output,Z driver STEP
+D3,Z_DIR,output,Z driver DIR
+D4,X_STEP,output,X driver STEP
+D5,X_DIR,output,X driver DIR
+D6,Z_ENABLE_N,output,"Z nENABLE, 10 kohm pull-up to 5 V"
+D7,X_ENABLE_N,output,Series independent Z-clear NO contact to X nENABLE; 10 kohm pull-up at driver
+D8,Z_BOTTOM_NC,input_pullup,NC contact to GND; HIGH is limit/open circuit
+D9,Z_TOP_NC,input_pullup,NC contact to GND; HIGH is limit/open circuit
+D10,X_HAN_NC,input_pullup,NC contact to GND; HIGH is index/open circuit
+D11,X_CARBONITE_NC,input_pullup,NC contact to GND; HIGH is index/open circuit
+D12,LED_DATA,output,330 ohm series resistor at first pixel DIN
+A0,START,input_pullup,NO pushbutton to GND
+A1,STOP_AUX,input_pullup,Closed-to-GND healthy STOP auxiliary circuit
+A2,GUARDED_5V,input,5 V through both closed-when-secured guard contacts; 1 kohm pull-down at drivers; also drives both RESET and SLEEP inputs
+A3,Z_FAULT_N,input,Z driver FAULT; module supplies pull-up when SLEEP is high
+A4,X_FAULT_N,input,X driver FAULT; module supplies pull-up when SLEEP is high
+A5,ACK_HOME,input_pullup,NO pushbutton to GND

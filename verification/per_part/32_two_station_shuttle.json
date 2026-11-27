@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "32_two_station_shuttle",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:40.726031+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 134589.26171130774,
+        "bounding_box_mm": {
+          "min": [
+            -101.0,
+            -130.9,
+            47.0
+          ],
+          "max": [
+            101.0,
+            42.0,
+            74.0
+          ],
+          "size": [
+            202.0,
+            172.9,
+            27.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 134589.2617113074,
+          "bounding_box_mm": {
+            "min": [
+              -101.0,
+              -130.9,
+              47.0
+            ],
+            "max": [
+              101.0,
+              42.0,
+              74.0
+            ],
+            "size": [
+              202.0,
+              172.9,
+              27.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 3.4924596548080444e-10,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 8656,
+          "assembled_vertex_count": 4212,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 4212,
+          "triangles": 8516,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 134591.92356069857,
+          "bounding_box_mm": {
+            "min": [
+              -101.0,
+              -130.9,
+              47.0
+            ],
+            "max": [
+              101.0,
+              42.0,
+              74.0
+            ],
+            "size": [
+              202.0,
+              172.9,
+              27.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 1.9777576286445563e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 4212,
+        "triangles": 8516,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 134591.91797413552,
+        "bounding_box_mm": {
+          "min": [
+            -101.0,
+            -130.89999389648438,
+            47.0
+          ],
+          "max": [
+            101.0,
+            42.0,
+            74.0
+          ],
+          "size": [
+            202.0,
+            172.89999389648438,
+            27.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/32_two_station_shuttle.step",
+      "role": "solid_cad",
+      "bytes": 424620,
+      "sha256": "0b989e7c97d7c041a8f5fe20afbd436ff352685724b53bd51dd1dee850ad4ea3"
+    },
+    {
+      "path": "fabrication/stl/32_two_station_shuttle.stl",
+      "role": "prototype_mesh",
+      "bytes": 425884,
+      "sha256": "c7d11683c192a6cd0db7f5ee1f1a3ede57faa61ac9a75d9968b1c3446b08616e"
+    },
+    {
+      "path": "previews/parts/32_two_station_shuttle.svg",
+      "role": "undimensioned_preview",
+      "bytes": 129726,
+      "sha256": "17d451484598c19c1441321899e2f732bd73a4bec80b7668883caa892887ce60"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 134589.26171130774,
+    "bounding_box_mm": {
+      "min": [
+        -101.0,
+        -130.9,
+        47.0
+      ],
+      "max": [
+        101.0,
+        42.0,
+        74.0
+      ],
+      "size": [
+        202.0,
+        172.9,
+        27.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

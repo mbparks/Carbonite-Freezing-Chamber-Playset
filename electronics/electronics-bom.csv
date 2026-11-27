@@ -1,0 +1,34 @@
+ref,qty,part,notes,sources
+E01,1,Arduino UNO R4 Minima ABX00080,5 V logic; powered at VIN/barrel from 12 V,S3
+E02,2,Pololu DRV8825 2133 or 2982 pre-soldered,Socketed on carrier/protoboard; start at 0.70 A phase limit,S4;S7;S8
+E03,2,NEMA17 Pololu 2267 / SOYO SY42STH38-1684A,42.3 x 42.3 x 38 mm; 31 mm M3 mount; 5 mm shaft; identical X and Z motors,S1;S2
+E04,1,External regulated certified 12 V DC 5 A adapter,DC connector and switch must be rated for selected input; no mains inside,design selection
+E05,1,Pololu D36V50F5 5 V / 5.5 A nominal buck,At least 4 A sustained capability required at 12 V input; verify actual enclosure temperature,S5
+E06,1,RGB addressable 60 LED/m 5 V strip,43 pixels: 24 floor + 7 hood + 6 riser + 4 balcony + 2 blue; budget 48; buy 1 m; use bare 10 mm strip cut at marked lines; 80/255 cap planned,S6;S9;S16
+E07,2,100 uF 25 V electrolytic capacitor,One across each driver VMOT/GND,S7
+E08,1,1000 uF 10 V electrolytic capacitor,Across LED 5 V input/GND,S10
+E09,1,330 ohm resistor,LED DIN series resistor,S10
+E10,2,10 kohm resistor,Driver nENABLE pull-ups,design selection
+E11,4,SPDT lever microswitch for NC travel sensing,Two Z and two X; bracket and actuation must match purchased switch,design selection
+E12,1,Additional SPDT lever microswitch,NO Z-clear hardware permission in X-enable circuit,design selection
+E13,2,Signal-rated guard switches,One pit guard and one rear cover; contacts in series closed only when guards secured; hardware RESET/SLEEP inhibit,design selection
+E14,1,Latching STOP switch with auxiliary contact,Main pole opens 12 V motor-positive branch; DC-rated for branch current,design selection
+E15,2,Momentary NO pushbutton,START and ACK/HOME,design selection
+E16,1,Input fuse holder and preliminary 4 A fuse,Verify current and coordinate to wire/connector ratings,design selection
+E17,1,Master power switch plus mating DC connector,Rated at least for supply voltage/current,design selection
+E18,1,Perfboard/socket carrier and screw terminals,No custom PCB required; avoid loose breadboard for completed display,design selection
+E19,1,Wiring connectors strain relief and mounting set,20 AWG or larger power trunk; branch wires selected for load; 24-26 AWG signals subject to actual ratings,design selection
+E20,1,1 kohm resistor,GUARDED_5V pull-down at drivers; at least 0.125 W,design selection
+E21,1,Optional LED-branch fuse holder and 4 A fuse,Coordinate to actual wire and connector ratings; power branches feed scenic zones,design selection
+M01,1,T8x2 lead screw and matching flange nut,"300 mm stock cut and deburred to 229 mm; 2 mm lead, single start",S11;S12
+M02,2,EZO F8-16M thrust bearing,8 x 16 x 5 mm; opposed pair around lower stationary support,S13
+M03,2,RS PRO 8236941 set-screw shaft collar,8 mm bore x 16 mm OD x 8 mm width; M4 set screw; verify retention on screw-end journals,S15
+M04,1,HTA3D 5 x 8 mm flexible shaft coupling,20 mm OD x 25 mm long; torque transmission only; verify actual bore depths,S14
+M05,1,"GT2 open-ended belt, 6 mm wide",At least 700 mm stock; trim after assembly; not a closed-loop belt,design selection
+M06,1,"20-tooth GT2 drive pulley, 5 mm bore",For 6 mm belt; X motor shaft; verify vertical envelope and set-screw access,design selection
+M07,1,20-tooth GT2 idler for 6 mm belt,Bearing bore and mounting bolt must match final CAD; both pulleys at 216 mm center distance,design selection
+M08,2,"8 mm diameter guide rod, 320 mm length","X rods at y=-62 and y=-94 mm, z=50 mm",design selection
+M09,2,"8 mm diameter guide rod, 220 mm length","Z rods at x=+/-34 mm, y=100 mm, z=6..226 mm",design selection
+M10,6,LM8UU linear bearing,Four X bearings and two Z bearings; match actual bearings to printed clamps,design selection
+M11,1,608 radial bearing,Upper rod bridge pocket at z214..221; retain from below with two M3 bolts and 12 mm OD washers at x+/-16,design selection
+M12,2,"M3 threaded rod, 270 mm length",Two vertical tie rods secure the Z tower; cut and deburr,design selection

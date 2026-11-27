@@ -1,0 +1,6359 @@
+[
+  {
+    "qty": 4,
+    "material": "PLA or PETG",
+    "orientation": "Outside face down (rotate +90 degrees about X)",
+    "description": "Removable skin with structural top/bottom flanges; M3 through bolts and nuts.",
+    "placements": [
+      {
+        "xyz": [
+          -70,
+          -170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          70,
+          -170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -70,
+          170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      {
+        "xyz": [
+          70,
+          170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      }
+    ],
+    "color": "#45525a",
+    "name": "01_wall_front_back",
+    "bounds_mm": [
+      139.4,
+      9.500000000000004,
+      196.0
+    ],
+    "volume_mm3": 93309.7281862071,
+    "stl": "fabrication/stl/01_wall_front_back.stl",
+    "step": "cad/step/01_wall_front_back.step",
+    "local_bounds_mm": [
+      [
+        -69.7,
+        0.0,
+        0.0
+      ],
+      [
+        69.7,
+        9.500000000000004,
+        196.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -139.7,
+          -170.0,
+          6.0
+        ],
+        [
+          -0.29999999999998295,
+          -160.5,
+          202.0
+        ]
+      ],
+      [
+        [
+          0.29999999999998295,
+          -170.0,
+          6.0
+        ],
+        [
+          139.7,
+          -160.5,
+          202.0
+        ]
+      ],
+      [
+        [
+          -139.7,
+          160.49999999999997,
+          6.0
+        ],
+        [
+          -0.29999999999998295,
+          170.00000000000003,
+          202.0
+        ]
+      ],
+      [
+        [
+          0.29999999999998295,
+          160.49999999999997,
+          6.0
+        ],
+        [
+          139.7,
+          170.00000000000003,
+          202.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PLA or PETG",
+    "orientation": "Outside face down (rotate +90 degrees about X)",
+    "description": "Removable skin with structural top/bottom flanges; M3 through bolts and nuts.",
+    "placements": [
+      {
+        "xyz": [
+          190,
+          -60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          190,
+          60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          -190,
+          -60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -90
+      },
+      {
+        "xyz": [
+          -190,
+          60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -90
+      }
+    ],
+    "color": "#45525a",
+    "name": "01_wall_sides",
+    "bounds_mm": [
+      119.4,
+      9.5,
+      196.0
+    ],
+    "volume_mm3": 80781.72818620711,
+    "stl": "fabrication/stl/01_wall_sides.stl",
+    "step": "cad/step/01_wall_sides.step",
+    "local_bounds_mm": [
+      [
+        -59.7,
+        0.0,
+        0.0
+      ],
+      [
+        59.7,
+        9.5,
+        196.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          180.5,
+          -119.7,
+          6.0
+        ],
+        [
+          190.0,
+          -0.29999999999999716,
+          202.0
+        ]
+      ],
+      [
+        [
+          180.5,
+          0.2999999999999958,
+          6.0
+        ],
+        [
+          190.0,
+          119.7,
+          202.0
+        ]
+      ],
+      [
+        [
+          -190.0,
+          -119.7,
+          6.0
+        ],
+        [
+          -180.5,
+          -0.29999999999999716,
+          202.0
+        ]
+      ],
+      [
+        [
+          -190.0,
+          0.29999999999999716,
+          6.0
+        ],
+        [
+          -180.5,
+          119.7,
+          202.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PLA or PETG",
+    "orientation": "Outside face down (rotate +90 degrees about X)",
+    "description": "Removable skin with structural top/bottom flanges; M3 through bolts and nuts.",
+    "placements": [
+      {
+        "xyz": [
+          165,
+          145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 135
+      },
+      {
+        "xyz": [
+          -165,
+          145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 225
+      },
+      {
+        "xyz": [
+          -165,
+          -145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 315
+      },
+      {
+        "xyz": [
+          165,
+          -145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      }
+    ],
+    "color": "#45525a",
+    "name": "01_wall_corners",
+    "bounds_mm": [
+      70.11067811865476,
+      9.5,
+      196.0
+    ],
+    "volume_mm3": 49906.89695973243,
+    "stl": "fabrication/stl/01_wall_corners.stl",
+    "step": "cad/step/01_wall_corners.step",
+    "local_bounds_mm": [
+      [
+        -35.05533905932738,
+        0.0,
+        0.0
+      ],
+      [
+        35.05533905932738,
+        9.5,
+        196.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          136.27710319181156,
+          116.27710319181156,
+          6.0
+        ],
+        [
+          189.78786796564404,
+          169.78786796564404,
+          202.0
+        ]
+      ],
+      [
+        [
+          -189.78786796564404,
+          116.27710319181155,
+          6.0
+        ],
+        [
+          -136.27710319181153,
+          169.78786796564404,
+          202.0
+        ]
+      ],
+      [
+        [
+          -189.78786796564404,
+          -169.78786796564404,
+          6.0
+        ],
+        [
+          -136.27710319181156,
+          -116.27710319181155,
+          202.0
+        ]
+      ],
+      [
+        [
+          136.27710319181156,
+          -169.78786796564404,
+          6.0
+        ],
+        [
+          189.78786796564404,
+          -116.27710319181155,
+          202.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Two separate 8 mm rod feet clear the thrust stool. Retain rods after fit test.",
+    "placements": [
+      {
+        "xyz": [
+          -34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "10_z_lower_rod_mount",
+    "bounds_mm": [
+      26.0,
+      30.0,
+      9.0
+    ],
+    "volume_mm3": 6206.19398503247,
+    "stl": "fabrication/stl/10_z_lower_rod_mount.stl",
+    "step": "cad/step/10_z_lower_rod_mount.step",
+    "local_bounds_mm": [
+      [
+        -13.0,
+        -15.0,
+        0.0
+      ],
+      [
+        13.0,
+        15.0,
+        9.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -47.0,
+          85.0,
+          6.0
+        ],
+        [
+          -21.0,
+          115.0,
+          15.0
+        ]
+      ],
+      [
+        [
+          21.0,
+          85.0,
+          6.0
+        ],
+        [
+          47.0,
+          115.0,
+          15.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Open center clears lower shaft collar and thrust bearing; four M3 through bolts.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "11_thrust_stool",
+    "bounds_mm": [
+      40.0,
+      40.0,
+      10.0
+    ],
+    "volume_mm3": 12313.655180277738,
+    "stl": "fabrication/stl/11_thrust_stool.stl",
+    "step": "cad/step/11_thrust_stool.step",
+    "local_bounds_mm": [
+      [
+        -20.0,
+        -20.0,
+        0.0
+      ],
+      [
+        20.0,
+        20.0,
+        10.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -20.0,
+          80.0,
+          6.0
+        ],
+        [
+          20.0,
+          120.0,
+          16.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Stationary plate between two 8x16x5 thrust bearings. Use metal washers; no printed bearing races.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          100,
+          16
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "12_thrust_support_plate",
+    "bounds_mm": [
+      40.0,
+      40.0,
+      5.0
+    ],
+    "volume_mm3": 7437.183676109389,
+    "stl": "fabrication/stl/12_thrust_support_plate.stl",
+    "step": "cad/step/12_thrust_support_plate.step",
+    "local_bounds_mm": [
+      [
+        -20.0,
+        -20.0,
+        0.0
+      ],
+      [
+        20.0,
+        20.0,
+        5.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -20.0,
+          80.0,
+          16.0
+        ],
+        [
+          20.0,
+          120.0,
+          21.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Stack two per side. M3 end screws plus external joint straps; assembled tops at z254.",
+    "placements": [
+      {
+        "xyz": [
+          -60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "13_motor_tower_post_half",
+    "bounds_mm": [
+      20.0,
+      24.0,
+      124.0
+    ],
+    "volume_mm3": 57740.4762573006,
+    "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+    "step": "cad/step/13_motor_tower_post_half.step",
+    "local_bounds_mm": [
+      [
+        -10.0,
+        -12.0,
+        0.0
+      ],
+      [
+        10.0,
+        12.0,
+        124.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -70.0,
+          88.0,
+          6.0
+        ],
+        [
+          -50.0,
+          112.0,
+          130.0
+        ]
+      ],
+      [
+        [
+          -70.0,
+          88.0,
+          130.0
+        ],
+        [
+          -50.0,
+          112.0,
+          254.0
+        ]
+      ],
+      [
+        [
+          50.0,
+          88.0,
+          6.0
+        ],
+        [
+          70.0,
+          112.0,
+          130.0
+        ]
+      ],
+      [
+        [
+          50.0,
+          88.0,
+          130.0
+        ],
+        [
+          70.0,
+          112.0,
+          254.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Two transverse M3 bolts join each stacked motor-tower post pair.",
+    "placements": [
+      {
+        "xyz": [
+          -60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "14_tower_joint_strap",
+    "bounds_mm": [
+      18.0,
+      6.0,
+      42.0
+    ],
+    "volume_mm3": 4427.049566773507,
+    "stl": "fabrication/stl/14_tower_joint_strap.stl",
+    "step": "cad/step/14_tower_joint_strap.step",
+    "local_bounds_mm": [
+      [
+        -9.0,
+        -3.0,
+        0.0
+      ],
+      [
+        9.0,
+        3.0,
+        42.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -69.0,
+          112.0,
+          109.0
+        ],
+        [
+          -51.0,
+          118.0,
+          151.0
+        ]
+      ],
+      [
+        [
+          51.0,
+          112.0,
+          109.0
+        ],
+        [
+          69.0,
+          118.0,
+          151.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "NEMA17 M3 pattern 31x31; 22.8 mm pilot. Motor face at z260; use screws with <=4.5 mm motor penetration.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          100,
+          254
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "15_z_motor_mount",
+    "bounds_mm": [
+      140.0,
+      60.0,
+      6.0
+    ],
+    "volume_mm3": 47623.46041275733,
+    "stl": "fabrication/stl/15_z_motor_mount.stl",
+    "step": "cad/step/15_z_motor_mount.step",
+    "local_bounds_mm": [
+      [
+        -70.0,
+        -30.0,
+        0.0
+      ],
+      [
+        70.0,
+        30.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -70.0,
+          70.0,
+          254.0
+        ],
+        [
+          70.0,
+          130.0,
+          260.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Top rod support and floating 608 radial bearing pocket; screw into tower posts at z220 after matching/drilling.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          100,
+          214
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "16_z_top_rod_bridge",
+    "bounds_mm": [
+      148.0,
+      33.0,
+      12.0
+    ],
+    "volume_mm3": 35309.981622142914,
+    "stl": "fabrication/stl/16_z_top_rod_bridge.stl",
+    "step": "cad/step/16_z_top_rod_bridge.step",
+    "local_bounds_mm": [
+      [
+        -74.0,
+        -15.0,
+        0.0
+      ],
+      [
+        74.0,
+        18.0,
+        12.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -74.0,
+          85.0,
+          214.0
+        ],
+        [
+          74.0,
+          118.0,
+          226.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Mounted on thrust plate; top at z27, nominal release bridge bottom z28. Add thin compliant pad only after clearance calibration.",
+    "placements": [
+      {
+        "xyz": [
+          -14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "17_z_lower_hard_stop",
+    "bounds_mm": [
+      12.0,
+      16.0,
+      6.0
+    ],
+    "volume_mm3": 1097.5247833867531,
+    "stl": "fabrication/stl/17_z_lower_hard_stop.stl",
+    "step": "cad/step/17_z_lower_hard_stop.step",
+    "local_bounds_mm": [
+      [
+        -6.0,
+        -8.0,
+        0.0
+      ],
+      [
+        6.0,
+        8.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -20.0,
+          92.0,
+          21.0
+        ],
+        [
+          -8.0,
+          108.0,
+          27.0
+        ]
+      ],
+      [
+        [
+          8.0,
+          92.0,
+          21.0
+        ],
+        [
+          20.0,
+          108.0,
+          27.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "Arm underside down; support bearing housings and pickup pad only",
+    "description": "Rear-guided lift, 30 mm neck, 54x46 pickup pad; needs two separate 5 mm pickup dowels. Split LM8UU pockets clamp with cable ties through grooves.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          178
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "lift",
+    "name": "18_lift_yoke",
+    "bounds_mm": [
+      94.0,
+      138.0,
+      37.0
+    ],
+    "volume_mm3": 91352.23258308422,
+    "stl": "fabrication/stl/18_lift_yoke.stl",
+    "step": "cad/step/18_lift_yoke.step",
+    "local_bounds_mm": [
+      [
+        -47.0,
+        -23.0,
+        -10.0
+      ],
+      [
+        47.0,
+        115.0,
+        27.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -47.0,
+          -23.0,
+          168.0
+        ],
+        [
+          47.0,
+          115.0,
+          205.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "22 mm flange / 16 mm PCD / 4x3.4 holes; nut barrel faces UP. Through mount to yoke at x+/-16.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          100,
+          188
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "lift",
+    "name": "19_t8_nut_adapter",
+    "bounds_mm": [
+      40.0,
+      30.0,
+      6.0
+    ],
+    "volume_mm3": 6302.949633693972,
+    "stl": "fabrication/stl/19_t8_nut_adapter.stl",
+    "step": "cad/step/19_t8_nut_adapter.step",
+    "local_bounds_mm": [
+      [
+        -20.0,
+        -15.0,
+        0.0
+      ],
+      [
+        20.0,
+        15.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -20.0,
+          85.0,
+          188.0
+        ],
+        [
+          20.0,
+          115.0,
+          194.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Seat 4 mm into pickup pad; protrudes 4 mm. Prefer smooth purchased 5 mm dowels if printed pins bind.",
+    "placements": [
+      {
+        "xyz": [
+          -15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "lift",
+    "name": "20_pickup_dowel",
+    "bounds_mm": [
+      5.0,
+      5.0,
+      8.0
+    ],
+    "volume_mm3": 157.07963267948963,
+    "stl": "fabrication/stl/20_pickup_dowel.stl",
+    "step": "cad/step/20_pickup_dowel.step",
+    "local_bounds_mm": [
+      [
+        -2.5,
+        -2.5,
+        0.0
+      ],
+      [
+        2.5,
+        2.5,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -17.5,
+          -2.5,
+          201.0
+        ],
+        [
+          -12.5,
+          2.5,
+          209.0
+        ]
+      ],
+      [
+        [
+          12.5,
+          -2.5,
+          201.0
+        ],
+        [
+          17.5,
+          2.5,
+          209.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "Lay on its broad side with supports as needed",
+    "description": "195 mm U-shaped prop: place on base at z6, beneath pickup-pad underside z201 for powered-off display. Remove before motion.",
+    "placements": [],
+    "color": "#d78c32",
+    "name": "21_manual_parking_bar",
+    "bounds_mm": [
+      54.0,
+      20.0,
+      195.0
+    ],
+    "volume_mm3": 41880.0,
+    "stl": "fabrication/stl/21_manual_parking_bar.stl",
+    "step": "cad/step/21_manual_parking_bar.step",
+    "local_bounds_mm": [
+      [
+        -27.0,
+        -10.0,
+        0.0
+      ],
+      [
+        27.0,
+        10.0,
+        195.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Two 8 mm rods at y=-62/-94,z50. Clamp slits use transverse M3 bolts and nuts.",
+    "placements": [
+      {
+        "xyz": [
+          -160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "30_x_dual_rod_endstand",
+    "bounds_mm": [
+      24.0,
+      68.0,
+      58.0
+    ],
+    "volume_mm3": 33734.020195967445,
+    "stl": "fabrication/stl/30_x_dual_rod_endstand.stl",
+    "step": "cad/step/30_x_dual_rod_endstand.step",
+    "local_bounds_mm": [
+      [
+        -12.0,
+        -34.0,
+        0.0
+      ],
+      [
+        12.0,
+        34.0,
+        58.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -172.0,
+          -112.0,
+          6.0
+        ],
+        [
+          -148.0,
+          -44.0,
+          64.0
+        ]
+      ],
+      [
+        [
+          148.0,
+          -112.0,
+          6.0
+        ],
+        [
+          172.0,
+          -44.0,
+          64.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 8,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Two identical halves capture each purchased 8x15x24 bearing. M3x35 bolts through shuttle; 15.3 mm nominal cavity.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          110,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          110,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          110,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          110,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "shuttle",
+    "name": "31_x_lm8uu_clamp_half",
+    "bounds_mm": [
+      28.0,
+      26.0,
+      11.0
+    ],
+    "volume_mm3": 5263.357002969237,
+    "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+    "step": "cad/step/31_x_lm8uu_clamp_half.step",
+    "local_bounds_mm": [
+      [
+        -14.0,
+        -13.0,
+        0.0
+      ],
+      [
+        14.0,
+        13.0,
+        11.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -14.0,
+          -75.0,
+          39.0
+        ],
+        [
+          14.0,
+          -49.0,
+          50.0
+        ]
+      ],
+      [
+        [
+          -14.0,
+          -75.0,
+          50.0
+        ],
+        [
+          14.0,
+          -49.0,
+          61.0
+        ]
+      ],
+      [
+        [
+          -14.0,
+          -107.0,
+          39.0
+        ],
+        [
+          14.0,
+          -81.0,
+          50.0
+        ]
+      ],
+      [
+        [
+          -14.0,
+          -107.0,
+          50.0
+        ],
+        [
+          14.0,
+          -81.0,
+          61.0
+        ]
+      ],
+      [
+        [
+          96.0,
+          -75.0,
+          39.0
+        ],
+        [
+          124.0,
+          -49.0,
+          50.0
+        ]
+      ],
+      [
+        [
+          96.0,
+          -75.0,
+          50.0
+        ],
+        [
+          124.0,
+          -49.0,
+          61.0
+        ]
+      ],
+      [
+        [
+          96.0,
+          -107.0,
+          39.0
+        ],
+        [
+          124.0,
+          -81.0,
+          50.0
+        ]
+      ],
+      [
+        [
+          96.0,
+          -107.0,
+          50.0
+        ],
+        [
+          124.0,
+          -81.0,
+          61.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "Underside pads down; support under belt clamp arms",
+    "description": "110 mm pitch; slide center from +55 to -55. Open U docks avoid the rear lift arm. Tray seat plane z70; do not close rear gaps.",
+    "placements": [
+      {
+        "xyz": [
+          55,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "shuttle",
+    "name": "32_two_station_shuttle",
+    "bounds_mm": [
+      202.0,
+      172.9,
+      27.0
+    ],
+    "volume_mm3": 134589.26171130774,
+    "stl": "fabrication/stl/32_two_station_shuttle.stl",
+    "step": "cad/step/32_two_station_shuttle.step",
+    "local_bounds_mm": [
+      [
+        -101.0,
+        -130.9,
+        47.0
+      ],
+      [
+        101.0,
+        42.0,
+        74.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -46.0,
+          -130.9,
+          47.0
+        ],
+        [
+          156.0,
+          42.0,
+          74.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "20 mm vertical plates sandwich belt; four M3x35 bolts per cap. Asymmetric X placement clears motor at B and idler at A.",
+    "placements": [
+      {
+        "xyz": [
+          50.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          82.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "shuttle",
+    "name": "33_belt_clamp_cap",
+    "bounds_mm": [
+      20.0,
+      20.0,
+      4.0
+    ],
+    "volume_mm3": 1454.7327556980076,
+    "stl": "fabrication/stl/33_belt_clamp_cap.stl",
+    "step": "cad/step/33_belt_clamp_cap.step",
+    "local_bounds_mm": [
+      [
+        -10.0,
+        0.0,
+        0.0
+      ],
+      [
+        10.0,
+        20.0,
+        4.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          40.5,
+          -136.33,
+          47.0
+        ],
+        [
+          60.5,
+          -132.33,
+          67.0
+        ]
+      ],
+      [
+        [
+          72.5,
+          -136.33,
+          47.0
+        ],
+        [
+          92.5,
+          -132.33,
+          67.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Clipped front corner clears octagonal wall. Motor face z44, plate44..50, pulley51..67. M3 motor engagement <=4.5 mm.",
+    "placements": [
+      {
+        "xyz": [
+          -108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "34_x_motor_cradle",
+    "bounds_mm": [
+      70.0,
+      50.7,
+      44.0
+    ],
+    "volume_mm3": 50236.56150730317,
+    "stl": "fabrication/stl/34_x_motor_cradle.stl",
+    "step": "cad/step/34_x_motor_cradle.step",
+    "local_bounds_mm": [
+      [
+        -35.0,
+        -21.7,
+        0.0
+      ],
+      [
+        35.0,
+        29.0,
+        44.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -143.0,
+          -159.7,
+          6.0
+        ],
+        [
+          -73.0,
+          -109.0,
+          50.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "M5 shoulder bolt / spacers set 20T idler belt center z56; top of pedestal z51.",
+    "placements": [
+      {
+        "xyz": [
+          108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "35_x_idler_pedestal",
+    "bounds_mm": [
+      40.0,
+      40.0,
+      45.0
+    ],
+    "volume_mm3": 30890.426648324996,
+    "stl": "fabrication/stl/35_x_idler_pedestal.stl",
+    "step": "cad/step/35_x_idler_pedestal.step",
+    "local_bounds_mm": [
+      [
+        -20.0,
+        -20.0,
+        0.0
+      ],
+      [
+        20.0,
+        20.0,
+        45.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          88.0,
+          -158.0,
+          6.0
+        ],
+        [
+          128.0,
+          -118.0,
+          51.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "84x74 tray; universal strap slots, no assumed foot-peg diameter. Strap figure at ankles and use optional rear support.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          205
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#626f74",
+    "motion": "payload_han",
+    "name": "40_han_figure_tray",
+    "bounds_mm": [
+      84.0,
+      74.0,
+      8.0
+    ],
+    "volume_mm3": 33152.01657567711,
+    "stl": "fabrication/stl/40_han_figure_tray.stl",
+    "step": "cad/step/40_han_figure_tray.step",
+    "local_bounds_mm": [
+      [
+        -42.0,
+        -37.0,
+        -3.0
+      ],
+      [
+        42.0,
+        37.0,
+        5.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -42.0,
+          -37.0,
+          202.0
+        ],
+        [
+          42.0,
+          37.0,
+          210.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Socket accepts supplied 56x16 block, upright face toward front; add thin felt shims and M3 nylon-tipped clamp.",
+    "placements": [
+      {
+        "xyz": [
+          110,
+          0,
+          70
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#626f74",
+    "motion": "payload_carbonite",
+    "name": "41_carbonite_tray",
+    "bounds_mm": [
+      84.0,
+      74.0,
+      16.0
+    ],
+    "volume_mm3": 38941.26922730637,
+    "stl": "fabrication/stl/41_carbonite_tray.stl",
+    "step": "cad/step/41_carbonite_tray.step",
+    "local_bounds_mm": [
+      [
+        -42.0,
+        -37.0,
+        -3.0
+      ],
+      [
+        42.0,
+        37.0,
+        13.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          68.0,
+          -37.0,
+          67.0
+        ],
+        [
+          152.0,
+          37.0,
+          83.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Optional discreet figure support; thread elastic/soft tie around waist. Remove if a figure fits straps alone.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          27,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "motion": "payload_han",
+    "name": "42_figure_back_support",
+    "bounds_mm": [
+      34.0,
+      12.0,
+      73.0
+    ],
+    "volume_mm3": 4457.207972311256,
+    "stl": "fabrication/stl/42_figure_back_support.stl",
+    "step": "cad/step/42_figure_back_support.step",
+    "local_bounds_mm": [
+      [
+        -17.0,
+        -6.0,
+        0.0
+      ],
+      [
+        17.0,
+        6.0,
+        73.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -17.0,
+          21.0,
+          210.0
+        ],
+        [
+          17.0,
+          33.0,
+          283.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Print with one tray first. 64 mm opening; accepts tray locating rim with nominal 0.4 mm side clearance.",
+    "placements": [],
+    "color": "#d78c32",
+    "name": "00_dock_fit_coupon",
+    "bounds_mm": [
+      92.0,
+      85.0,
+      5.0
+    ],
+    "volume_mm3": 16692.0,
+    "stl": "fabrication/stl/00_dock_fit_coupon.stl",
+    "step": "cad/step/00_dock_fit_coupon.step",
+    "local_bounds_mm": [
+      [
+        -46.0,
+        -49.0,
+        0.0
+      ],
+      [
+        46.0,
+        36.0,
+        5.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Left-to-right holes 8.1/8.2/8.3/15.1/15.3 mm. Measure actual print and hardware; avoid global scaling.",
+    "placements": [],
+    "color": "#d78c32",
+    "name": "00_bearing_fit_coupon",
+    "bounds_mm": [
+      115.0,
+      28.0,
+      8.0
+    ],
+    "volume_mm3": 21588.9702656819,
+    "stl": "fabrication/stl/00_bearing_fit_coupon.stl",
+    "step": "cad/step/00_bearing_fit_coupon.step",
+    "local_bounds_mm": [
+      [
+        -57.5,
+        -14.0,
+        0.0
+      ],
+      [
+        57.5,
+        14.0,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 16,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "M3 joining strap for deck/base quadrant seams; positions shown in assembly drawing.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          -100,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -100,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          -40,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -40,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          40,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          40,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          100,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          100,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          -145,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -145,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          -70,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -70,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          70,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          70,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          0,
+          145,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          145,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      }
+    ],
+    "color": "#45525a",
+    "name": "02_joint_strap",
+    "bounds_mm": [
+      52.0,
+      16.0,
+      4.0
+    ],
+    "volume_mm3": 3255.3663778490036,
+    "stl": "fabrication/stl/02_joint_strap.stl",
+    "step": "cad/step/02_joint_strap.step",
+    "local_bounds_mm": [
+      [
+        -26.0,
+        -8.0,
+        0.0
+      ],
+      [
+        26.0,
+        8.0,
+        4.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -26.0,
+          -108.0,
+          -4.0
+        ],
+        [
+          26.0,
+          -92.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -108.0,
+          -26.0,
+          -4.0
+        ],
+        [
+          -92.0,
+          26.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          -48.0,
+          -4.0
+        ],
+        [
+          26.0,
+          -32.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -48.0,
+          -26.0,
+          -4.0
+        ],
+        [
+          -31.999999999999993,
+          26.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          32.0,
+          -4.0
+        ],
+        [
+          26.0,
+          48.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          31.999999999999996,
+          -26.0,
+          -4.0
+        ],
+        [
+          48.00000000000001,
+          26.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          92.0,
+          -4.0
+        ],
+        [
+          26.0,
+          108.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          92.0,
+          -26.0,
+          -4.0
+        ],
+        [
+          108.0,
+          26.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          -153.0,
+          198.0
+        ],
+        [
+          26.0,
+          -137.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          -153.0,
+          -26.0,
+          198.0
+        ],
+        [
+          -137.0,
+          26.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          -78.0,
+          198.0
+        ],
+        [
+          26.0,
+          -62.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          -78.0,
+          -26.0,
+          198.0
+        ],
+        [
+          -61.99999999999999,
+          26.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          62.0,
+          198.0
+        ],
+        [
+          26.0,
+          78.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          62.0,
+          -26.0,
+          198.0
+        ],
+        [
+          78.0,
+          26.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          -26.0,
+          137.0,
+          198.0
+        ],
+        [
+          26.0,
+          153.0,
+          202.0
+        ]
+      ],
+      [
+        [
+          137.0,
+          -26.0,
+          198.0
+        ],
+        [
+          153.0,
+          26.0,
+          202.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 8,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Deck/frame fixing or switch-board support, 3.4 mm holes.",
+    "placements": [],
+    "color": "#45525a",
+    "name": "03_m3_angle_bracket",
+    "bounds_mm": [
+      28.0,
+      24.0,
+      24.0
+    ],
+    "volume_mm3": 4782.732755698009,
+    "stl": "fabrication/stl/03_m3_angle_bracket.stl",
+    "step": "cad/step/03_m3_angle_bracket.step",
+    "local_bounds_mm": [
+      [
+        -14.0,
+        -12.0,
+        0.0
+      ],
+      [
+        14.0,
+        12.0,
+        24.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 2,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "108x70 slotted board tray; insulated standoffs/nylon ties. Reserved bay each 110x72x50; keep wires inside.",
+    "placements": [
+      {
+        "xyz": [
+          -126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#313d44",
+    "name": "50_electronics_mounting_tray",
+    "bounds_mm": [
+      108.0,
+      70.0,
+      3.0
+    ],
+    "volume_mm3": 19841.04956677351,
+    "stl": "fabrication/stl/50_electronics_mounting_tray.stl",
+    "step": "cad/step/50_electronics_mounting_tray.step",
+    "local_bounds_mm": [
+      [
+        -54.0,
+        -35.0,
+        0.0
+      ],
+      [
+        54.0,
+        35.0,
+        3.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -180.0,
+          50.0,
+          18.0
+        ],
+        [
+          -72.0,
+          120.0,
+          21.0
+        ]
+      ],
+      [
+        [
+          72.0,
+          50.0,
+          18.0
+        ],
+        [
+          180.0,
+          120.0,
+          21.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 8,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "M3 through bolts, controller underside clear of metal fasteners.",
+    "placements": [
+      {
+        "xyz": [
+          -171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "51_electronics_standoff",
+    "bounds_mm": [
+      10.0,
+      10.0,
+      12.0
+    ],
+    "volume_mm3": 1091.0495667735058,
+    "stl": "fabrication/stl/51_electronics_standoff.stl",
+    "step": "cad/step/51_electronics_standoff.step",
+    "local_bounds_mm": [
+      [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      [
+        5.0,
+        5.0,
+        12.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -176.0,
+          53.0,
+          6.0
+        ],
+        [
+          -166.0,
+          63.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          -176.0,
+          107.0,
+          6.0
+        ],
+        [
+          -166.0,
+          117.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          -86.0,
+          53.0,
+          6.0
+        ],
+        [
+          -76.0,
+          63.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          -86.0,
+          107.0,
+          6.0
+        ],
+        [
+          -76.0,
+          117.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          76.0,
+          53.0,
+          6.0
+        ],
+        [
+          86.0,
+          63.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          76.0,
+          107.0,
+          6.0
+        ],
+        [
+          86.0,
+          117.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          166.0,
+          53.0,
+          6.0
+        ],
+        [
+          176.0,
+          63.0,
+          18.0
+        ]
+      ],
+      [
+        [
+          166.0,
+          107.0,
+          6.0
+        ],
+        [
+          176.0,
+          117.0,
+          18.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 7,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "18 mm switch-hole pitch is provisional; elongated base holes. Match actual switch and striker before use.",
+    "placements": [],
+    "color": "#45525a",
+    "name": "52_adjustable_switch_bracket",
+    "bounds_mm": [
+      32.0,
+      22.0,
+      24.0
+    ],
+    "volume_mm3": 5007.125667323466,
+    "stl": "fabrication/stl/52_adjustable_switch_bracket.stl",
+    "step": "cad/step/52_adjustable_switch_bracket.step",
+    "local_bounds_mm": [
+      [
+        -16.0,
+        -11.0,
+        0.0
+      ],
+      [
+        16.0,
+        11.0,
+        24.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 5,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Adjustable mechanical flag for X A/B, Z upper/lower, and independent Z-clear permission switch.",
+    "placements": [],
+    "color": "#45525a",
+    "name": "53_limit_switch_striker",
+    "bounds_mm": [
+      22.0,
+      12.0,
+      22.0
+    ],
+    "volume_mm3": 2315.6831889245022,
+    "stl": "fabrication/stl/53_limit_switch_striker.stl",
+    "step": "cad/step/53_limit_switch_striker.step",
+    "local_bounds_mm": [
+      [
+        -11.0,
+        -6.0,
+        0.0
+      ],
+      [
+        11.0,
+        6.0,
+        22.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 12,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Loose wire routing clips; keep wiring clear of both swept motion envelopes.",
+    "placements": [],
+    "color": "#45525a",
+    "name": "54_wire_clip",
+    "bounds_mm": [
+      22.0,
+      12.0,
+      12.0
+    ],
+    "volume_mm3": 1412.7623916933765,
+    "stl": "fabrication/stl/54_wire_clip.stl",
+    "step": "cad/step/54_wire_clip.step",
+    "local_bounds_mm": [
+      [
+        -11.0,
+        -6.0,
+        0.0
+      ],
+      [
+        11.0,
+        6.0,
+        12.0
+      ]
+    ],
+    "world_bounds_mm": []
+  },
+  {
+    "qty": 4,
+    "material": "PETG",
+    "orientation": "Upright, brim as needed",
+    "description": "Holds 1.5 mm PETG sheet; cut panels after measuring assembled slot spacing. Fit guard interlock before automatic operation.",
+    "placements": [
+      {
+        "xyz": [
+          -68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      {
+        "xyz": [
+          -68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      }
+    ],
+    "color": "#6c7780",
+    "name": "55_clear_guard_corner",
+    "bounds_mm": [
+      24.0,
+      24.0,
+      134.0
+    ],
+    "volume_mm3": 19140.10186754108,
+    "stl": "fabrication/stl/55_clear_guard_corner.stl",
+    "step": "cad/step/55_clear_guard_corner.step",
+    "local_bounds_mm": [
+      [
+        -12.0,
+        -12.0,
+        0.0
+      ],
+      [
+        12.0,
+        12.0,
+        134.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -80.0,
+          -75.0,
+          210.0
+        ],
+        [
+          -56.0,
+          -51.0,
+          344.0
+        ]
+      ],
+      [
+        [
+          56.0,
+          -75.0,
+          210.0
+        ],
+        [
+          80.0,
+          -51.0,
+          344.0
+        ]
+      ],
+      [
+        [
+          56.0,
+          51.0,
+          210.0
+        ],
+        [
+          80.0,
+          75.0,
+          344.0
+        ]
+      ],
+      [
+        [
+          -80.0,
+          50.99999999999999,
+          210.0
+        ],
+        [
+          -56.0,
+          75.0,
+          344.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Screw a measured clear sheet lid to frame, or lift entire guard for manual figure play. Automation requires guards closed.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          344
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#6c7780",
+    "name": "56_clear_guard_lid_frame",
+    "bounds_mm": [
+      148.0,
+      138.0,
+      4.0
+    ],
+    "volume_mm3": 22114.73275569799,
+    "stl": "fabrication/stl/56_clear_guard_lid_frame.stl",
+    "step": "cad/step/56_clear_guard_lid_frame.step",
+    "local_bounds_mm": [
+      [
+        -74.0,
+        -69.0,
+        0.0
+      ],
+      [
+        74.0,
+        69.0,
+        4.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -74.0,
+          -69.0,
+          344.0
+        ],
+        [
+          74.0,
+          69.0,
+          348.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "TPU or bought rubber feet",
+    "orientation": "Flat",
+    "description": "8 mm feet clear underside joint straps. Rear balcony uses its own support feet; table plane z=-8.",
+    "placements": [
+      {
+        "xyz": [
+          -150,
+          -140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -150,
+          140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          150,
+          -140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          150,
+          140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#1a2024",
+    "name": "62_base_and_stair_foot",
+    "bounds_mm": [
+      20.0,
+      20.0,
+      8.0
+    ],
+    "volume_mm3": 2369.059312108795,
+    "stl": "fabrication/stl/62_base_and_stair_foot.stl",
+    "step": "cad/step/62_base_and_stair_foot.step",
+    "local_bounds_mm": [
+      [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      [
+        10.0,
+        10.0,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -160.0,
+          -150.0,
+          -8.0
+        ],
+        [
+          -140.0,
+          -130.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -160.0,
+          130.0,
+          -8.0
+        ],
+        [
+          -140.0,
+          150.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          140.0,
+          -150.0,
+          -8.0
+        ],
+        [
+          160.0,
+          -130.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          140.0,
+          130.0,
+          -8.0
+        ],
+        [
+          160.0,
+          150.0,
+          0.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Retained R1 base quadrant and mechanical hole pattern; six mm thick.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "04_base_NE",
+    "bounds_mm": [
+      190.0,
+      170.0,
+      6.0
+    ],
+    "volume_mm3": 183450.88962245968,
+    "stl": "fabrication/stl/04_base_NE.stl",
+    "step": "cad/step/04_base_NE.step",
+    "local_bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        190.0,
+        170.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          190.0,
+          170.0,
+          6.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PLA or PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "R2 stage quadrant, eight mm thick. 120 mm circular mouth; three radial grille bands; rear tower holes only. Actual canopy/console wire feedthroughs included.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#252e34",
+    "name": "05_deck_NE",
+    "bounds_mm": [
+      200.0,
+      180.00000000000003,
+      8.0
+    ],
+    "volume_mm3": 203987.57545955206,
+    "stl": "fabrication/stl/05_deck_NE.stl",
+    "step": "cad/step/05_deck_NE.step",
+    "local_bounds_mm": [
+      [
+        -8.266365894244633e-16,
+        -1.469576158976824e-14,
+        0.0
+      ],
+      [
+        200.0,
+        180.0,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -8.266365894244633e-16,
+          -1.469576158976824e-14,
+          202.0
+        ],
+        [
+          200.0,
+          180.0,
+          210.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "Translucent natural or amber PETG",
+    "orientation": "Flat backing down; raised keys upward, no supports",
+    "description": "1.2 mm backing in a 1.4 mm underside recess plus translucent 2.6 mm-wide keys rising through the 3.2 mm grille slots. Key tops z209.4, 0.6 mm below deck; 0.3 mm nominal side clearance. Makes glow visible at shallow viewing angles. Guard, screw and mechanism lands clear; dry-fit before adhesive.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#ff9a31",
+    "name": "07_grille_diffuser_NE",
+    "bounds_mm": [
+      159.49921874809266,
+      159.49921874809263,
+      7.4
+    ],
+    "volume_mm3": 31948.00856725907,
+    "stl": "fabrication/stl/07_grille_diffuser_NE.stl",
+    "step": "cad/step/07_grille_diffuser_NE.step",
+    "local_bounds_mm": [
+      [
+        0.4999999999999846,
+        0.5,
+        0.0
+      ],
+      [
+        159.99921874809263,
+        159.99921874809263,
+        7.4
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.4999999999999846,
+          0.5,
+          202.0
+        ],
+        [
+          159.99921874809263,
+          159.99921874809263,
+          209.4
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Retained R1 base quadrant and mechanical hole pattern; six mm thick.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "04_base_NW",
+    "bounds_mm": [
+      190.0,
+      170.0,
+      6.0
+    ],
+    "volume_mm3": 183450.88962245968,
+    "stl": "fabrication/stl/04_base_NW.stl",
+    "step": "cad/step/04_base_NW.step",
+    "local_bounds_mm": [
+      [
+        -190.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        170.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -190.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          170.0,
+          6.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PLA or PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "R2 stage quadrant, eight mm thick. 120 mm circular mouth; three radial grille bands; rear tower holes only. Actual canopy/console wire feedthroughs included.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#252e34",
+    "name": "05_deck_NW",
+    "bounds_mm": [
+      200.0,
+      180.0,
+      8.0
+    ],
+    "volume_mm3": 203987.57545955217,
+    "stl": "fabrication/stl/05_deck_NW.stl",
+    "step": "cad/step/05_deck_NW.step",
+    "local_bounds_mm": [
+      [
+        -200.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.67394039744206e-15,
+        180.0,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -200.0,
+          0.0,
+          202.0
+        ],
+        [
+          3.67394039744206e-15,
+          180.0,
+          210.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "Translucent natural or amber PETG",
+    "orientation": "Flat backing down; raised keys upward, no supports",
+    "description": "1.2 mm backing in a 1.4 mm underside recess plus translucent 2.6 mm-wide keys rising through the 3.2 mm grille slots. Key tops z209.4, 0.6 mm below deck; 0.3 mm nominal side clearance. Makes glow visible at shallow viewing angles. Guard, screw and mechanism lands clear; dry-fit before adhesive.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#ff9a31",
+    "name": "07_grille_diffuser_NW",
+    "bounds_mm": [
+      159.49921874809263,
+      159.49921874809263,
+      7.4
+    ],
+    "volume_mm3": 31948.008567259112,
+    "stl": "fabrication/stl/07_grille_diffuser_NW.stl",
+    "step": "cad/step/07_grille_diffuser_NW.step",
+    "local_bounds_mm": [
+      [
+        -159.99921874809263,
+        0.5,
+        0.0
+      ],
+      [
+        -0.49999999999999517,
+        159.99921874809263,
+        7.4
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -159.99921874809263,
+          0.5,
+          202.0
+        ],
+        [
+          -0.49999999999999517,
+          159.99921874809263,
+          209.4
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Retained R1 base quadrant and mechanical hole pattern; six mm thick.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "04_base_SW",
+    "bounds_mm": [
+      190.0,
+      170.0,
+      6.0
+    ],
+    "volume_mm3": 183450.88962245968,
+    "stl": "fabrication/stl/04_base_SW.stl",
+    "step": "cad/step/04_base_SW.step",
+    "local_bounds_mm": [
+      [
+        -190.0,
+        -170.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -190.0,
+          -170.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          6.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PLA or PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "R2 stage quadrant, eight mm thick. 120 mm circular mouth; three radial grille bands; rear tower holes only. Actual canopy/console wire feedthroughs included.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#252e34",
+    "name": "05_deck_SW",
+    "bounds_mm": [
+      200.0,
+      180.0,
+      8.0
+    ],
+    "volume_mm3": 207352.1259390422,
+    "stl": "fabrication/stl/05_deck_SW.stl",
+    "step": "cad/step/05_deck_SW.step",
+    "local_bounds_mm": [
+      [
+        -200.0,
+        -180.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.34788079488412e-15,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -200.0,
+          -180.0,
+          202.0
+        ],
+        [
+          0.0,
+          7.34788079488412e-15,
+          210.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "Translucent natural or amber PETG",
+    "orientation": "Flat backing down; raised keys upward, no supports",
+    "description": "1.2 mm backing in a 1.4 mm underside recess plus translucent 2.6 mm-wide keys rising through the 3.2 mm grille slots. Key tops z209.4, 0.6 mm below deck; 0.3 mm nominal side clearance. Makes glow visible at shallow viewing angles. Guard, screw and mechanism lands clear; dry-fit before adhesive.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#ff9a31",
+    "name": "07_grille_diffuser_SW",
+    "bounds_mm": [
+      159.49921874809263,
+      159.49921874809263,
+      7.4
+    ],
+    "volume_mm3": 32751.201383905565,
+    "stl": "fabrication/stl/07_grille_diffuser_SW.stl",
+    "step": "cad/step/07_grille_diffuser_SW.step",
+    "local_bounds_mm": [
+      [
+        -159.99921874809263,
+        -159.99921874809263,
+        0.0
+      ],
+      [
+        -0.5,
+        -0.49999999999999073,
+        7.4
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -159.99921874809263,
+          -159.99921874809263,
+          202.0
+        ],
+        [
+          -0.5,
+          -0.49999999999999073,
+          209.4
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Retained R1 base quadrant and mechanical hole pattern; six mm thick.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#45525a",
+    "name": "04_base_SE",
+    "bounds_mm": [
+      190.0,
+      170.0,
+      6.0
+    ],
+    "volume_mm3": 183450.88962245968,
+    "stl": "fabrication/stl/04_base_SE.stl",
+    "step": "cad/step/04_base_SE.step",
+    "local_bounds_mm": [
+      [
+        0.0,
+        -170.0,
+        0.0
+      ],
+      [
+        190.0,
+        0.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.0,
+          -170.0,
+          0.0
+        ],
+        [
+          190.0,
+          0.0,
+          6.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PLA or PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "R2 stage quadrant, eight mm thick. 120 mm circular mouth; three radial grille bands; rear tower holes only. Actual canopy/console wire feedthroughs included.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#252e34",
+    "name": "05_deck_SE",
+    "bounds_mm": [
+      200.0,
+      180.0,
+      8.0
+    ],
+    "volume_mm3": 205882.08307337778,
+    "stl": "fabrication/stl/05_deck_SE.stl",
+    "step": "cad/step/05_deck_SE.step",
+    "local_bounds_mm": [
+      [
+        -1.1021821192326178e-14,
+        -180.0,
+        0.0
+      ],
+      [
+        200.0,
+        0.0,
+        8.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -1.1021821192326178e-14,
+          -180.0,
+          202.0
+        ],
+        [
+          200.0,
+          0.0,
+          210.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "Translucent natural or amber PETG",
+    "orientation": "Flat backing down; raised keys upward, no supports",
+    "description": "1.2 mm backing in a 1.4 mm underside recess plus translucent 2.6 mm-wide keys rising through the 3.2 mm grille slots. Key tops z209.4, 0.6 mm below deck; 0.3 mm nominal side clearance. Makes glow visible at shallow viewing angles. Guard, screw and mechanism lands clear; dry-fit before adhesive.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#ff9a31",
+    "name": "07_grille_diffuser_SE",
+    "bounds_mm": [
+      159.49921874809272,
+      159.4992187480928,
+      7.4
+    ],
+    "volume_mm3": 34600.700194296165,
+    "stl": "fabrication/stl/07_grille_diffuser_SE.stl",
+    "step": "cad/step/07_grille_diffuser_SE.step",
+    "local_bounds_mm": [
+      [
+        0.4999999999999099,
+        -159.99921874809263,
+        0.0
+      ],
+      [
+        159.99921874809263,
+        -0.49999999999983635,
+        7.4
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.4999999999999099,
+          -159.99921874809263,
+          202.0
+        ],
+        [
+          159.99921874809263,
+          -0.49999999999983635,
+          209.4
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Circular mouth collar: 148 mm OD, 120 mm ID, 6 mm high. Two M3 counterbored mounts per half on radius67. Tray-corner radial clearance nominal4.03 mm.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#20272c",
+    "name": "08_circular_pit_collar_right",
+    "bounds_mm": [
+      74.00000000000001,
+      148.0,
+      6.0
+    ],
+    "volume_mm3": 17433.38878515356,
+    "stl": "fabrication/stl/08_circular_pit_collar_right.stl",
+    "step": "cad/step/08_circular_pit_collar_right.step",
+    "local_bounds_mm": [
+      [
+        -1.359357947053562e-14,
+        -74.0,
+        0.0
+      ],
+      [
+        74.0,
+        74.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -1.359357947053562e-14,
+          -74.0,
+          210.0
+        ],
+        [
+          74.0,
+          74.0,
+          216.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG",
+    "orientation": "As supplied; largest flat face to plate",
+    "description": "Circular mouth collar: 148 mm OD, 120 mm ID, 6 mm high. Two M3 counterbored mounts per half on radius67. Tray-corner radial clearance nominal4.03 mm.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#20272c",
+    "name": "08_circular_pit_collar_left",
+    "bounds_mm": [
+      74.0,
+      148.0,
+      6.0
+    ],
+    "volume_mm3": 17433.388785153555,
+    "stl": "fabrication/stl/08_circular_pit_collar_left.stl",
+    "step": "cad/step/08_circular_pit_collar_left.step",
+    "local_bounds_mm": [
+      [
+        -74.0,
+        -74.0,
+        0.0
+      ],
+      [
+        4.531193156845207e-15,
+        74.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -74.0,
+          -74.0,
+          210.0
+        ],
+        [
+          4.531193156845207e-15,
+          74.0,
+          216.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 24,
+    "material": "PETG",
+    "orientation": "Bottom down",
+    "description": "Nominal 13.5 x 22.6 mm cavity for one bare strip segment or pixel. 5 mm open standoffs bond to underside lands/diffuser at z202; body bottom192. Approx7 mm LED-face to backing depends on actual strip. Verify optical spread, retention and strain relief; ideal uniform glow is not validated.",
+    "placements": [
+      {
+        "xyz": [
+          76.21023553303061,
+          43.99999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -60
+      },
+      {
+        "xyz": [
+          -76.21023553303061,
+          43.99999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 60
+      },
+      {
+        "xyz": [
+          -76.2102355330306,
+          -44.00000000000001,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      {
+        "xyz": [
+          -44.00000000000004,
+          -76.21023553303058,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      {
+        "xyz": [
+          44.00000000000001,
+          -76.2102355330306,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      {
+        "xyz": [
+          76.21023553303058,
+          -44.00000000000004,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      },
+      {
+        "xyz": [
+          93.90216967044535,
+          19.959522318504895,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -78
+      },
+      {
+        "xyz": [
+          -93.90216967044535,
+          19.959522318504895,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 78
+      },
+      {
+        "xyz": [
+          106.03801108328804,
+          49.446336623661836,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -65
+      },
+      {
+        "xyz": [
+          82.73149339882606,
+          82.73149339882605,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -45
+      },
+      {
+        "xyz": [
+          -82.73149339882605,
+          82.73149339882606,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      {
+        "xyz": [
+          -106.03801108328804,
+          49.44633662366184,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 65
+      },
+      {
+        "xyz": [
+          -101.32497224277931,
+          -58.500000000000014,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      {
+        "xyz": [
+          -58.50000000000005,
+          -101.3249722427793,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      {
+        "xyz": [
+          58.500000000000014,
+          -101.32497224277931,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      {
+        "xyz": [
+          101.3249722427793,
+          -58.50000000000005,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      },
+      {
+        "xyz": [
+          127.30573435631248,
+          73.49999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -60
+      },
+      {
+        "xyz": [
+          73.50000000000001,
+          127.30573435631247,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -30
+      },
+      {
+        "xyz": [
+          -73.49999999999997,
+          127.30573435631248,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 30
+      },
+      {
+        "xyz": [
+          -127.30573435631248,
+          73.49999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 60
+      },
+      {
+        "xyz": [
+          -127.30573435631247,
+          -73.50000000000001,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      {
+        "xyz": [
+          -73.50000000000007,
+          -127.30573435631244,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      {
+        "xyz": [
+          73.50000000000001,
+          -127.30573435631247,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      {
+        "xyz": [
+          127.30573435631244,
+          -73.50000000000007,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      }
+    ],
+    "color": "#292f34",
+    "name": "06_led_window_cup",
+    "bounds_mm": [
+      18.0,
+      26.0,
+      10.0
+    ],
+    "volume_mm3": 1319.8200000000006,
+    "stl": "fabrication/stl/06_led_window_cup.stl",
+    "step": "cad/step/06_led_window_cup.step",
+    "local_bounds_mm": [
+      [
+        -9.0,
+        -13.0,
+        0.0
+      ],
+      [
+        9.0,
+        13.0,
+        10.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          60.451905283832915,
+          29.705771365940045,
+          192.0
+        ],
+        [
+          91.96856578222832,
+          58.29422863405995,
+          202.0
+        ]
+      ],
+      [
+        [
+          -91.96856578222832,
+          29.705771365940045,
+          192.0
+        ],
+        [
+          -60.451905283832915,
+          58.29422863405995,
+          202.0
+        ]
+      ],
+      [
+        [
+          -91.96856578222831,
+          -58.294228634059955,
+          192.0
+        ],
+        [
+          -60.4519052838329,
+          -29.705771365940056,
+          202.0
+        ]
+      ],
+      [
+        [
+          -58.29422863405999,
+          -91.9685657822283,
+          192.0
+        ],
+        [
+          -29.705771365940095,
+          -60.45190528383287,
+          202.0
+        ]
+      ],
+      [
+        [
+          29.70577136594006,
+          -91.9685657822283,
+          192.0
+        ],
+        [
+          58.29422863405996,
+          -60.4519052838329,
+          202.0
+        ]
+      ],
+      [
+        [
+          60.45190528383288,
+          -58.29422863405999,
+          192.0
+        ],
+        [
+          91.96856578222828,
+          -29.70577136594009,
+          202.0
+        ]
+      ],
+      [
+        [
+          79.31504564354604,
+          8.453341931269772,
+          192.0
+        ],
+        [
+          108.48929369734466,
+          31.465702705740018,
+          202.0
+        ]
+      ],
+      [
+        [
+          -108.48929369734466,
+          8.453341931269772,
+          192.0
+        ],
+        [
+          -79.31504564354604,
+          31.465702705740018,
+          202.0
+        ]
+      ],
+      [
+        [
+          90.45244549614529,
+          35.79552913770289,
+          192.0
+        ],
+        [
+          121.6235766704308,
+          63.09714410962078,
+          202.0
+        ]
+      ],
+      [
+        [
+          67.17514421272202,
+          67.175144212722,
+          192.0
+        ],
+        [
+          98.2878425849301,
+          98.2878425849301,
+          202.0
+        ]
+      ],
+      [
+        [
+          -98.2878425849301,
+          67.17514421272202,
+          192.0
+        ],
+        [
+          -67.175144212722,
+          98.28784258493012,
+          202.0
+        ]
+      ],
+      [
+        [
+          -121.6235766704308,
+          35.7955291377029,
+          192.0
+        ],
+        [
+          -90.45244549614529,
+          63.097144109620785,
+          202.0
+        ]
+      ],
+      [
+        [
+          -117.08330249197702,
+          -72.79422863405996,
+          192.0
+        ],
+        [
+          -85.56664199358161,
+          -44.205771365940066,
+          202.0
+        ]
+      ],
+      [
+        [
+          -72.79422863406,
+          -117.08330249197701,
+          192.0
+        ],
+        [
+          -44.2057713659401,
+          -85.56664199358158,
+          202.0
+        ]
+      ],
+      [
+        [
+          44.205771365940066,
+          -117.08330249197701,
+          192.0
+        ],
+        [
+          72.79422863405996,
+          -85.56664199358161,
+          202.0
+        ]
+      ],
+      [
+        [
+          85.56664199358158,
+          -72.79422863406,
+          192.0
+        ],
+        [
+          117.083302491977,
+          -44.205771365940095,
+          202.0
+        ]
+      ],
+      [
+        [
+          111.54740410711479,
+          59.20577136594004,
+          192.0
+        ],
+        [
+          143.0640646055102,
+          87.79422863405993,
+          202.0
+        ]
+      ],
+      [
+        [
+          59.205771365940066,
+          111.54740410711477,
+          192.0
+        ],
+        [
+          87.79422863405996,
+          143.06406460551017,
+          202.0
+        ]
+      ],
+      [
+        [
+          -87.79422863405992,
+          111.54740410711479,
+          192.0
+        ],
+        [
+          -59.20577136594002,
+          143.0640646055102,
+          202.0
+        ]
+      ],
+      [
+        [
+          -143.0640646055102,
+          59.20577136594004,
+          192.0
+        ],
+        [
+          -111.54740410711479,
+          87.79422863405993,
+          202.0
+        ]
+      ],
+      [
+        [
+          -143.06406460551017,
+          -87.79422863405996,
+          192.0
+        ],
+        [
+          -111.54740410711477,
+          -59.205771365940066,
+          202.0
+        ]
+      ],
+      [
+        [
+          -87.79422863406002,
+          -143.06406460551014,
+          192.0
+        ],
+        [
+          -59.20577136594012,
+          -111.54740410711473,
+          202.0
+        ]
+      ],
+      [
+        [
+          59.205771365940066,
+          -143.06406460551017,
+          192.0
+        ],
+        [
+          87.79422863405996,
+          -111.54740410711477,
+          202.0
+        ]
+      ],
+      [
+        [
+          111.54740410711474,
+          -87.79422863406003,
+          192.0
+        ],
+        [
+          143.06406460551014,
+          -59.20577136594012,
+          202.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "Lay on side with webs in bed plane; support stem bore and arm only; deburr wire path",
+    "description": "170 mm one-piece hollow support with OD34 foot, OD16/ID10 stem, twin cantilever webs and open top wire slot. Two base M3 bolts at local radial -7 and tangential +/-10; two top bolts at tangential +/-7.5 on hood radius145. Four piers are engineering supports, not a counted film feature.",
+    "placements": [
+      {
+        "xyz": [
+          -175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -152.78388844269253
+      },
+      {
+        "xyz": [
+          -175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 152.78388844269253
+      },
+      {
+        "xyz": [
+          175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -27.216111557307478
+      },
+      {
+        "xyz": [
+          175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 27.216111557307478
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_tubular_hood_pier",
+    "bounds_mm": [
+      76.78668654154427,
+      34.0,
+      170.0
+    ],
+    "volume_mm3": 41397.0438701327,
+    "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+    "step": "cad/step/70_scenery_tubular_hood_pier.step",
+    "local_bounds_mm": [
+      [
+        -59.78668654154427,
+        -17.0,
+        0.0
+      ],
+      [
+        17.0,
+        17.0,
+        170.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -192.0,
+          -107.0,
+          210.0
+        ],
+        [
+          -116.34425276613702,
+          -51.98522410122656,
+          380.0
+        ]
+      ],
+      [
+        [
+          -192.0,
+          51.98522410122655,
+          210.0
+        ],
+        [
+          -116.34425276613702,
+          107.0,
+          380.0
+        ]
+      ],
+      [
+        [
+          116.34425276613702,
+          -107.0,
+          210.0
+        ],
+        [
+          192.0,
+          -51.985224101226535,
+          380.0
+        ]
+      ],
+      [
+        [
+          116.34425276613702,
+          51.985224101226535,
+          210.0
+        ],
+        [
+          192.0,
+          107.0,
+          380.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_quadrant_NE",
+    "bounds_mm": [
+      160.84993012420844,
+      160.84993012420844,
+      42.0
+    ],
+    "volume_mm3": 95894.75556559276,
+    "stl": "fabrication/stl/70_scenery_hood_quadrant_NE.stl",
+    "step": "cad/step/70_scenery_hood_quadrant_NE.step",
+    "local_bounds_mm": [
+      [
+        0.1499999999999928,
+        0.15000000000000568,
+        0.0
+      ],
+      [
+        160.99993012420845,
+        160.99993012420845,
+        42.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.1499999999999928,
+          0.15000000000000568,
+          380.0
+        ],
+        [
+          160.99993012420845,
+          160.99993012420845,
+          422.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_quadrant_NW",
+    "bounds_mm": [
+      160.84993012420847,
+      160.84993012420844,
+      42.0
+    ],
+    "volume_mm3": 95894.75556560732,
+    "stl": "fabrication/stl/70_scenery_hood_quadrant_NW.stl",
+    "step": "cad/step/70_scenery_hood_quadrant_NW.step",
+    "local_bounds_mm": [
+      [
+        -160.99993012420845,
+        0.1500000000000026,
+        0.0
+      ],
+      [
+        -0.14999999999997662,
+        160.99993012420845,
+        42.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -160.99993012420845,
+          0.1500000000000026,
+          380.0
+        ],
+        [
+          -0.14999999999997662,
+          160.99993012420845,
+          422.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_quadrant_SW",
+    "bounds_mm": [
+      160.84993012420844,
+      160.84993012420853,
+      42.0
+    ],
+    "volume_mm3": 95894.75556560748,
+    "stl": "fabrication/stl/70_scenery_hood_quadrant_SW.stl",
+    "step": "cad/step/70_scenery_hood_quadrant_SW.step",
+    "local_bounds_mm": [
+      [
+        -160.99993012420845,
+        -160.99993012420845,
+        0.0
+      ],
+      [
+        -0.1500000000000124,
+        -0.14999999999993155,
+        42.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -160.99993012420845,
+          -160.99993012420845,
+          380.0
+        ],
+        [
+          -0.1500000000000124,
+          -0.14999999999993155,
+          422.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "One quarter of open-top machinery drum: nominal OD320, inner diameter260, height42; thin exterior beads OD322. Print flat on bottom. Butt gaps 0.30 mm. Under-seam straps and pier arms bolt through floor; retain access to LED pockets and wire trough.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_quadrant_SE",
+    "bounds_mm": [
+      160.84993012420856,
+      160.8499301242084,
+      42.0
+    ],
+    "volume_mm3": 97392.15285897464,
+    "stl": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+    "step": "cad/step/70_scenery_hood_quadrant_SE.step",
+    "local_bounds_mm": [
+      [
+        0.14999999999989028,
+        -160.99993012420845,
+        0.0
+      ],
+      [
+        160.99993012420845,
+        -0.15000000000003452,
+        42.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.14999999999989028,
+          -160.99993012420845,
+          380.0
+        ],
+        [
+          160.99993012420845,
+          -0.15000000000003452,
+          422.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "22 x 36 x 4 under-seam strap, two M3 holes16 apart tangentially. Eight M3 x 20 nominal bolts clamp 4 mm strap+8 mm drum floor; nuts accessible in open trough.",
+    "placements": [
+      {
+        "xyz": [
+          145.0,
+          0.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          8.878689293818311e-15,
+          145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      {
+        "xyz": [
+          -145.0,
+          1.7757378587636622e-14,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      {
+        "xyz": [
+          -2.663606788145493e-14,
+          -145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_seam_strap",
+    "bounds_mm": [
+      22.0,
+      36.0,
+      4.0
+    ],
+    "volume_mm3": 3095.3663778490045,
+    "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+    "step": "cad/step/70_scenery_hood_seam_strap.step",
+    "local_bounds_mm": [
+      [
+        -11.0,
+        -18.0,
+        0.0
+      ],
+      [
+        11.0,
+        18.0,
+        4.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          134.0,
+          -18.0,
+          376.0
+        ],
+        [
+          156.0,
+          18.0,
+          380.0
+        ]
+      ],
+      [
+        [
+          -17.999999999999993,
+          134.0,
+          376.0
+        ],
+        [
+          18.00000000000001,
+          156.0,
+          380.0
+        ]
+      ],
+      [
+        [
+          -156.0,
+          -17.999999999999982,
+          376.0
+        ],
+        [
+          -134.0,
+          18.00000000000002,
+          380.0
+        ]
+      ],
+      [
+        [
+          -18.00000000000003,
+          -156.0,
+          376.0
+        ],
+        [
+          17.99999999999998,
+          -134.0,
+          380.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 7,
+    "material": "Natural translucent PETG",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "9 mm diameter x 1 mm translucent disc sits in pocket above 7.5 mm downlight opening. Bond lightly; install bare LED above facing downward. Keep diffuser removable for LED access.",
+    "placements": [
+      {
+        "xyz": [
+          140.0592448119149,
+          37.528761539865506,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          61.27964795240142,
+          131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -61.279647952401405,
+          131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -140.05924481191488,
+          37.52876153986555,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -140.0592448119149,
+          -37.52876153986551,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -61.279647952401376,
+          -131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          61.27964795240144,
+          -131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hood_downlight_diffuser",
+    "bounds_mm": [
+      9.0,
+      9.0,
+      1.0
+    ],
+    "volume_mm3": 63.61725123519332,
+    "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+    "step": "cad/step/70_scenery_hood_downlight_diffuser.step",
+    "local_bounds_mm": [
+      [
+        -4.5,
+        -4.5,
+        0.0
+      ],
+      [
+        4.5,
+        4.5,
+        1.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          135.5592448119149,
+          33.028761539865506,
+          382.0
+        ],
+        [
+          144.5592448119149,
+          42.028761539865506,
+          383.0
+        ]
+      ],
+      [
+        [
+          56.77964795240142,
+          126.91462912031423,
+          382.0
+        ],
+        [
+          65.77964795240142,
+          135.91462912031423,
+          383.0
+        ]
+      ],
+      [
+        [
+          -65.7796479524014,
+          126.91462912031426,
+          382.0
+        ],
+        [
+          -56.779647952401405,
+          135.91462912031426,
+          383.0
+        ]
+      ],
+      [
+        [
+          -144.55924481191488,
+          33.02876153986555,
+          382.0
+        ],
+        [
+          -135.55924481191488,
+          42.02876153986555,
+          383.0
+        ]
+      ],
+      [
+        [
+          -144.5592448119149,
+          -42.02876153986551,
+          382.0
+        ],
+        [
+          -135.5592448119149,
+          -33.02876153986551,
+          383.0
+        ]
+      ],
+      [
+        [
+          -65.77964795240138,
+          -135.91462912031426,
+          382.0
+        ],
+        [
+          -56.779647952401376,
+          -126.91462912031426,
+          383.0
+        ]
+      ],
+      [
+        [
+          56.77964795240144,
+          -135.91462912031423,
+          382.0
+        ],
+        [
+          65.77964795240143,
+          -126.91462912031423,
+          383.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "30 mm tall collared industrial housing. Four copies hang below drum, bottom z350. Central M3 through bolt clamps canister30+hood8=38 mm; choose M3 x 45 after washer/nut fit. Decorative only.",
+    "placements": [
+      {
+        "xyz": [
+          102.5304832720494,
+          102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      {
+        "xyz": [
+          -102.53048327204938,
+          102.5304832720494,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 135
+      },
+      {
+        "xyz": [
+          -102.53048327204941,
+          -102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 225
+      },
+      {
+        "xyz": [
+          102.53048327204937,
+          -102.53048327204941,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 315
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hanging_tool_canister",
+    "bounds_mm": [
+      22.0,
+      22.0,
+      30.0
+    ],
+    "volume_mm3": 9070.85323719305,
+    "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+    "step": "cad/step/70_scenery_hanging_tool_canister.step",
+    "local_bounds_mm": [
+      [
+        -11.0,
+        -11.0,
+        0.0
+      ],
+      [
+        11.0,
+        11.0,
+        30.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          91.5304832720494,
+          91.53048327204938,
+          350.0
+        ],
+        [
+          113.5304832720494,
+          113.53048327204938,
+          380.0
+        ]
+      ],
+      [
+        [
+          -113.53048327204938,
+          91.5304832720494,
+          350.0
+        ],
+        [
+          -91.53048327204938,
+          113.5304832720494,
+          380.0
+        ]
+      ],
+      [
+        [
+          -113.53048327204941,
+          -113.53048327204938,
+          350.0
+        ],
+        [
+          -91.53048327204941,
+          -91.53048327204938,
+          380.0
+        ]
+      ],
+      [
+        [
+          91.53048327204937,
+          -113.53048327204941,
+          350.0
+        ],
+        [
+          113.53048327204937,
+          -91.53048327204941,
+          380.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "Lay broad XZ face flat; no support required for loop opening",
+    "description": "Flat industrial hose-loop silhouette; four continuous printable loops with bolted top lugs. Lowest pointz356, open interior. Print on broad face. Add real flexible cosmetic tubing only outside all moving/guard envelopes.",
+    "placements": [
+      {
+        "xyz": [
+          83.16858327090169,
+          118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 55
+      },
+      {
+        "xyz": [
+          -83.16858327090169,
+          118.77704642190379,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 125
+      },
+      {
+        "xyz": [
+          -83.16858327090172,
+          -118.77704642190378,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 235
+      },
+      {
+        "xyz": [
+          83.16858327090168,
+          -118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 305
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_hanging_hose_loop",
+    "bounds_mm": [
+      22.000000000000004,
+      8.0,
+      24.0
+    ],
+    "volume_mm3": 1430.5901685653714,
+    "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+    "step": "cad/step/70_scenery_hanging_hose_loop.step",
+    "local_bounds_mm": [
+      [
+        -11.000000000000002,
+        -4.0,
+        5.999999999999998
+      ],
+      [
+        11.000000000000002,
+        4.0,
+        30.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          74.15621073023526,
+          108.2912202336097,
+          356.0
+        ],
+        [
+          92.18095581156813,
+          129.26287261019792,
+          380.0
+        ]
+      ],
+      [
+        [
+          -92.18095581156813,
+          108.29122023360968,
+          356.0
+        ],
+        [
+          -74.15621073023527,
+          129.2628726101979,
+          380.0
+        ]
+      ],
+      [
+        [
+          -92.18095581156815,
+          -129.2628726101979,
+          356.0
+        ],
+        [
+          -74.15621073023529,
+          -108.29122023360968,
+          380.0
+        ]
+      ],
+      [
+        [
+          74.15621073023524,
+          -129.26287261019792,
+          356.0
+        ],
+        [
+          92.18095581156811,
+          -108.29122023360969,
+          380.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "OD8/ID3.4 spacer 34 mm tall, inside hood trough fromz388to422. Shared bolts clamp seam strap, drum, spacer and bridge. Use long M3 bolts/threaded rod; retain open LED access.",
+    "placements": [
+      {
+        "xyz": [
+          -145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_claw_bridge_standoff",
+    "bounds_mm": [
+      8.0,
+      8.0,
+      34.0
+    ],
+    "volume_mm3": 1400.3335094111142,
+    "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+    "step": "cad/step/70_scenery_claw_bridge_standoff.step",
+    "local_bounds_mm": [
+      [
+        -4.0,
+        -4.0,
+        0.0
+      ],
+      [
+        4.0,
+        4.0,
+        34.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -149.0,
+          -12.0,
+          388.0
+        ],
+        [
+          -141.0,
+          -4.0,
+          422.0
+        ]
+      ],
+      [
+        [
+          -149.0,
+          4.0,
+          388.0
+        ],
+        [
+          -141.0,
+          12.0,
+          422.0
+        ]
+      ],
+      [
+        [
+          141.0,
+          -12.0,
+          388.0
+        ],
+        [
+          149.0,
+          -4.0,
+          422.0
+        ]
+      ],
+      [
+        [
+          141.0,
+          4.0,
+          388.0
+        ],
+        [
+          149.0,
+          12.0,
+          422.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "160 mm half of high cross-bridge. Ends clamp to four trough spacers; center 14 mm bore clears 12 mm static claw stem. Central claw mounting plate joins halves. Topz428, clear of scene below.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_claw_bridge_left",
+    "bounds_mm": [
+      160.0,
+      24.0,
+      6.0
+    ],
+    "volume_mm3": 22414.760230082553,
+    "stl": "fabrication/stl/70_scenery_claw_bridge_left.stl",
+    "step": "cad/step/70_scenery_claw_bridge_left.step",
+    "local_bounds_mm": [
+      [
+        -160.0,
+        -12.0,
+        0.0
+      ],
+      [
+        4.286263797015736e-16,
+        12.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -160.0,
+          -12.0,
+          422.0
+        ],
+        [
+          4.286263797015736e-16,
+          12.0,
+          428.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "160 mm half of high cross-bridge. Ends clamp to four trough spacers; center 14 mm bore clears 12 mm static claw stem. Central claw mounting plate joins halves. Topz428, clear of scene below.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_claw_bridge_right",
+    "bounds_mm": [
+      160.0,
+      24.0,
+      6.0
+    ],
+    "volume_mm3": 22414.760230082553,
+    "stl": "fabrication/stl/70_scenery_claw_bridge_right.stl",
+    "step": "cad/step/70_scenery_claw_bridge_right.step",
+    "local_bounds_mm": [
+      [
+        0.0,
+        -12.0,
+        0.0
+      ],
+      [
+        160.0,
+        12.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          0.0,
+          -12.0,
+          422.0
+        ],
+        [
+          160.0,
+          12.0,
+          428.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "Lay broad XZ face flat, support transverse stem and top mounting plate as needed",
+    "description": "Optional static retracted claw, lowest z354; maximum figure envelope z322 and guard frame plus 1.5 mm sheet top349.5. This does not lift the carbonite block. The hidden elevator provides the effect. Two M3 x 16 nominal screws through 4 mm claw plate+6 mm bridge. Remove claw before lifting guard lid.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          0,
+          354
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_retracted_claw_static",
+    "bounds_mm": [
+      48.0,
+      24.0,
+      78.0
+    ],
+    "volume_mm3": 14621.454470076771,
+    "stl": "fabrication/stl/70_scenery_retracted_claw_static.stl",
+    "step": "cad/step/70_scenery_retracted_claw_static.step",
+    "local_bounds_mm": [
+      [
+        -24.0,
+        -12.0,
+        -1.7763568394002505e-15
+      ],
+      [
+        24.0,
+        12.0,
+        78.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -24.0,
+          -12.0,
+          354.0
+        ],
+        [
+          24.0,
+          12.0,
+          432.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "Bottom rails down; inspect supports under treads and remove through open underside",
+    "description": "90wide x120run x90rise, six 15 mm rises with 20 mm treads. Front worldy125,z210; rear y245,z300. Each riser has one56 x 6 rounded slot plus two 5 mm side lamps. Open underside allows 10 mm bare LED-strip access. Front twoM3 holes in solid 15 mm bosses at x+/-37,y135 bolt to deck; rear joins walkway with stepped straps.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          125,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_rear_illuminated_stair",
+    "bounds_mm": [
+      90.0,
+      120.0,
+      90.0
+    ],
+    "volume_mm3": 119514.5955337498,
+    "stl": "fabrication/stl/70_scenery_rear_illuminated_stair.stl",
+    "step": "cad/step/70_scenery_rear_illuminated_stair.step",
+    "local_bounds_mm": [
+      [
+        -45.0,
+        0.0,
+        0.0
+      ],
+      [
+        45.0,
+        120.0,
+        90.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -45.0,
+          125.0,
+          210.0
+        ],
+        [
+          45.0,
+          245.0,
+          300.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 6,
+    "material": "Natural translucent PETG",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "79 x 10 x 1.2 translucent strip bridges the three riser openings from behind. Bond to rear face of each 3 mm riser; lowestlocalz1.5. Fit LED behind it with insulating carrier; maintain accessible underside and avoid wire pinch at deck edge.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          129.2,
+          216
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          149.2,
+          231
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          169.2,
+          246
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          189.2,
+          261
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          209.2,
+          276
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          0,
+          229.2,
+          291
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_stair_riser_diffuser",
+    "bounds_mm": [
+      79.0,
+      10.0,
+      1.2
+    ],
+    "volume_mm3": 948.0,
+    "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+    "step": "cad/step/70_scenery_stair_riser_diffuser.step",
+    "local_bounds_mm": [
+      [
+        -39.5,
+        -5.0,
+        0.0
+      ],
+      [
+        39.5,
+        5.0,
+        1.2
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -39.5,
+          127.99999999999999,
+          211.0
+        ],
+        [
+          39.5,
+          129.2,
+          221.0
+        ]
+      ],
+      [
+        [
+          -39.5,
+          148.0,
+          226.0
+        ],
+        [
+          39.5,
+          149.2,
+          236.0
+        ]
+      ],
+      [
+        [
+          -39.5,
+          168.0,
+          241.0
+        ],
+        [
+          39.5,
+          169.2,
+          251.0
+        ]
+      ],
+      [
+        [
+          -39.5,
+          188.0,
+          256.0
+        ],
+        [
+          39.5,
+          189.2,
+          266.0
+        ]
+      ],
+      [
+        [
+          -39.5,
+          208.0,
+          271.0
+        ],
+        [
+          39.5,
+          209.2,
+          281.0
+        ]
+      ],
+      [
+        [
+          -39.5,
+          228.0,
+          286.0
+        ],
+        [
+          39.5,
+          229.2,
+          296.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "160 x 50 x 6 elevated deck with two rounded48 x 7 fascia light windows, open-bottom light channel and backing rail. Two copies make320wide walkway y245..295, top z300. Center seam joins with strap; legs at x+/-138,y280. Inner spare leg holes intentional.",
+    "placements": [
+      {
+        "xyz": [
+          -80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_rear_balcony_half",
+    "bounds_mm": [
+      160.0,
+      50.0,
+      24.0
+    ],
+    "volume_mm3": 63640.56218704221,
+    "stl": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+    "step": "cad/step/70_scenery_rear_balcony_half.step",
+    "local_bounds_mm": [
+      [
+        -80.0,
+        -25.0,
+        -18.0
+      ],
+      [
+        80.0,
+        25.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -160.0,
+          245.0,
+          276.0
+        ],
+        [
+          0.0,
+          295.0,
+          300.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          245.0,
+          276.0
+        ],
+        [
+          160.0,
+          295.0,
+          300.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "Natural translucent PETG",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "140 x 9.6 x 1.2 translucent panel behind two walkway fascia windows. Bond behind front wall; light channel remains accessible below. Two LED segments per panel.",
+    "placements": [
+      {
+        "xyz": [
+          -80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_balcony_fascia_diffuser",
+    "bounds_mm": [
+      140.0,
+      9.6,
+      1.2
+    ],
+    "volume_mm3": 1612.7999999999997,
+    "stl": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+    "step": "cad/step/70_scenery_balcony_fascia_diffuser.step",
+    "local_bounds_mm": [
+      [
+        -70.0,
+        -4.8,
+        0.0
+      ],
+      [
+        70.0,
+        4.8,
+        1.2
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -150.0,
+          249.0,
+          280.2
+        ],
+        [
+          -10.0,
+          250.2,
+          289.8
+        ]
+      ],
+      [
+        [
+          10.0,
+          249.0,
+          280.2
+        ],
+        [
+          150.0,
+          250.2,
+          289.8
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "38 x 14 x 4 center seam strap under balcony, bolt holesx+/-12. Two M3 x 16 nominal bolts through4+6 mm stack. No closed cavity.",
+    "placements": [
+      {
+        "xyz": [
+          0,
+          282,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_balcony_join_strap",
+    "bounds_mm": [
+      38.0,
+      14.0,
+      4.0
+    ],
+    "volume_mm3": 2055.366377849004,
+    "stl": "fabrication/stl/70_scenery_balcony_join_strap.stl",
+    "step": "cad/step/70_scenery_balcony_join_strap.step",
+    "local_bounds_mm": [
+      [
+        -19.0,
+        -7.0,
+        0.0
+      ],
+      [
+        19.0,
+        7.0,
+        4.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -19.0,
+          275.0,
+          290.0
+        ],
+        [
+          19.0,
+          289.0,
+          294.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "Stepped connector under rear stair and balcony:4 mm strap plus 2 mm stair-side shim. Both M3 clamping stacks 10 mm; four M3 x 16 nominal bolts. Install before fastening legs.",
+    "placements": [
+      {
+        "xyz": [
+          -30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_stair_balcony_join",
+    "bounds_mm": [
+      14.0,
+      28.0,
+      6.0
+    ],
+    "volume_mm3": 1869.207972311255,
+    "stl": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+    "step": "cad/step/70_scenery_stair_balcony_join.step",
+    "local_bounds_mm": [
+      [
+        -7.0,
+        -14.0,
+        0.0
+      ],
+      [
+        7.0,
+        14.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -37.0,
+          231.0,
+          290.0
+        ],
+        [
+          -23.0,
+          259.0,
+          296.0
+        ]
+      ],
+      [
+        [
+          23.0,
+          231.0,
+          290.0
+        ],
+        [
+          37.0,
+          259.0,
+          296.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "34 x 34 x 6 foot at table plane z-8, underside counterbore diameter7.6 x 3.4deep keeps an M3 nut+washer stack up to 3.4 mm above table. Two rear legs support elevated walkway and rear stair. Add thin nonslip pad consistently to all feet after leveling.",
+    "placements": [
+      {
+        "xyz": [
+          -138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_rear_leg_foot",
+    "bounds_mm": [
+      34.0,
+      34.0,
+      6.0
+    ],
+    "volume_mm3": 6758.154439880282,
+    "stl": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+    "step": "cad/step/70_scenery_rear_leg_foot.step",
+    "local_bounds_mm": [
+      [
+        -17.0,
+        -17.0,
+        0.0
+      ],
+      [
+        17.0,
+        17.0,
+        6.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -155.0,
+          263.0,
+          -8.0
+        ],
+        [
+          -121.0,
+          297.0,
+          -2.0
+        ]
+      ],
+      [
+        [
+          121.0,
+          263.0,
+          -8.0
+        ],
+        [
+          155.0,
+          297.0,
+          -2.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 4,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "148 mm post with 16 mm body and 20 mm end pads, continuousM3 bore. Stack two fromz-2to294, clamped by one approx 315 mm M3 threaded rod per leg through foot and balcony. Leave at least two thread pitches beyond the upper nut only. At the recessed lower nut use full thread engagement with rod end flush to the nut or recessed above the table; measured complete lower nut/washer/end projection stack must fit the 3.4 mm counterbore. Trim to measured assembly; no load rating.",
+    "placements": [
+      {
+        "xyz": [
+          -138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          -138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_rear_leg_half",
+    "bounds_mm": [
+      20.0,
+      20.0,
+      148.0
+    ],
+    "volume_mm3": 37696.27799020657,
+    "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+    "step": "cad/step/70_scenery_rear_leg_half.step",
+    "local_bounds_mm": [
+      [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      [
+        10.0,
+        10.0,
+        148.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -148.0,
+          270.0,
+          -2.0
+        ],
+        [
+          -128.0,
+          290.0,
+          146.0
+        ]
+      ],
+      [
+        [
+          -148.0,
+          270.0,
+          146.0
+        ],
+        [
+          -128.0,
+          290.0,
+          294.0
+        ]
+      ],
+      [
+        [
+          128.0,
+          270.0,
+          -2.0
+        ],
+        [
+          148.0,
+          290.0,
+          146.0
+        ]
+      ],
+      [
+        [
+          128.0,
+          270.0,
+          146.0
+        ],
+        [
+          148.0,
+          290.0,
+          294.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 2,
+    "material": "PETG, dark charcoal",
+    "orientation": "Lay broad face down; support rounded tube undersides as needed",
+    "description": "144wide x50high rear balcony railing with three horizontal 4 mm tubes, matching the triple-rail visual language of the set. Scenic railing only; not a pinch guard. Four M3 x 16 nominal mounting bolts through4+6 mm stack.",
+    "placements": [
+      {
+        "xyz": [
+          -80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      {
+        "xyz": [
+          80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_balcony_triple_rail",
+    "bounds_mm": [
+      144.0,
+      10.0,
+      50.0
+    ],
+    "volume_mm3": 12570.056246390623,
+    "stl": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+    "step": "cad/step/70_scenery_balcony_triple_rail.step",
+    "local_bounds_mm": [
+      [
+        -72.0,
+        -5.0,
+        0.0
+      ],
+      [
+        72.0,
+        5.0,
+        50.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -152.0,
+          285.0,
+          300.0
+        ],
+        [
+          -8.0,
+          295.0,
+          350.0
+        ]
+      ],
+      [
+        [
+          8.0,
+          285.0,
+          300.0
+        ],
+        [
+          152.0,
+          295.0,
+          350.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "Grey PETG or PLA; optional metallic paint",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "56 x 112 x 16 mm flat-backed carbonite prop with original simplified human relief, raised hands, inset slab border and side controls. Two lower holes are optional removable mounts. A detailed licensed/scanned portrait is not supplied.",
+    "placements": [
+      {
+        "xyz": [
+          110,
+          0,
+          75
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#8a9296",
+    "motion": "payload_carbonite",
+    "name": "70_scenery_carbonite_block_stylized",
+    "bounds_mm": [
+      56.0,
+      112.0,
+      16.0
+    ],
+    "volume_mm3": 64623.35255689471,
+    "stl": "fabrication/stl/70_scenery_carbonite_block_stylized.stl",
+    "step": "cad/step/70_scenery_carbonite_block_stylized.step",
+    "local_bounds_mm": [
+      [
+        -28.0,
+        0.0,
+        0.0
+      ],
+      [
+        28.0,
+        112.0,
+        16.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          82.0,
+          -15.99999999999999,
+          75.0
+        ],
+        [
+          138.0,
+          1.2434497875801753e-14,
+          187.0
+        ]
+      ]
+    ]
+  },
+  {
+    "qty": 1,
+    "material": "PETG, dark charcoal",
+    "orientation": "As modeled, flat bottom on bed",
+    "description": "44 x 28 mm console with a sloping control surface, rear service opening, internal cavity and 8 mm underside cable route. Two floor mounts at x+/-10,y0, with nuts accessible from the rear cavity. Buttons are static scenery; an external pushbutton can be fitted to a revised panel after measuring its datasheet.",
+    "placements": [
+      {
+        "xyz": [
+          -165,
+          -35,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      }
+    ],
+    "color": "#303941",
+    "motion": null,
+    "name": "70_scenery_control_console",
+    "bounds_mm": [
+      44.0,
+      28.0,
+      35.0
+    ],
+    "volume_mm3": 25351.800897200243,
+    "stl": "fabrication/stl/70_scenery_control_console.stl",
+    "step": "cad/step/70_scenery_control_console.step",
+    "local_bounds_mm": [
+      [
+        -22.0,
+        -14.0,
+        0.0
+      ],
+      [
+        22.0,
+        14.0,
+        35.0
+      ]
+    ],
+    "world_bounds_mm": [
+      [
+        [
+          -187.0,
+          -49.0,
+          210.0
+        ],
+        [
+          -143.0,
+          -21.0,
+          245.0
+        ]
+      ]
+    ]
+  }
+]

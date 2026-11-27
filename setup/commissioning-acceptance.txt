@@ -1,0 +1,87 @@
+CARBON-FREEZING CHAMBER R2
+Commissioning and acceptance record
+
+STATUS: CONCEPT / PRINT-AND-FIT PROTOTYPE. EVERY TEST BELOW IS NOT RUN.
+This document defines checks to perform on the finished build. It is not a test report and gives no certified load rating. No firmware is supplied. Tests involving control logic remain blocked until appropriate commissioning and operating firmware has been implemented, reviewed and loaded. A failed or unperformed test is not a pass.
+
+Record for every test: date; builder; hardware/print revision; actual measurement; PASS / FAIL / BLOCKED; corrective action. Keep the actual figure, fragile accessories and carbonite prop out of the mechanism until the empty and dummy-load tests pass. Use an external low-voltage adapter; no mains wiring belongs inside the playset. Stop immediately if a part cracks, a cable rubs, the mechanism binds or a driver reports a fault.
+
+1. Confirm bought hardware before printing the full set.
+Measure the actual motors, shafts, coupler, nut flange, collars, bearings, pulley and idler. Check T8 SINGLE-START / 2 mm lead, rather than accepting the word T8 alone. Confirm the two 8 mm collars are 16 mm OD and 8 mm wide; the thrust bearings are 8 x 16 x 5 mm. Test the rod/bearing and dock coupons using the intended printer/material. PASS: fits are smooth and retainable without cracked prints; actual deviations are recorded. Change the relevant model clearance instead of scaling every STL.
+
+2. Verify fasteners and the underside gap.
+Use hardware-fastener-schedule.csv as a starting selection, not an already verified screw kit. Tighten a representative joint of each type and measure engagement and protrusion. The 8 mm feet must clear the 4 mm underside seam straps plus their heads/washers; install those bolts upward with nuts inside. All other underside nuts and bolt tips must remain above the foot contact plane. PASS: a straightedge across the feet touches no metal or strap, the base does not rock, and no motor screw penetrates its tapped hole by more than 4.5 mm.
+
+3. Inspect Z tower and radial-bearing assembly.
+Confirm two 220 mm Z rods span z6..226 and two 270 mm M3 tie rods secure the tower. Tower transverse bolts use the +5.5 mm local X offsets so they do not intersect the tie rods. Fit the upper 608 at z214..221. Two M3 bolts with 12 mm OD washers at x+/-16 retain its outer ring from below; washers must not touch the inner ring or rotating shaft. The coupling is relieved by the top-bridge 20.6 mm counterbore from z222.8..226. PASS: the screw turns freely and the coupling clears this relief through a full turn; the bearing does not take axial load from the coupling.
+
+4. Inspect the lower thrust stack and every projecting fastener.
+Check screw z3..232, collars z3..11 and z26..34, thrust bearings z11..16 and z21..26, support plate z16..21, and lower stops z21..27. At CLEAR the bridge underside is z28, adapter underside z38. Nut-flange hardware below the adapter must project no more than 2.5 mm, leaving nominal 1.5 mm above the upper collar. Hard-stop screw heads must be flush; yoke-to-adapter screw heads must be flush with the yoke underside because those holes lie over the stops. Finish/countersink these printed interfaces as necessary before assembly. PASS: feeler-gauge checks show clearance at every part; no ordinary head or nut holds the bridge above its true CLEAR position.
+
+5. Move the Z axis manually with power disconnected.
+Before connecting the motors to energized drivers, rotate the screw slowly by hand through the full 150 mm bridge travel. Check CLEAR z28, DOCK z43 and SHOW z178. The docked tray top is z75 and displayed tray top z210. Check guide alignment, nut alignment, arm rigidity and cable freedom throughout, with no force used to overcome a tight spot. PASS: smooth full travel in both directions; the tray lifts 135 mm from dock to deck and the pickup lowers a further 15 mm to clear the shuttle.
+
+6. Prove docking and pickup without the belt or motor driving X.
+Use each empty tray with the two 5 x 8 mm pickup dowels seated 4 mm and protruding 4 mm. Lower each tray onto its ledges, then lower the pickup to CLEAR and slide the shuttle manually. Repeat pickup/deposit several times at both stations. PASS: trays settle under their own weight, the rear open U gaps clear the lift neck, pins do not drag trays sideways, and neither tray can wedge diagonally. Do not cure binding with motor force.
+
+7. Check the complete X travel and belt.
+With Z fully CLEAR, slide X over its 110 mm index before tensioning the belt. Confirm two 320 mm rods at y=-62/-94, z50; pulley centers at x=+/-108, y=-138; belt center z56. Fit the actual idler using an M5 axle/shoulder and spacers selected for its bearing. The pedestal's 51 mm support stack does not itself determine the required bolt length. Clamp only the idler inner race. PASS: belt runs squarely, remains on both pulleys and avoids both clamp caps, motor, frame and wires at each end and in between. Cut the open belt only after this check.
+
+8. Check the playset and enclosure fit with power absent.
+Mount the round pit collar, radial grille diffusers, tubular hood supports, segmented machinery hood, rear illuminated stair, raised balcony, LED holders and electronics trays. Check the new rear supports stand flat on the same table plane as the base. Scenic handrails do not replace the clear moving-pit guard. The two populated electronics bays are each 110 x 72 x 50 mm; include sockets, terminal blocks, USB/DC plugs, insulation and wire bends in this envelope. Cut clear guard panels only after measuring actual slots. PASS: service covers close without pressing wires, the fixed guard and lid prevent access to moving parts, the rear cover protects the mechanism, and no scenic component enters either motion envelope.
+
+9. Inspect every electrical net with the adapter unplugged.
+Compare point-to-point wiring with electronics/pin-map.csv and the wiring diagram. Verify polarity, common ground, separate UNO VIN supply, capacitor polarity, wire strain relief and secure motor coil pairs. LED buck 5 V must not be tied to the UNO 5 V pin. Inspect for solder bridges and exposed strands. PASS: all connections agree with the plan, power rails show no unintended short, and motor connectors cannot be confused with limit/LED connectors. Never connect or disconnect a motor while its driver is energized.
+
+10. Bring up logic and lighting separately.
+Keep motor VMOT switched off. Power the external 12 V supply and verify its polarity at the connector, UNO supply voltage, and buck output before plugging in LEDs. Check 43 installed pixels: 24 floor, 7 hood, 6 stair-riser, 4 balcony-fascia and 2 blue background-wash pixels. The power design reserves 48 pixels, or 2.88 A at the conservative 60 mA/pixel full-white assumption; this is a design budget, not a measured result. PASS: correct rail voltages, no heating or smell, correct data direction and all zones addressable. Keep planned brightness at or below 80/255 during normal effects once firmware is implemented.
+
+11. Set the driver current limit before motion.
+Follow the exact bought carrier's instructions; the documented initial 0.70 A phase limit / approximately 0.35 V VREF applies to genuine Pololu DRV8825 carriers with 0.1 ohm sense resistors. Verify 1/8-step pin strapping. Check 100 uF VMOT capacitors close to each carrier, correct orientation, and accessible STOP. PASS: measured setting matches the actual carrier, the driver is correctly oriented in its socket and enable pull-ups hold both axes disabled at reset. Do not infer phase current from the 12 V supply ammeter.
+
+12. Test all NC travel inputs and broken-wire behavior without motion.
+For each Z CLEAR, Z upper, X Han and X carbonite switch, record pin value with the switch untouched, actuated and one wire disconnected. Untouched healthy NC circuit must read LOW; actuation or broken wire must read HIGH. PASS: all four behave accordingly, and future homing firmware is required to release and re-approach each switch instead of declaring a static HIGH to be a valid home. Do not allow an asserted or broken switch to trigger an uncontrolled search.
+
+13. Prove the guard hardware inhibit.
+Support the lift mechanically and keep the work area clear. With controller logic unable to request motion, close both guards and measure GUARDED_5V at both drivers' RESET/SLEEP pins; open each guard separately and disconnect one series guard wire. PASS: each opening pulls RESET/SLEEP LOW independently of software, and A2 reports the same condition. Reclosing a guard must not restart a sequence. A single-channel circuit cannot detect every short across a switch; inspect and protect the wiring. Do not claim certified safety behavior.
+
+14. Prove the independent X permission contact.
+With Z away from CLEAR, verify the separate NO permission switch is open and X nENABLE stays HIGH at its driver even if the controller-side D7 requests enable. Repeat with one permission wire disconnected. At the measured CLEAR position, the contact may close only after the pickup and pins have fully cleared both trays and the shuttle. PASS: hardware disables X outside CLEAR and on an open wire. The travel-sensing switch and permission contact are separate functions; do not substitute a software position variable for the contact.
+
+15. Test STOP, reset and power-loss behavior before free travel.
+Provide a close, rigid catch beneath the empty lift so an unexpected descent is contained. Operate STOP and then remove supply power at several supported Z positions. PASS: motor VMOT is removed, logic remains powered when only STOP is used, and the lift does not run down uncontrolled. T8x2 friction is not proof of self-locking. If it moves, add and verify a mechanical brake/catch before automatic operation. Check that reset, guard reopening/reclosing and restored power all leave motion inhibited pending acknowledgement and re-homing. Never depend on holding torque after STOP.
+
+16. Test Z alone under supervised commissioning control.
+This test is BLOCKED until commissioning firmware exists. Keep X hardware-disabled. Start with short, slow jogs away from obstacles, verify direction, then perform controlled homing with bounded travel/time and release/re-approach. Check that the upper switch stops movement before contact with structure. Use measured calibration, initially 800 microsteps/mm for a 200-step motor, 1/8 mode and 2 mm lead. PASS: repeatable CLEAR/DOCK/SHOW positions without skipping or binding. A position is untrusted after a fault or power loss.
+
+17. Test X alone under supervised commissioning control.
+Keep Z mechanically secured at CLEAR and limit motion to the intended stroke. Start with short slow jogs; verify direction, both switches, homing and opposite-index sensing. Initial calibration is 40 microsteps/mm and 4400 microsteps per 110 mm index for a 20-tooth GT2 drive at 1/8 mode. PASS: correct station aligns repeatedly, and the lift is never commanded upward between valid stations. Do not energize both axes for simultaneous movement.
+
+18. Test controller fault handling without a figure.
+Verify startup lockout, unexpected limit assertion, disconnected limit wire, each guard, STOP, missing index, movement timeout and driver fault inputs using a safe test method appropriate to the carrier. Never create a motor short to simulate a fault. Driver FAULT validity depends on driver power/wake state. PASS: the sequence aborts, positions become untrusted, no automatic retry occurs, and a deliberate inspection/acknowledgement/homing sequence is required. Confirm firmware uses counters large enough for the 120000-step Z span.
+
+19. Run the complete empty-tray exchange.
+Remove every temporary parking prop/catch that would obstruct commanded travel; retain the verified independent power-loss protection. Close guards. Execute: SHOW Han -> DOCK -> CLEAR -> index carbonite -> lift through DOCK -> SHOW. Perform the deliberate reverse reset as a separate command. PASS: 10 consecutive empty exchanges and resets with no missed pickup, dropped tray, contact, lost steps or false switch event. Ten cycles is a proposed commissioning target, not a durability rating.
+
+20. Test measured dummy loads, then the intended figures.
+Weigh each loaded tray and record the mass, center of gravity and height. Use secured soft dummy loads to approach the actual intended moving load gradually, with guards closed and low speed; no unsupported overload or claimed 0.30 kg payload rating is provided. Recheck power-loss retention with the actual required load and a close catch. PASS: 20 loaded exchange/reset cycles without binding, slip, sway into the pit edge or loss of position. Only then install the real figure, secure its ankles/waist as required and check the carbonite clamp. Confirm all accessories fit the pit and guard through the entire path.
+
+21. Measure electrical and thermal performance in the closed enclosure.
+Run the intended lighting pattern and loaded motion sequence for a representative display session, recording ambient temperature, 12 V input current, 5 V LED current, rail voltage and driver/buck/motor temperature. Use actual component limits and touch-accessible enclosure suitability as acceptance criteria; no fabricated temperature limit or measured budget is supplied here. PASS: no thermal shutdown, brownout, lost steps, softened print, hot connector or unstable rail. Confirm fuses, wire and switches are coordinated with measured normal current and supply capability. If insufficient, reduce load/current/brightness or improve cooling and repeat affected tests.
+
+22. Check parked display and final handover.
+With power off and the lift supported, install the manual parking bar only at its intended SHOW position; label it REMOVE BEFORE MOTION. Verify that the operating procedure prevents starting with the prop installed. Record tested figure/tray dimensions, actual load, current setting, speeds, switch positions, firmware version and unresolved issues. PASS: covers and guards are secured, loose small fasteners are removed, a complete manual reset sequence is documented, and every prerequisite test above is passed. If software or a physical test is missing, label the build UNCOMMISSIONED and leave automatic operation disabled.
+
+Evidence basis: source/model.py; source/scenery_source.py; parts.json; electronics/electronics-plan.txt; electronics/pin-map.csv; electronics/wiring-review.txt; hardware-fastener-schedule.csv. Hardware manufacturer URLs and the design-power assumptions are recorded in electronics/sources.csv and electronics/electronics-research.json.
+
+R2 SCENIC AND OPTICAL CHECK
+Before final painting or wiring all zones, illuminate one complete floor quadrant, one riser and one hood segment. Confirm that the diffuser softens individual hot spots sufficiently for the intended viewing distance, that orange light appears as radial slots, and that the blue wash stays mainly in the background. This is a physical acceptance item; no uniform-lighting or photometric test has been run. Route the overhead supply through a fixed support, secure rear-stair wiring inside the stationary structure, and confirm no service loop reaches the tray or yoke. The retracted scenic claw is static; the elevator beneath the deck supplies the reveal. Confirm claw and hanging machinery clear the closed guard and the actual figure through every pose.
+
+R2 FLOOR-CUP CLEARANCE AND RETENTION
+The floor-cup bodies sit at z192..197, with four corner posts reaching the z202 diffuser underside. The nominal bottom-to-docked-maximum-payload clearance is 5 mm (z192 versus z187). Keep solder, leads and adhesive from hanging below the body; check by hand through the full swap. The LED face is approximately 7 mm below the diffuser backing underside, depending on the actual strip. Confirm light spread on one quadrant. Cups bond at their corner-post tops; do not drill the 1.2 mm diffuser backing for cup screws. Confirm the adhesive retains the cups after the sustained lighting/thermal test and that harness strain is carried by the fixed frame.
+
+R2 KEYED DIFFUSER AND REAR RAIL FIT
+Print each floor diffuser with its flat 1.2 mm backing down, 6.2 mm keys upward, and no supports on the diffuser. Total part height is 7.4 mm; assembled key tops are z209.4. Verify that each 2.6 mm key enters its 3.2 mm slot without force or lifting the backing; nominal side clearance is 0.3 mm. Confirm amber visibility at the intended shallow viewing angle and check actual light spread. Rear balcony railing holes are local x+/-42 mm, giving world x=-122,-38,+38,+122 mm at y290; use the matching final walkway holes so bolts clear the support-leg pads. Screw quantities and grip are unchanged.
+
+R2 SUPPORT-FOOT AND CONSOLE MOUNTING
+Use the final support-foot holes local (-7,-10) and(-7,+10) mm, with local +X radially outward. The pier centers and wire ports stay at world (+/-175,+/-90). Check the full actual bolt/nut path below the deck before tightening. The console origin is (-165,-35,210), wire port (-165,-35), and deck bolt centers (-175,-35)/(-155,-35). These inward placements clear the chassis flange in the nominal design; the final STL holes are the assembly reference.

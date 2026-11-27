@@ -1,0 +1,121 @@
+{
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "status": "pass",
+  "source_sha256": {
+    "model.py": "afbda65faffc69559abc249f6ef828e07781d470e2902f801c469eff2715f3e6",
+    "scenery_source.py": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+    "parameters.json": "79acb9273dda7a2f55430a05666fb5134ddc1292440347b5b991edfef45d84bd"
+  },
+  "intersection_volume_threshold_mm3": 0.1,
+  "assembled_printed_instances": 179,
+  "static_candidate_intersections": 132,
+  "static_printed_overlap_issues": [],
+  "poses": [
+    {
+      "name": "Han_display",
+      "lift_bridge_bottom_z": 178,
+      "shuttle_translation_from_A": 0,
+      "Han_lift_above_dock": 135,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "Han_mid_lift",
+      "lift_bridge_bottom_z": 105,
+      "shuttle_translation_from_A": 0,
+      "Han_lift_above_dock": 62,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "A_docked",
+      "lift_bridge_bottom_z": 43,
+      "shuttle_translation_from_A": 0,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "A_released",
+      "lift_bridge_bottom_z": 28,
+      "shuttle_translation_from_A": 0,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "X_mid",
+      "lift_bridge_bottom_z": 28,
+      "shuttle_translation_from_A": -55,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "B_released",
+      "lift_bridge_bottom_z": 28,
+      "shuttle_translation_from_A": -110,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "B_docked",
+      "lift_bridge_bottom_z": 43,
+      "shuttle_translation_from_A": -110,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 0
+    },
+    {
+      "name": "Carbonite_mid_lift",
+      "lift_bridge_bottom_z": 105,
+      "shuttle_translation_from_A": -110,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 62
+    },
+    {
+      "name": "Carbonite_display",
+      "lift_bridge_bottom_z": 178,
+      "shuttle_translation_from_A": -110,
+      "Han_lift_above_dock": 0,
+      "carbonite_lift_above_dock": 135
+    }
+  ],
+  "motion_candidate_intersections": 560,
+  "motion_overlap_issues": [],
+  "fastener_probes": [
+    {
+      "check": "centered_M3_tie_rod",
+      "interference_volume_mm3": 0.0,
+      "status": "pass"
+    },
+    {
+      "check": "offset_M3_crossbolt_z12",
+      "interference_volume_mm3": 0.0,
+      "status": "pass"
+    },
+    {
+      "check": "offset_M3_crossbolt_z90",
+      "interference_volume_mm3": 0.0,
+      "status": "pass"
+    },
+    {
+      "check": "offset_M3_crossbolt_z112",
+      "interference_volume_mm3": 0.0,
+      "status": "pass"
+    },
+    {
+      "check": "M3_tie_rod_to_offset_crossbolt_nominal_clearance",
+      "clearance_mm": 2.5,
+      "status": "pass",
+      "scope": "nominal 3.0 mm cylindrical screw shanks, before print/hardware tolerances"
+    }
+  ],
+  "assumptions": [
+    "Exact analytic printed solids and current assembly placements were tested; contact surfaces with zero intersection volume are allowed.",
+    "Nine discrete poses were sampled. This is not a full continuous swept-volume solver.",
+    "Purchased hardware is represented by the source envelope geometry. Supplier drawings and measured parts still govern.",
+    "Same-motion-group internal pairs are excluded from pose checks; their default printed/printed assembly intersections are covered by the static check.",
+    "Hardware/hardware pairs are excluded from pose checks. Shaft-to-bearing/collar connections are intentional interfaces; most screw/nut heads are not modeled.",
+    "Han uses an assumed60x44x112mm maximum payload envelope. The actual user figure, accessories, straps, and center of gravity have not been measured.",
+    "The optional parking prop must be removed before any automatic movement; it is intentionally absent from operating poses.",
+    "Switch positions, cable routing, board connector protrusions, fastener lengths, grip, bearing fits, friction, heat, backlash and load capacity require physical commissioning.",
+    "608 radial bearing opens downward and requires two suitable large-OD M3 retaining washers on the existing+/-16mm holes. Retain its outer race without loading the inner race.",
+    "No actual printer slicing, fabrication, electrical operation, firmware execution, jam test, endurance test, or toy-safety certification was performed."
+  ]
+}

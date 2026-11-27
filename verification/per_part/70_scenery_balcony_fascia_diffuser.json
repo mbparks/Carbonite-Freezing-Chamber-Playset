@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "70_scenery_balcony_fascia_diffuser",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:56.002927+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 1612.7999999999997,
+        "bounding_box_mm": {
+          "min": [
+            -70.0,
+            -4.8,
+            0.0
+          ],
+          "max": [
+            70.0,
+            4.8,
+            1.2
+          ],
+          "size": [
+            140.0,
+            9.6,
+            1.2
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 1612.7999999999997,
+          "bounding_box_mm": {
+            "min": [
+              -70.0,
+              -4.8,
+              0.0
+            ],
+            "max": [
+              70.0,
+              4.8,
+              1.2
+            ],
+            "size": [
+              140.0,
+              9.6,
+              1.2
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 0.0,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 24,
+          "assembled_vertex_count": 8,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 8,
+          "triangles": 12,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 1612.8,
+          "bounding_box_mm": {
+            "min": [
+              -70.0,
+              -4.8,
+              0.0
+            ],
+            "max": [
+              70.0,
+              4.8,
+              1.2
+            ],
+            "size": [
+              140.0,
+              9.6,
+              1.2
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 1.4098070153970243e-16
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 8,
+        "triangles": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 1612.800128173831,
+        "bounding_box_mm": {
+          "min": [
+            -70.0,
+            -4.800000190734863,
+            0.0
+          ],
+          "max": [
+            70.0,
+            4.800000190734863,
+            1.2000000476837158
+          ],
+          "size": [
+            140.0,
+            9.600000381469727,
+            1.2000000476837158
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/70_scenery_balcony_fascia_diffuser.step",
+      "role": "solid_cad",
+      "bytes": 15476,
+      "sha256": "84ca23d4717cb9b32f3059adcd858ffcc48daa4a41c3a8ef9bd9426a503e3de0"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "role": "prototype_mesh",
+      "bytes": 684,
+      "sha256": "47209d027bf7af028318c411d6676a151426f6da3bfed374596b8f805712d41b"
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_fascia_diffuser.svg",
+      "role": "undimensioned_preview",
+      "bytes": 1435,
+      "sha256": "b84047780718e5c1dd5c2fba44f606698fe7226cfd8ab9280e3620c7a05bf32b"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 1612.7999999999997,
+    "bounding_box_mm": {
+      "min": [
+        -70.0,
+        -4.8,
+        0.0
+      ],
+      "max": [
+        70.0,
+        4.8,
+        1.2
+      ],
+      "size": [
+        140.0,
+        9.6,
+        1.2
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

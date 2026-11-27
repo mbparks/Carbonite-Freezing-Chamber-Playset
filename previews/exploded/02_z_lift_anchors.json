@@ -1,0 +1,944 @@
+{
+  "items": [
+    {
+      "name": "10_z_lower_rod_mount",
+      "instance": 0,
+      "stl": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "source_placement": {
+        "xyz": [
+          -34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -34,
+        100,
+        6
+      ],
+      "xyz": [
+        -64,
+        100,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -30,
+        0,
+        -30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1051.6685485839844,
+        1323.0438709259033
+      ],
+      "origin_anchor": [
+        1115.2391910552979,
+        1268.3523416519165
+      ],
+      "bbox": [
+        1004.2555332183838,
+        1294.3048000335693,
+        1099.0816354751587,
+        1351.7829895019531
+      ]
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "instance": 1,
+      "stl": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "source_placement": {
+        "xyz": [
+          34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        34,
+        100,
+        6
+      ],
+      "xyz": [
+        64,
+        100,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        0,
+        -30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1322.9031085968018,
+        1386.3818407058716
+      ],
+      "origin_anchor": [
+        1259.3324661254883,
+        1302.0006656646729
+      ],
+      "bbox": [
+        1275.4899501800537,
+        1357.6427936553955,
+        1370.3161239624023,
+        1415.1209592819214
+      ]
+    },
+    {
+      "name": "11_thrust_stool",
+      "instance": 0,
+      "stl": "fabrication/stl/11_thrust_stool.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        6
+      ],
+      "xyz": [
+        0,
+        100,
+        -59
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -65
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1187.285828590393,
+        1434.679663181305
+      ],
+      "origin_anchor": [
+        1187.285828590393,
+        1284.017562866211
+      ],
+      "bbox": [
+        1118.4176445007324,
+        1397.3592519760132,
+        1256.1540126800537,
+        1472.0001220703125
+      ]
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "instance": 0,
+      "stl": "fabrication/stl/12_thrust_support_plate.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          16
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        16
+      ],
+      "xyz": [
+        0,
+        100,
+        -39
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -55
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1187.285828590393,
+        1394.1168069839478
+      ],
+      "origin_anchor": [
+        1187.285828590393,
+        1266.6334629058838
+      ],
+      "bbox": [
+        1118.4177160263062,
+        1362.5910758972168,
+        1256.1540126800537,
+        1425.6425380706787
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 0,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        100,
+        6
+      ],
+      "xyz": [
+        -125,
+        100,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -65,
+        0,
+        0
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        922.408390045166,
+        1090.0449752807617
+      ],
+      "origin_anchor": [
+        1060.1446866989136,
+        1122.2087860107422
+      ],
+      "bbox": [
+        885.3255271911621,
+        931.8875789642334,
+        959.4912528991699,
+        1248.2024431228638
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 1,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        100,
+        130
+      ],
+      "xyz": [
+        -125,
+        100,
+        175
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -65,
+        0,
+        45
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        922.408390045166,
+        698.3235359191895
+      ],
+      "origin_anchor": [
+        1060.1446866989136,
+        834.7918510437012
+      ],
+      "bbox": [
+        885.3255987167358,
+        540.1660919189453,
+        959.4912528991699,
+        856.4809799194336
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 2,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        100,
+        6
+      ],
+      "xyz": [
+        125,
+        100,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        65,
+        0,
+        0
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1452.1632671356201,
+        1213.7519836425781
+      ],
+      "origin_anchor": [
+        1314.4270420074463,
+        1181.5881252288818
+      ],
+      "bbox": [
+        1415.0804042816162,
+        1055.594539642334,
+        1489.246129989624,
+        1371.9094276428223
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 3,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        100,
+        130
+      ],
+      "xyz": [
+        125,
+        100,
+        175
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        65,
+        0,
+        45
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1452.1632671356201,
+        822.03049659729
+      ],
+      "origin_anchor": [
+        1314.4270420074463,
+        894.1711902618408
+      ],
+      "bbox": [
+        1415.0804042816162,
+        663.8731002807617,
+        1489.246129989624,
+        980.1879405975342
+      ]
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/14_tower_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        115,
+        109
+      ],
+      "xyz": [
+        -125,
+        170,
+        129
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -65,
+        55,
+        20
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1015.115475654602,
+        844.5582389831543
+      ],
+      "origin_anchor": [
+        1080.010485649109,
+        966.6244983673096
+      ],
+      "bbox": [
+        992.0711517333984,
+        789.0542030334473,
+        1038.1598711013794,
+        900.0623226165771
+      ]
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "instance": 1,
+      "stl": "fabrication/stl/14_tower_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        115,
+        109
+      ],
+      "xyz": [
+        125,
+        170,
+        129
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        65,
+        55,
+        20
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1544.8704242706299,
+        968.2652473449707
+      ],
+      "origin_anchor": [
+        1334.2928409576416,
+        1026.0038375854492
+      ],
+      "bbox": [
+        1521.8260288238525,
+        912.7611637115479,
+        1567.9146766662598,
+        1023.7692832946777
+      ]
+    },
+    {
+      "name": "15_z_motor_mount",
+      "instance": 0,
+      "stl": "fabrication/stl/15_z_motor_mount.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          254
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        254
+      ],
+      "xyz": [
+        0,
+        100,
+        374
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        120
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1187.285828590393,
+        435.6740951538086
+      ],
+      "origin_anchor": [
+        1187.285828590393,
+        713.819408416748
+      ],
+      "bbox": [
+        999.2228507995605,
+        370.33071517944336,
+        1375.3488063812256,
+        501.01728439331055
+      ]
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "instance": 0,
+      "stl": "fabrication/stl/16_z_top_rod_bridge.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          214
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        214
+      ],
+      "xyz": [
+        0,
+        100,
+        289
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        75
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1189.2724514007568,
+        624.5524406433105
+      ],
+      "origin_anchor": [
+        1189.2724514007568,
+        798.3933448791504
+      ],
+      "bbox": [
+        1010.6125831604004,
+        560.9644889831543,
+        1367.9323196411133,
+        688.1403923034668
+      ]
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "instance": 0,
+      "stl": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "source_placement": {
+        "xyz": [
+          -14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -14,
+        100,
+        21
+      ],
+      "xyz": [
+        -14,
+        75,
+        39
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -25,
+        18
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1124.509835243225,
+        1225.0288724899292
+      ],
+      "origin_anchor": [
+        1157.6195240020752,
+        1246.957540512085
+      ],
+      "bbox": [
+        1101.2006521224976,
+        1208.7724685668945,
+        1147.8190898895264,
+        1241.285252571106
+      ]
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "instance": 1,
+      "stl": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "source_placement": {
+        "xyz": [
+          14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        14,
+        100,
+        21
+      ],
+      "xyz": [
+        14,
+        75,
+        39
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -25,
+        18
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1183.8424444198608,
+        1238.8840198516846
+      ],
+      "origin_anchor": [
+        1216.952133178711,
+        1260.8127355575562
+      ],
+      "bbox": [
+        1160.5331897735596,
+        1222.6276397705078,
+        1207.1515560150146,
+        1255.1404237747192
+      ]
+    },
+    {
+      "name": "18_lift_yoke",
+      "instance": 0,
+      "stl": "fabrication/stl/18_lift_yoke.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          178
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        178
+      ],
+      "xyz": [
+        0,
+        -70,
+        178
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -70,
+        0
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1023.0618238449097,
+        975.4036903381348
+      ],
+      "origin_anchor": [
+        1115.7689094543457,
+        919.9830055236816
+      ],
+      "bbox": [
+        832.0851802825928,
+        854.6370506286621,
+        1214.0384674072266,
+        1096.1703777313232
+      ]
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "instance": 0,
+      "stl": "fabrication/stl/19_t8_nut_adapter.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          188
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        188
+      ],
+      "xyz": [
+        0,
+        30,
+        228
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -70,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1094.578742980957,
+        829.5050144195557
+      ],
+      "origin_anchor": [
+        1187.285828590393,
+        866.7994022369385
+      ],
+      "bbox": [
+        1032.3325395584106,
+        800.7789134979248,
+        1156.8249464035034,
+        858.2310676574707
+      ]
+    },
+    {
+      "name": "20_pickup_dowel",
+      "instance": 0,
+      "stl": "fabrication/stl/20_pickup_dowel.stl",
+      "source_placement": {
+        "xyz": [
+          -15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -15,
+        0,
+        201
+      ],
+      "xyz": [
+        -15,
+        -70,
+        256
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -70,
+        55
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        930.3547382354736,
+        834.0365886688232
+      ],
+      "origin_anchor": [
+        1023.0618238449097,
+        906.0991287231445
+      ],
+      "bbox": [
+        921.7462062835693,
+        821.5486526489258,
+        938.9631986618042,
+        846.5244770050049
+      ]
+    },
+    {
+      "name": "20_pickup_dowel",
+      "instance": 1,
+      "stl": "fabrication/stl/20_pickup_dowel.stl",
+      "source_placement": {
+        "xyz": [
+          15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        15,
+        0,
+        201
+      ],
+      "xyz": [
+        15,
+        -70,
+        256
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -70,
+        55
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        993.9253091812134,
+        848.8813877105713
+      ],
+      "origin_anchor": [
+        1086.6323947906494,
+        920.9439754486084
+      ],
+      "bbox": [
+        985.3167772293091,
+        836.3934993743896,
+        1002.5338411331177,
+        861.3692760467529
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

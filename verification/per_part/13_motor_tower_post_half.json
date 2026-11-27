@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "13_motor_tower_post_half",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:39.502993+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 57740.4762573006,
+        "bounding_box_mm": {
+          "min": [
+            -10.0,
+            -12.0,
+            0.0
+          ],
+          "max": [
+            10.0,
+            12.0,
+            124.0
+          ],
+          "size": [
+            20.0,
+            24.0,
+            124.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 57740.47625730049,
+          "bounding_box_mm": {
+            "min": [
+              -10.0,
+              -12.0,
+              0.0
+            ],
+            "max": [
+              10.0,
+              12.0,
+              124.0
+            ],
+            "size": [
+              20.0,
+              24.0,
+              124.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 1.0913936421275139e-10,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1376,
+          "assembled_vertex_count": 680,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 680,
+          "triangles": 1372,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 57742.135203134014,
+          "bounding_box_mm": {
+            "min": [
+              -10.0,
+              -12.0,
+              0.0
+            ],
+            "max": [
+              10.0,
+              12.0,
+              124.0
+            ],
+            "size": [
+              20.0,
+              24.0,
+              124.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 2.8731072913571926e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 680,
+        "triangles": 1372,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 57742.135100434025,
+        "bounding_box_mm": {
+          "min": [
+            -10.0,
+            -12.0,
+            0.0
+          ],
+          "max": [
+            10.0,
+            12.0,
+            124.0
+          ],
+          "size": [
+            20.0,
+            24.0,
+            124.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/13_motor_tower_post_half.step",
+      "role": "solid_cad",
+      "bytes": 30048,
+      "sha256": "7407cfd7d185a33ca58c8e5a26a022de44ebe9b45564de7720a5374a393673e7"
+    },
+    {
+      "path": "fabrication/stl/13_motor_tower_post_half.stl",
+      "role": "prototype_mesh",
+      "bytes": 68684,
+      "sha256": "fae2901348dd437babfd4e3b6dfbded0d60241a40003ec656d05d7f2b07a872a"
+    },
+    {
+      "path": "previews/parts/13_motor_tower_post_half.svg",
+      "role": "undimensioned_preview",
+      "bytes": 20354,
+      "sha256": "10e9e9aa27c339fed7f450b23418038964536de3f144464a74a6450e9e5ee294"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 57740.4762573006,
+    "bounding_box_mm": {
+      "min": [
+        -10.0,
+        -12.0,
+        0.0
+      ],
+      "max": [
+        10.0,
+        12.0,
+        124.0
+      ],
+      "size": [
+        20.0,
+        24.0,
+        124.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

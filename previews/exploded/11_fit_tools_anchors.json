@@ -1,0 +1,167 @@
+{
+  "items": [
+    {
+      "name": "00_dock_fit_coupon",
+      "instance": 0,
+      "stl": "fabrication/stl/00_dock_fit_coupon.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -145,
+        0,
+        0
+      ],
+      "xyz": [
+        -145,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        555.634331703186,
+        557.7797889709473
+      ],
+      "origin_anchor": [
+        555.634331703186,
+        557.7797889709473
+      ],
+      "bbox": [
+        324.00004863739014,
+        343.33744049072266,
+        870.8321571350098,
+        645.6338882446289
+      ]
+    },
+    {
+      "name": "00_bearing_fit_coupon",
+      "instance": 0,
+      "stl": "fabrication/stl/00_bearing_fit_coupon.stl",
+      "source_placement": {
+        "xyz": [
+          -20,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -20,
+        0,
+        0
+      ],
+      "xyz": [
+        -20,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        1153.8406133651733,
+        518.4544563293457
+      ],
+      "origin_anchor": [
+        1153.8406133651733,
+        518.4544563293457
+      ],
+      "bbox": [
+        899.6737718582153,
+        472.31950759887695,
+        1472.386121749878,
+        662.3504638671875
+      ]
+    },
+    {
+      "name": "21_manual_parking_bar",
+      "instance": 0,
+      "stl": "fabrication/stl/21_manual_parking_bar.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          0,
+          0
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145,
+        0,
+        0
+      ],
+      "xyz": [
+        145,
+        0,
+        0
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        1705.0503730773926,
+        927.7731418609619
+      ],
+      "origin_anchor": [
+        1705.0503730773926,
+        927.7731418609619
+      ],
+      "bbox": [
+        1549.5115756988525,
+        647.8893280029297,
+        2076.0000228881836,
+        1256.6643714904785
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

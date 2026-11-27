@@ -1,0 +1,320 @@
+{
+  "items": [
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 0,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          -68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -68,
+        -63,
+        210
+      ],
+      "xyz": [
+        -103,
+        -98,
+        210
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -35,
+        -35,
+        0
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        845.1309442520142,
+        926.8172740936279
+      ],
+      "origin_anchor": [
+        1046.0389852523804,
+        902.7699947357178
+      ],
+      "bbox": [
+        776.2481689453125,
+        641.1430358886719,
+        914.0137195587158,
+        1212.4915599822998
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 1,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        68,
+        -63,
+        210
+      ],
+      "xyz": [
+        103,
+        -98,
+        210
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        35,
+        -35,
+        0
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        1605.3013801574707,
+        1103.736400604248
+      ],
+      "origin_anchor": [
+        1547.8991031646729,
+        1019.5709705352783
+      ],
+      "bbox": [
+        1536.4185333251953,
+        818.0621147155762,
+        1674.1840839385986,
+        1389.4107103347778
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 2,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        68,
+        63,
+        210
+      ],
+      "xyz": [
+        103,
+        98,
+        210
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        35,
+        35,
+        0
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        2007.1174621582031,
+        800.740909576416
+      ],
+      "origin_anchor": [
+        1806.209421157837,
+        824.7881889343262
+      ],
+      "bbox": [
+        1938.2346153259277,
+        515.0666236877441,
+        2076.000165939331,
+        1086.4152431488037
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 3,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          -68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      },
+      "base_xyz": [
+        -68,
+        63,
+        210
+      ],
+      "xyz": [
+        -103,
+        98,
+        210
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "delta": [
+        -35,
+        35,
+        0
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        1246.9470977783203,
+        623.8217353820801
+      ],
+      "origin_anchor": [
+        1304.3493747711182,
+        707.9872131347656
+      ],
+      "bbox": [
+        1178.0643224716187,
+        338.14754486083984,
+        1315.8298015594482,
+        909.4961166381836
+      ]
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "instance": 0,
+      "stl": "fabrication/stl/56_clear_guard_lid_frame.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          344
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        344
+      ],
+      "xyz": [
+        0,
+        0,
+        399
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        55
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        1288.7686729431152,
+        492.0498847961426
+      ],
+      "origin_anchor": [
+        1288.7686729431152,
+        702.8703689575195
+      ],
+      "bbox": [
+        1011.5976333618164,
+        210.5884552001953,
+        1840.6508445739746,
+        566.3613319396973
+      ]
+    },
+    {
+      "name": "70_scenery_control_console",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_control_console.stl",
+      "source_placement": {
+        "xyz": [
+          -165,
+          -35,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -165,
+        -35,
+        210
+      ],
+      "xyz": [
+        -230,
+        -70,
+        210
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -65,
+        -35,
+        0
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        433.8845372200012,
+        964.1990661621094
+      ],
+      "origin_anchor": [
+        745.4969644546509,
+        965.9167289733887
+      ],
+      "bbox": [
+        324.00015592575073,
+        856.5830230712891,
+        543.7689542770386,
+        1071.8151092529297
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

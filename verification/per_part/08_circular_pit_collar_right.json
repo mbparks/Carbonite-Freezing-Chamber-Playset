@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "08_circular_pit_collar_right",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:52.761785+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 17433.38878515356,
+        "bounding_box_mm": {
+          "min": [
+            -1.359357947053562e-14,
+            -74.0,
+            0.0
+          ],
+          "max": [
+            74.0,
+            74.0,
+            6.0
+          ],
+          "size": [
+            74.00000000000001,
+            148.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 17433.38878515047,
+          "bounding_box_mm": {
+            "min": [
+              -1.3593579470535401e-14,
+              -74.0,
+              0.0
+            ],
+            "max": [
+              74.0,
+              74.0,
+              6.0
+            ],
+            "size": [
+              74.00000000000001,
+              148.0,
+              6.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 3.0886440072208643e-09,
+          "maximum_bound_error_mm": 2.193033316514413e-28,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1884,
+          "assembled_vertex_count": 934,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 934,
+          "triangles": 1872,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 17430.25879983094,
+          "bounding_box_mm": {
+            "min": [
+              -1.359357947053562e-14,
+              -74.0,
+              0.0
+            ],
+            "max": [
+              74.0,
+              74.0,
+              6.0
+            ],
+            "size": [
+              74.00000000000001,
+              148.0,
+              6.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.00017953969599328288
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 934,
+        "triangles": 1872,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 17430.25891298789,
+        "bounding_box_mm": {
+          "min": [
+            -1.3593579454890432e-14,
+            -74.0,
+            0.0
+          ],
+          "max": [
+            74.0,
+            74.0,
+            6.0
+          ],
+          "size": [
+            74.00000000000001,
+            148.0,
+            6.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/08_circular_pit_collar_right.step",
+      "role": "solid_cad",
+      "bytes": 34192,
+      "sha256": "429c07bcf631be28dbaeaafa0743d95d807d0496a99066ac5a02b1c0a8a167db"
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_right.stl",
+      "role": "prototype_mesh",
+      "bytes": 93684,
+      "sha256": "dd0a6b0a1dcf75bb1eed1ccd73be510e572c58b53d567556e8e7d30c40545ec7"
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_right.svg",
+      "role": "undimensioned_preview",
+      "bytes": 58019,
+      "sha256": "7bbdff4786e788161570ef7fcb904ef1484d0edfcdcc5e92cfaecb42ae5ccee9"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 17433.38878515356,
+    "bounding_box_mm": {
+      "min": [
+        -1.359357947053562e-14,
+        -74.0,
+        0.0
+      ],
+      "max": [
+        74.0,
+        74.0,
+        6.0
+      ],
+      "size": [
+        74.00000000000001,
+        148.0,
+        6.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

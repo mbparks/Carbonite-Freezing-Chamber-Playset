@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "sequence_sha256": "5a37009c10c5a8b18837b5e310147acf110f4fd2b843f70d3db246433945299f",
+  "scope": "Reviewed assembly instructions against current CAD definitions, dimensions and closed-hole insertion constraints; physical prototype assembly still pending.",
+  "corrections_applied": [
+    "Support/lower empty lift and temporarily remove Z bridge, motor cap and entire coupling so prepared deck can pass bare rods/posts/screw; refit and repeat manual motion checks.",
+    "Capture static claw stem laterally between bridge half-notches; preserve shared bolt/spacer stacks and check hood seams; reverse procedure for lid access."
+  ],
+  "unresolved_document_corrections": [],
+  "part_count": 75,
+  "phase_count": 12,
+  "final_changed_page_review": {
+    "reviewed_pages": [
+      87,
+      88,
+      92
+    ],
+    "status": "PASS",
+    "pdf_sha256": "af7519dbfa353cc7511ec9bf4df1c3ec3fdd72ff622e16bc81ad3fb9e71095b4",
+    "page_count": 112,
+    "issues": [],
+    "remaining_issues": [],
+    "method": "All three final full-size rendered PNGs were visually inspected. Exact PDF hash, page count, expected callout/filename, two-image presence and text bounds were verified.",
+    "findings": [
+      "A69 explains supporting both bridge halves and hood while removing one half; it preserves the shared long-bolt, strap and spacer stack and requires hood-seam clamping to be checked after refitting.",
+      "A70 explicitly captures the claw stem laterally between open half-notches, restores shared outer stacks and reverses the supported procedure for lid access.",
+      "A74 now fits the stem laterally, refits the second half around it, secures the two claw-plate bolts and shared outer stacks, and warns that the wide claw ends cannot pass through the closed stem hole.",
+      "Headings, filenames, quantities, envelopes, both reference images, notes and footers are legible and aligned on all three pages. No clipping or overlap observed."
+    ],
+    "resolved_issue": "ASSEMBLY-CLAW-01",
+    "prior_full_range_review": "pdf_review/review_057_112.json; all other assigned pages57-112 were visually accepted for the prior PDF. Root reports109 final pages are pixel-identical and these are the only3 changed pages.",
+    "geometry_change": "none; review is limited to documentation and illustrated assembly instructions"
+  }
+}

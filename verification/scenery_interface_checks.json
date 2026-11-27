@@ -1,0 +1,1124 @@
+{
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "units": "mm",
+  "status": "PASS",
+  "source_sha256": {
+    "model.py": "afbda65faffc69559abc249f6ef828e07781d470e2902f801c469eff2715f3e6",
+    "scenery_source.py": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+    "parameters.json": "79acb9273dda7a2f55430a05666fb5134ddc1292440347b5b991edfef45d84bd",
+    "verify_scenery_interfaces.py": "be55e9004754875db5ffe80ac67988852552b99b1ee701653838192bba8e7b47"
+  },
+  "nominal_probe_diameter_mm": 3.0,
+  "intersection_threshold_mm3": 0.1,
+  "shank_probe_count": 58,
+  "shank_probes": [
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        -173.34846550998057,
+        -77.9056858884732
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SW[0]",
+        "70_scenery_tubular_hood_pier[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        -164.20150525756537,
+        -95.69144193483615
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SW[0]",
+        "70_scenery_tubular_hood_pier[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        -132.37684143078704,
+        -59.64580331262426
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[0]",
+        "70_scenery_hood_quadrant_SW[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        -125.51662124147563,
+        -72.98512034739647
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[0]",
+        "70_scenery_hood_quadrant_SW[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        -164.20150525756537,
+        95.69144193483615
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NW[0]",
+        "70_scenery_tubular_hood_pier[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        -173.34846550998057,
+        77.9056858884732
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NW[0]",
+        "70_scenery_tubular_hood_pier[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        -125.51662124147563,
+        72.98512034739647
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[1]",
+        "70_scenery_hood_quadrant_NW[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        -132.37684143078704,
+        59.64580331262426
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[1]",
+        "70_scenery_hood_quadrant_NW[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        164.20150525756534,
+        -95.69144193483613
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SE[0]",
+        "70_scenery_tubular_hood_pier[2]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        173.3484655099806,
+        -77.9056858884732
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SE[0]",
+        "70_scenery_tubular_hood_pier[2]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        125.51662124147562,
+        -72.9851203473965
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[2]",
+        "70_scenery_hood_quadrant_SE[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        132.37684143078704,
+        -59.6458033126243
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[2]",
+        "70_scenery_hood_quadrant_SE[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        173.3484655099806,
+        77.9056858884732
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NE[0]",
+        "70_scenery_tubular_hood_pier[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier foot / deck",
+      "world_xy_mm": [
+        164.20150525756534,
+        95.69144193483613
+      ],
+      "probe_z_mm": [
+        201,
+        215
+      ],
+      "description": "4mm foot and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NE[0]",
+        "70_scenery_tubular_hood_pier[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        132.37684143078704,
+        59.6458033126243
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[3]",
+        "70_scenery_hood_quadrant_NE[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Pier arm / hood",
+      "world_xy_mm": [
+        125.51662124147562,
+        72.9851203473965
+      ],
+      "probe_z_mm": [
+        371,
+        389
+      ],
+      "description": "8mm arm and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_tubular_hood_pier[3]",
+        "70_scenery_hood_quadrant_NE[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam / standoff / bridge",
+      "world_xy_mm": [
+        145.0,
+        -8.0
+      ],
+      "probe_z_mm": [
+        375,
+        429
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SE[0]",
+        "70_scenery_hood_seam_strap[0]",
+        "70_scenery_claw_bridge_standoff[2]",
+        "70_scenery_claw_bridge_right[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam / standoff / bridge",
+      "world_xy_mm": [
+        145.0,
+        8.0
+      ],
+      "probe_z_mm": [
+        375,
+        429
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NE[0]",
+        "70_scenery_hood_seam_strap[0]",
+        "70_scenery_claw_bridge_standoff[3]",
+        "70_scenery_claw_bridge_right[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam",
+      "world_xy_mm": [
+        8.000000000000009,
+        145.0
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NE[0]",
+        "70_scenery_hood_seam_strap[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam",
+      "world_xy_mm": [
+        -7.999999999999991,
+        145.0
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NW[0]",
+        "70_scenery_hood_seam_strap[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam / standoff / bridge",
+      "world_xy_mm": [
+        -145.0,
+        8.000000000000018
+      ],
+      "probe_z_mm": [
+        375,
+        429
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NW[0]",
+        "70_scenery_hood_seam_strap[2]",
+        "70_scenery_claw_bridge_standoff[1]",
+        "70_scenery_claw_bridge_left[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam / standoff / bridge",
+      "world_xy_mm": [
+        -145.0,
+        -7.999999999999982
+      ],
+      "probe_z_mm": [
+        375,
+        429
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SW[0]",
+        "70_scenery_hood_seam_strap[2]",
+        "70_scenery_claw_bridge_standoff[0]",
+        "70_scenery_claw_bridge_left[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam",
+      "world_xy_mm": [
+        -8.000000000000027,
+        -145.0
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SW[0]",
+        "70_scenery_hood_seam_strap[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hood seam",
+      "world_xy_mm": [
+        7.999999999999973,
+        -145.0
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4+8+34+6mm shared stack, or4+8mm ordinary seam",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SE[0]",
+        "70_scenery_hood_seam_strap[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hanging canister / hood",
+      "world_xy_mm": [
+        102.5304832720494,
+        102.53048327204938
+      ],
+      "probe_z_mm": [
+        349,
+        389
+      ],
+      "description": "30mm housing and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NE[0]",
+        "70_scenery_hanging_tool_canister[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hanging canister / hood",
+      "world_xy_mm": [
+        -102.53048327204938,
+        102.5304832720494
+      ],
+      "probe_z_mm": [
+        349,
+        389
+      ],
+      "description": "30mm housing and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NW[0]",
+        "70_scenery_hanging_tool_canister[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hanging canister / hood",
+      "world_xy_mm": [
+        -102.53048327204941,
+        -102.53048327204938
+      ],
+      "probe_z_mm": [
+        349,
+        389
+      ],
+      "description": "30mm housing and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SW[0]",
+        "70_scenery_hanging_tool_canister[2]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hanging canister / hood",
+      "world_xy_mm": [
+        102.53048327204937,
+        -102.53048327204941
+      ],
+      "probe_z_mm": [
+        349,
+        389
+      ],
+      "description": "30mm housing and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SE[0]",
+        "70_scenery_hanging_tool_canister[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hose lug / hood",
+      "world_xy_mm": [
+        83.16858327090169,
+        118.7770464219038
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4mm lug and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NE[0]",
+        "70_scenery_hanging_hose_loop[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hose lug / hood",
+      "world_xy_mm": [
+        -83.16858327090169,
+        118.77704642190379
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4mm lug and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NW[0]",
+        "70_scenery_hanging_hose_loop[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hose lug / hood",
+      "world_xy_mm": [
+        -83.16858327090172,
+        -118.77704642190378
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4mm lug and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SW[0]",
+        "70_scenery_hanging_hose_loop[2]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Hose lug / hood",
+      "world_xy_mm": [
+        83.16858327090168,
+        -118.7770464219038
+      ],
+      "probe_z_mm": [
+        375,
+        389
+      ],
+      "description": "4mm lug and8mm hood floor",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_SE[0]",
+        "70_scenery_hanging_hose_loop[3]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Static claw plate / bridge",
+      "world_xy_mm": [
+        -12,
+        0
+      ],
+      "probe_z_mm": [
+        421,
+        433
+      ],
+      "description": "4mm claw plate and6mm bridge",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NW[0]",
+        "70_scenery_hood_quadrant_SW[0]",
+        "70_scenery_claw_bridge_left[0]",
+        "70_scenery_retracted_claw_static[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Static claw plate / bridge",
+      "world_xy_mm": [
+        12,
+        0
+      ],
+      "probe_z_mm": [
+        421,
+        433
+      ],
+      "description": "4mm claw plate and6mm bridge",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_hood_quadrant_NE[0]",
+        "70_scenery_hood_quadrant_SE[0]",
+        "70_scenery_claw_bridge_right[0]",
+        "70_scenery_retracted_claw_static[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear stair front / deck",
+      "world_xy_mm": [
+        -37,
+        135
+      ],
+      "probe_z_mm": [
+        201,
+        226
+      ],
+      "description": "15mm solid stair boss and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NW[0]",
+        "07_grille_diffuser_NW[0]",
+        "70_scenery_rear_illuminated_stair[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear stair front / deck",
+      "world_xy_mm": [
+        37,
+        135
+      ],
+      "probe_z_mm": [
+        201,
+        226
+      ],
+      "description": "15mm solid stair boss and8mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_NE[0]",
+        "07_grille_diffuser_NE[0]",
+        "70_scenery_rear_illuminated_stair[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Console floor / deck",
+      "world_xy_mm": [
+        -175,
+        -35
+      ],
+      "probe_z_mm": [
+        201,
+        214
+      ],
+      "description": "3 mm console floor and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SW[0]",
+        "70_scenery_control_console[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Console floor / deck",
+      "world_xy_mm": [
+        -155,
+        -35
+      ],
+      "probe_z_mm": [
+        201,
+        214
+      ],
+      "description": "3 mm console floor and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SW[0]",
+        "07_grille_diffuser_SW[0]",
+        "70_scenery_control_console[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Circular pit collar / deck",
+      "world_xy_mm": [
+        47.37615433949869,
+        47.37615433949868
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm collar with counterbore and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "18_lift_yoke[0]",
+        "05_deck_NE[0]",
+        "07_grille_diffuser_NE[0]",
+        "08_circular_pit_collar_right[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Circular pit collar / deck",
+      "world_xy_mm": [
+        -47.37615433949868,
+        47.37615433949869
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm collar with counterbore and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "18_lift_yoke[0]",
+        "05_deck_NW[0]",
+        "07_grille_diffuser_NW[0]",
+        "08_circular_pit_collar_left[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Circular pit collar / deck",
+      "world_xy_mm": [
+        -47.3761543394987,
+        -47.37615433949868
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm collar with counterbore and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SW[0]",
+        "07_grille_diffuser_SW[0]",
+        "08_circular_pit_collar_left[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Circular pit collar / deck",
+      "world_xy_mm": [
+        47.376154339498676,
+        -47.3761543394987
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm collar with counterbore and 8 mm deck",
+      "status": "PASS",
+      "candidate_parts": [
+        "05_deck_SE[0]",
+        "07_grille_diffuser_SE[0]",
+        "08_circular_pit_collar_right[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Clear guard foot / deck",
+      "world_xy_mm": [
+        -77,
+        -72
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm guard foot and 8 mm deck; confirm current optical lands clear the fastener",
+      "status": "PASS",
+      "candidate_parts": [
+        "55_clear_guard_corner[0]",
+        "05_deck_SW[0]",
+        "07_grille_diffuser_SW[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Clear guard foot / deck",
+      "world_xy_mm": [
+        -77,
+        72
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm guard foot and 8 mm deck; confirm current optical lands clear the fastener",
+      "status": "PASS",
+      "candidate_parts": [
+        "55_clear_guard_corner[3]",
+        "05_deck_NW[0]",
+        "07_grille_diffuser_NW[0]",
+        "06_led_window_cup[10]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Clear guard foot / deck",
+      "world_xy_mm": [
+        77,
+        -72
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm guard foot and 8 mm deck; confirm current optical lands clear the fastener",
+      "status": "PASS",
+      "candidate_parts": [
+        "55_clear_guard_corner[1]",
+        "05_deck_SE[0]",
+        "07_grille_diffuser_SE[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Clear guard foot / deck",
+      "world_xy_mm": [
+        77,
+        72
+      ],
+      "probe_z_mm": [
+        201,
+        217
+      ],
+      "description": "6 mm guard foot and 8 mm deck; confirm current optical lands clear the fastener",
+      "status": "PASS",
+      "candidate_parts": [
+        "55_clear_guard_corner[2]",
+        "05_deck_NE[0]",
+        "07_grille_diffuser_NE[0]",
+        "06_led_window_cup[9]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear stair / stepped join",
+      "world_xy_mm": [
+        -30,
+        238
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "4mm tread,2mm shim and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_illuminated_stair[0]",
+        "70_scenery_stair_balcony_join[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony / stepped join",
+      "world_xy_mm": [
+        -30,
+        252
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "6mm deck and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[0]",
+        "70_scenery_stair_balcony_join[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear stair / stepped join",
+      "world_xy_mm": [
+        30,
+        238
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "4mm tread,2mm shim and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_illuminated_stair[0]",
+        "70_scenery_stair_balcony_join[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony / stepped join",
+      "world_xy_mm": [
+        30,
+        252
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "6mm deck and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[1]",
+        "70_scenery_stair_balcony_join[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony center seam",
+      "world_xy_mm": [
+        -12,
+        282
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "6mm deck and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[0]",
+        "70_scenery_balcony_join_strap[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony center seam",
+      "world_xy_mm": [
+        12,
+        282
+      ],
+      "probe_z_mm": [
+        289,
+        301
+      ],
+      "description": "6mm deck and4mm strap",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[1]",
+        "70_scenery_balcony_join_strap[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony rail foot / deck",
+      "world_xy_mm": [
+        -122,
+        290
+      ],
+      "probe_z_mm": [
+        293,
+        305
+      ],
+      "description": "4mm rail foot and6mm deck; shifted to clear rear leg pads",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[0]",
+        "70_scenery_balcony_triple_rail[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony rail foot / deck",
+      "world_xy_mm": [
+        -38,
+        290
+      ],
+      "probe_z_mm": [
+        293,
+        305
+      ],
+      "description": "4mm rail foot and6mm deck; shifted to clear rear leg pads",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[0]",
+        "70_scenery_balcony_triple_rail[0]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony rail foot / deck",
+      "world_xy_mm": [
+        38,
+        290
+      ],
+      "probe_z_mm": [
+        293,
+        305
+      ],
+      "description": "4mm rail foot and6mm deck; shifted to clear rear leg pads",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[1]",
+        "70_scenery_balcony_triple_rail[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Balcony rail foot / deck",
+      "world_xy_mm": [
+        122,
+        290
+      ],
+      "probe_z_mm": [
+        293,
+        305
+      ],
+      "description": "4mm rail foot and6mm deck; shifted to clear rear leg pads",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[1]",
+        "70_scenery_balcony_triple_rail[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear foot / post halves / balcony",
+      "world_xy_mm": [
+        -138,
+        280
+      ],
+      "probe_z_mm": [
+        -9,
+        301
+      ],
+      "description": "6+148+148+6mm tie rod stack",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[0]",
+        "70_scenery_rear_leg_foot[0]",
+        "70_scenery_rear_leg_half[0]",
+        "70_scenery_rear_leg_half[1]"
+      ],
+      "issues": []
+    },
+    {
+      "joint": "Rear foot / post halves / balcony",
+      "world_xy_mm": [
+        138,
+        280
+      ],
+      "probe_z_mm": [
+        -9,
+        301
+      ],
+      "description": "6+148+148+6mm tie rod stack",
+      "status": "PASS",
+      "candidate_parts": [
+        "70_scenery_rear_balcony_half[1]",
+        "70_scenery_rear_leg_foot[1]",
+        "70_scenery_rear_leg_half[2]",
+        "70_scenery_rear_leg_half[3]"
+      ],
+      "issues": []
+    }
+  ],
+  "clearance_checks": [
+    {
+      "name": "Circular pit / rectangular tray corner envelope",
+      "status": "PASS",
+      "actual_collar_inner_edge_radii_mm": [
+        60.0
+      ],
+      "nominal_clear_diameter_mm": 120.0,
+      "tray_width_mm": 84.0,
+      "tray_depth_mm": 74.0,
+      "tray_corner_radius_mm": 55.97320787662612,
+      "radial_corner_clearance_mm": 4.02679212337388,
+      "axis_probe_intersections": [],
+      "scope": "Centered nominal84x74mm tray. This does not replace guide alignment, print tolerance, tray-seat tests or full motion checks."
+    },
+    {
+      "name": "Actual clear lid sheet / static retracted claw",
+      "status": "PASS",
+      "lid_top_z_mm": 349.5,
+      "claw_lowest_z_mm": 354.0,
+      "clearance_mm": 4.5,
+      "scope": "Installed1.5mm lid sheet is included. Remove the optional static claw before lifting the lid; this is not an operating claw."
+    }
+  ],
+  "assumptions": [
+    "Analytic M3 shank cylinders are3.0mm diameter; intended holes are3.4mm nominal. These probes test aligned passages, not thread holding strength.",
+    "All assembled printed parts are considered for interference along each shank path. Hardware envelopes are excluded from shank probes to avoid intentional bolt/nut self-intersections.",
+    "Most fastener heads, washers and nuts are not modeled. Choose nominal lengths only after verifying actual clamp stack, nut engagement, tool access and head clearance.",
+    "Rear leg rods require full lower-nut thread engagement with complete nut/washer/rod-end stack inside the3.4mm underside recess. Two exposed thread pitches apply to the upper nut only.",
+    "Printed clearance, dimensional shrinkage, stiffness, loads, wiring and fastener tightening have not been physically tested.",
+    "This is a focused interface check, not a continuous motion solver, slicer preview or certification."
+  ]
+}

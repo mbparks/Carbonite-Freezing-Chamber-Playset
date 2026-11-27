@@ -1,0 +1,3 @@
+# Optional CAD/document toolchain. Repository/CI checks need only stdlib.
+-c constraints.txt
+-r source/requirements.txt

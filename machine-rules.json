@@ -1,0 +1,14 @@
+{
+  "checked_date": "2026-11-26",
+  "target": "bambulab",
+  "rules": [
+    {
+      "url": "https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/",
+      "rule": "H2S nominal build volume 340 x 320 x 340 mm",
+      "measured_design_evidence": "Every distinct printed part has all extents <=202 mm; orient and check brim/support/exclusions in actual slicer.",
+      "status": "pass_for_nominal_geometry_only"
+    }
+  ],
+  "actual_nozzle_plate_filament": "unknown",
+  "slicer_preview": "not_checked"
+}

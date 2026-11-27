@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "01_wall_corners",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:38.979425+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 49906.89695973243,
+        "bounding_box_mm": {
+          "min": [
+            -35.05533905932738,
+            0.0,
+            0.0
+          ],
+          "max": [
+            35.05533905932738,
+            9.5,
+            196.0
+          ],
+          "size": [
+            70.11067811865476,
+            9.5,
+            196.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 49906.89695972939,
+          "bounding_box_mm": {
+            "min": [
+              -35.05533905932401,
+              0.0,
+              0.0
+            ],
+            "max": [
+              35.055339059327004,
+              9.500000000000124,
+              196.0
+            ],
+            "size": [
+              70.11067811865101,
+              9.500000000000124,
+              196.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 3.041350282728672e-09,
+          "maximum_bound_error_mm": 3.367972567502875e-12,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1544,
+          "assembled_vertex_count": 736,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 736,
+          "triangles": 1496,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 49907.10009595685,
+          "bounding_box_mm": {
+            "min": [
+              -35.05533905932738,
+              0.0,
+              0.0
+            ],
+            "max": [
+              35.05533905932738,
+              9.5,
+              196.0
+            ],
+            "size": [
+              70.11067811865476,
+              9.5,
+              196.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 4.0703036411978455e-06
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 736,
+        "triangles": 1496,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 49907.10051071486,
+        "bounding_box_mm": {
+          "min": [
+            -35.05533981323242,
+            0.0,
+            0.0
+          ],
+          "max": [
+            35.05533981323242,
+            9.5,
+            196.0
+          ],
+          "size": [
+            70.11067962646484,
+            9.5,
+            196.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/01_wall_corners.step",
+      "role": "solid_cad",
+      "bytes": 141337,
+      "sha256": "243981ac344a0142da82794099a2cac226b47175d58331e799613205520897e4"
+    },
+    {
+      "path": "fabrication/stl/01_wall_corners.stl",
+      "role": "prototype_mesh",
+      "bytes": 74884,
+      "sha256": "8985d82a952a29fa72ec89e6273e9f0341ba93955c60632b1a96dbe1f31794e6"
+    },
+    {
+      "path": "previews/parts/01_wall_corners.svg",
+      "role": "undimensioned_preview",
+      "bytes": 14017,
+      "sha256": "8e11de3102308dc2f6eb8abdbad478fe0dd626e93d3e4274306ce4257599d8a9"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 49906.89695973243,
+    "bounding_box_mm": {
+      "min": [
+        -35.05533905932738,
+        0.0,
+        0.0
+      ],
+      "max": [
+        35.05533905932738,
+        9.5,
+        196.0
+      ],
+      "size": [
+        70.11067811865476,
+        9.5,
+        196.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

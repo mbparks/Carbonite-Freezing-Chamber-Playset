@@ -1,0 +1,163 @@
+{
+  "revision": "R2",
+  "scope": "Document consistency only; nominal fasteners remain physically unverified",
+  "scenery_source_sha256": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+  "hardware_schedule_sha256": "d745588104401e7ef977475c6267fe3e62a230adb4a3f4820f14a8134c7d60b6",
+  "checks": [
+    {
+      "schedule_ref": "H39",
+      "joint": "Pier feet to deck",
+      "quantity": 8,
+      "grip_mm": 12.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H40",
+      "joint": "Pier top arms to drum",
+      "quantity": 8,
+      "grip_mm": 16.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H41",
+      "joint": "Ordinary hood seam bolts",
+      "quantity": 4,
+      "grip_mm": 12.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H42",
+      "joint": "Shared hood/bridge bolts",
+      "quantity": 4,
+      "grip_mm": 52.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H49",
+      "joint": "Hanging canisters",
+      "quantity": 4,
+      "grip_mm": 38.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H50",
+      "joint": "Hose-loop lugs",
+      "quantity": 4,
+      "grip_mm": 12.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H51",
+      "joint": "Static claw center join",
+      "quantity": 2,
+      "grip_mm": 10.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H38",
+      "joint": "Stair front to deck",
+      "quantity": 2,
+      "grip_mm": 23.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H52",
+      "joint": "Stair-to-balcony stepped joins",
+      "quantity": 4,
+      "grip_mm": 10.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H53",
+      "joint": "Balcony center join",
+      "quantity": 2,
+      "grip_mm": 10.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H43",
+      "joint": "Balcony rear rail feet",
+      "quantity": 4,
+      "grip_mm": 10.0,
+      "status": "consistent_with_scenic_interface_record"
+    },
+    {
+      "schedule_ref": "H54",
+      "joint": "Rear leg tie rods",
+      "quantity": 2,
+      "grip_mm": 308.0,
+      "status": "consistent_with_scenic_interface_record"
+    }
+  ],
+  "shared_hood_seams": "4 short and4 long bolts; no duplicate count",
+  "guard_sheet_top_z_mm": 349.5,
+  "claw_bottom_z_mm": 354,
+  "claw_gap_mm": 4.5,
+  "physical_verification": "not_run",
+  "balcony_rail_mounts": {
+    "local_x_mm": [
+      -42,
+      42
+    ],
+    "world_x_mm": [
+      -122,
+      -38,
+      38,
+      122
+    ],
+    "world_y_mm": 290,
+    "quantity_and_stack": "unchanged"
+  },
+  "hood_pier_base_mounts": {
+    "local_holes_mm": [
+      [
+        -7,
+        -10
+      ],
+      [
+        -7,
+        10
+      ]
+    ],
+    "local_x_direction": "radially outward",
+    "center_and_wire_ports_xy_mm": [
+      [
+        -175,
+        -90
+      ],
+      [
+        -175,
+        90
+      ],
+      [
+        175,
+        -90
+      ],
+      [
+        175,
+        90
+      ]
+    ]
+  },
+  "console_mounts": {
+    "origin_mm": [
+      -165,
+      -35,
+      210
+    ],
+    "wire_feedthrough_xy_mm": [
+      -165,
+      -35
+    ],
+    "deck_holes_xy_mm": [
+      [
+        -175,
+        -35
+      ],
+      [
+        -155,
+        -35
+      ]
+    ]
+  }
+}

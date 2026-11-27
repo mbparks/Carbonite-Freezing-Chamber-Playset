@@ -1,0 +1,1412 @@
+{
+  "items": [
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          -175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -152.78388844269253
+      },
+      "base_xyz": [
+        -175,
+        -90,
+        210
+      ],
+      "xyz": [
+        -225,
+        -120,
+        135
+      ],
+      "rotation": [
+        0,
+        0,
+        -152.78388844269253
+      ],
+      "delta": [
+        -50,
+        -30,
+        -75
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        627.837324142456,
+        1008.537483215332
+      ],
+      "origin_anchor": [
+        770.8540678024292,
+        843.7839031219482
+      ],
+      "bbox": [
+        530.9877276420593,
+        800.2208709716797,
+        724.6868848800659,
+        1216.8540954589844
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          -175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 152.78388844269253
+      },
+      "base_xyz": [
+        -175,
+        90,
+        210
+      ],
+      "xyz": [
+        -225,
+        120,
+        135
+      ],
+      "rotation": [
+        0,
+        0,
+        152.78388844269253
+      ],
+      "delta": [
+        -50,
+        30,
+        -75
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        908.0632925033569,
+        804.2886257171631
+      ],
+      "origin_anchor": [
+        974.8044490814209,
+        695.1301574707031
+      ],
+      "bbox": [
+        823.2411861419678,
+        572.1641540527344,
+        992.8854703903198,
+        1036.4130020141602
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -27.216111557307478
+      },
+      "base_xyz": [
+        175,
+        -90,
+        210
+      ],
+      "xyz": [
+        225,
+        -120,
+        135
+      ],
+      "rotation": [
+        0,
+        0,
+        -27.216111557307478
+      ],
+      "delta": [
+        50,
+        -30,
+        -75
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1491.935634613037,
+        1239.8754835128784
+      ],
+      "origin_anchor": [
+        1425.1944065093994,
+        1018.9651012420654
+      ],
+      "bbox": [
+        1407.1134567260742,
+        1007.7510833740234,
+        1576.7576694488525,
+        1471.9998836517334
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 27.216111557307478
+      },
+      "base_xyz": [
+        175,
+        90,
+        210
+      ],
+      "xyz": [
+        225,
+        120,
+        135
+      ],
+      "rotation": [
+        0,
+        0,
+        27.216111557307478
+      ],
+      "delta": [
+        50,
+        30,
+        -75
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1772.1615314483643,
+        1035.6266498565674
+      ],
+      "origin_anchor": [
+        1629.1448593139648,
+        870.3114032745361
+      ],
+      "bbox": [
+        1675.3120422363281,
+        827.3099899291992,
+        1869.0110206604004,
+        1243.9432382583618
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_NE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        45,
+        45,
+        445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        45,
+        65
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1623.041296005249,
+        434.93194580078125
+      ],
+      "origin_anchor": [
+        1471.4435577392578,
+        594.3877220153809
+      ],
+      "bbox": [
+        1352.1025657653809,
+        269.0376281738281,
+        1893.9800262451172,
+        600.826358795166
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_NW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        -45,
+        45,
+        445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        45,
+        65
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1096.2345600128174,
+        293.89429092407227
+      ],
+      "origin_anchor": [
+        1133.418846130371,
+        503.89108657836914
+      ],
+      "bbox": [
+        825.2957582473755,
+        127.99997329711914,
+        1367.1732902526855,
+        459.7886085510254
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_SW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        -45,
+        -45,
+        445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -45,
+        65
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        776.9575595855713,
+        526.6063690185547
+      ],
+      "origin_anchor": [
+        928.5553693771362,
+        653.21044921875
+      ],
+      "bbox": [
+        506.0188293457031,
+        360.7119560241699,
+        1047.8963613510132,
+        692.5006866455078
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        45,
+        -45,
+        445
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        -45,
+        65
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1303.764295578003,
+        667.6440238952637
+      ],
+      "origin_anchor": [
+        1266.5800094604492,
+        743.7069892883301
+      ],
+      "bbox": [
+        1032.8255653381348,
+        501.74970626831055,
+        1574.703025817871,
+        833.5383892059326
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          145.0,
+          0.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145.0,
+        0.0,
+        376
+      ],
+      "xyz": [
+        175.0,
+        0.0,
+        376
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1567.0756816864014,
+        772.6839065551758
+      ],
+      "origin_anchor": [
+        1504.1483402252197,
+        755.8368682861328
+      ],
+      "bbox": [
+        1521.1196422576904,
+        745.4272270202637,
+        1613.0317211151123,
+        799.9406814575195
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          8.878689293818311e-15,
+          145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        8.878689293818311e-15,
+        145.0,
+        376
+      ],
+      "xyz": [
+        8.878689293818311e-15,
+        175.0,
+        376
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        30,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1422.4699974060059,
+        512.2570037841797
+      ],
+      "origin_anchor": [
+        1384.332275390625,
+        540.0546073913574
+      ],
+      "bbox": [
+        1370.729684829712,
+        487.5554084777832,
+        1474.2103099822998,
+        536.9585990905762
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -145.0,
+          1.7757378587636622e-14,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        -145.0,
+        1.7757378587636622e-14,
+        376
+      ],
+      "xyz": [
+        -175.0,
+        1.7757378587636622e-14,
+        376
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        -30,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        832.923173904419,
+        576.13525390625
+      ],
+      "origin_anchor": [
+        895.8505153656006,
+        592.982292175293
+      ],
+      "bbox": [
+        786.967134475708,
+        548.8785743713379,
+        878.8792133331299,
+        603.3919334411621
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -2.663606788145493e-14,
+          -145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      },
+      "base_xyz": [
+        -2.663606788145493e-14,
+        -145.0,
+        376
+      ],
+      "xyz": [
+        -2.663606788145493e-14,
+        -175.0,
+        376
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "delta": [
+        0,
+        -30,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        977.5288581848145,
+        836.5622043609619
+      ],
+      "origin_anchor": [
+        1015.666651725769,
+        808.7646007537842
+      ],
+      "bbox": [
+        925.7885456085205,
+        811.8606090545654,
+        1029.2691707611084,
+        861.2637519836426
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          140.0592448119149,
+          37.528761539865506,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        140.0592448119149,
+        37.528761539865506,
+        382
+      ],
+      "xyz": [
+        185.0592448119149,
+        82.52876153986551,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1693.0912971496582,
+        790.981388092041
+      ],
+      "origin_anchor": [
+        1541.493558883667,
+        708.3866119384766
+      ],
+      "bbox": [
+        1677.9315948486328,
+        783.1845283508301,
+        1708.251142501831,
+        798.7783432006836
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          61.27964795240142,
+          131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        61.27964795240142,
+        131.41462912031423,
+        382
+      ],
+      "xyz": [
+        106.27964795240142,
+        176.41462912031423,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1647.1983432769775,
+        659.7479820251465
+      ],
+      "origin_anchor": [
+        1495.6006050109863,
+        577.153205871582
+      ],
+      "bbox": [
+        1632.0384979248047,
+        651.9511222839355,
+        1662.358045578003,
+        667.5449371337891
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -61.279647952401405,
+          131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -61.279647952401405,
+        131.41462912031426,
+        382
+      ],
+      "xyz": [
+        -106.2796479524014,
+        176.41462912031426,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1201.3383865356445,
+        540.3815269470215
+      ],
+      "origin_anchor": [
+        1238.5228157043457,
+        508.32786560058594
+      ],
+      "bbox": [
+        1186.1786842346191,
+        532.5846672058105,
+        1216.4982318878174,
+        548.1784820556641
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -140.05924481191488,
+          37.52876153986555,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -140.05924481191488,
+        37.52876153986555,
+        382
+      ],
+      "xyz": [
+        -185.05924481191488,
+        82.52876153986554,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        916.7386293411255,
+        583.1348419189453
+      ],
+      "origin_anchor": [
+        953.9229869842529,
+        551.0811805725098
+      ],
+      "bbox": [
+        901.5788555145264,
+        575.3379821777344,
+        931.8984031677246,
+        590.9317970275879
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 4,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -140.0592448119149,
+          -37.52876153986551,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -140.0592448119149,
+        -37.52876153986551,
+        382
+      ],
+      "xyz": [
+        -185.0592448119149,
+        -82.52876153986551,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        706.9075584411621,
+        736.0748291015625
+      ],
+      "origin_anchor": [
+        858.5052967071533,
+        620.6283569335938
+      ],
+      "bbox": [
+        691.7477130889893,
+        728.2779693603516,
+        722.0672607421875,
+        743.8717842102051
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 5,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -61.279647952401376,
+          -131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -61.279647952401376,
+        -131.41462912031426,
+        382
+      ],
+      "xyz": [
+        -106.27964795240138,
+        -176.41462912031426,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        752.8005838394165,
+        867.3082828521729
+      ],
+      "origin_anchor": [
+        904.3983221054077,
+        751.8618583679199
+      ],
+      "bbox": [
+        737.6408100128174,
+        859.5114231109619,
+        767.9603576660156,
+        875.1052379608154
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 6,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          61.27964795240144,
+          -131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        61.27964795240144,
+        -131.41462912031423,
+        382
+      ],
+      "xyz": [
+        106.27964795240143,
+        -176.41462912031423,
+        337
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        -45,
+        -45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1198.6604690551758,
+        986.674690246582
+      ],
+      "origin_anchor": [
+        1161.4761114120483,
+        820.687198638916
+      ],
+      "bbox": [
+        1183.500623703003,
+        978.8778305053711,
+        1213.8201713562012,
+        994.4716453552246
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          102.5304832720494,
+          102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      "base_xyz": [
+        102.5304832720494,
+        102.53048327204938,
+        350
+      ],
+      "xyz": [
+        147.5304832720494,
+        147.53048327204937,
+        270
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "delta": [
+        45,
+        45,
+        -80
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1697.0058917999268,
+        825.200891494751
+      ],
+      "origin_anchor": [
+        1545.4081535339355,
+        665.5900001525879
+      ],
+      "bbox": [
+        1664.3752098083496,
+        777.7796745300293,
+        1729.636573791504,
+        872.6220607757568
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          -102.53048327204938,
+          102.5304832720494,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 135
+      },
+      "base_xyz": [
+        -102.53048327204938,
+        102.5304832720494,
+        350
+      ],
+      "xyz": [
+        -147.53048327204937,
+        147.5304832720494,
+        270
+      ],
+      "rotation": [
+        0,
+        0,
+        135
+      ],
+      "delta": [
+        -45,
+        45,
+        -80
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1078.0923128128052,
+        659.5041275024414
+      ],
+      "origin_anchor": [
+        1115.276598930359,
+        550.434398651123
+      ],
+      "bbox": [
+        1045.461630821228,
+        612.0829582214355,
+        1110.7229948043823,
+        706.9253921508789
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          -102.53048327204941,
+          -102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 225
+      },
+      "base_xyz": [
+        -102.53048327204941,
+        -102.53048327204938,
+        350
+      ],
+      "xyz": [
+        -147.53048327204942,
+        -147.53048327204937,
+        270
+      ],
+      "rotation": [
+        0,
+        0,
+        225
+      ],
+      "delta": [
+        -45,
+        -45,
+        -80
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        702.9929637908936,
+        932.9036235809326
+      ],
+      "origin_anchor": [
+        854.5907020568848,
+        740.4410362243652
+      ],
+      "bbox": [
+        670.3622817993164,
+        885.4824066162109,
+        735.6236457824707,
+        980.3247928619385
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          102.53048327204937,
+          -102.53048327204941,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 315
+      },
+      "base_xyz": [
+        102.53048327204937,
+        -102.53048327204941,
+        350
+      ],
+      "xyz": [
+        147.53048327204937,
+        -147.53048327204942,
+        270
+      ],
+      "rotation": [
+        0,
+        0,
+        315
+      ],
+      "delta": [
+        45,
+        -45,
+        -80
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1321.9066143035889,
+        1098.6003398895264
+      ],
+      "origin_anchor": [
+        1284.7221851348877,
+        855.5966854095459
+      ],
+      "bbox": [
+        1289.2759323120117,
+        1051.1791229248047,
+        1354.537296295166,
+        1146.0215091705322
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          83.16858327090169,
+          118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 55
+      },
+      "base_xyz": [
+        83.16858327090169,
+        118.7770464219038,
+        350
+      ],
+      "xyz": [
+        128.1685832709017,
+        163.7770464219038,
+        225
+      ],
+      "rotation": [
+        0,
+        0,
+        55
+      ],
+      "delta": [
+        45,
+        45,
+        -125
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1677.0463943481445,
+        891.6933059692383
+      ],
+      "origin_anchor": [
+        1525.4486560821533,
+        633.061695098877
+      ],
+      "bbox": [
+        1648.4018325805664,
+        856.5159797668457,
+        1705.6909561157227,
+        926.870584487915
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          -83.16858327090169,
+          118.77704642190379,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 125
+      },
+      "base_xyz": [
+        -83.16858327090169,
+        118.77704642190379,
+        350
+      ],
+      "xyz": [
+        -128.1685832709017,
+        163.77704642190378,
+        225
+      ],
+      "rotation": [
+        0,
+        0,
+        125
+      ],
+      "delta": [
+        -45,
+        45,
+        -125
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1139.3590450286865,
+        747.7426528930664
+      ],
+      "origin_anchor": [
+        1176.543402671814,
+        539.652156829834
+      ],
+      "bbox": [
+        1127.7900695800781,
+        709.1594696044922,
+        1150.928020477295,
+        786.3258361816406
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          -83.16858327090172,
+          -118.77704642190378,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 235
+      },
+      "base_xyz": [
+        -83.16858327090172,
+        -118.77704642190378,
+        350
+      ],
+      "xyz": [
+        -128.1685832709017,
+        -163.77704642190378,
+        225
+      ],
+      "rotation": [
+        0,
+        0,
+        235
+      ],
+      "delta": [
+        -45,
+        -45,
+        -125
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        722.9524612426758,
+        1051.2497425079346
+      ],
+      "origin_anchor": [
+        874.550199508667,
+        759.7664833068848
+      ],
+      "bbox": [
+        694.3078279495239,
+        1016.0724639892578,
+        751.5970230102539,
+        1086.4270210266113
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          83.16858327090168,
+          -118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 305
+      },
+      "base_xyz": [
+        83.16858327090168,
+        -118.7770464219038,
+        350
+      ],
+      "xyz": [
+        128.16858327090168,
+        -163.7770464219038,
+        225
+      ],
+      "rotation": [
+        0,
+        0,
+        305
+      ],
+      "delta": [
+        45,
+        -45,
+        -125
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1260.6398105621338,
+        1195.2004432678223
+      ],
+      "origin_anchor": [
+        1223.45552444458,
+        853.1761169433594
+      ],
+      "bbox": [
+        1249.0708351135254,
+        1156.617259979248,
+        1272.2087860107422,
+        1233.7836027145386
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

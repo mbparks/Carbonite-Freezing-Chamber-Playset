@@ -1,0 +1,7 @@
+cadquery==2.7.0
+ezdxf==1.4.5
+numpy
+reportlab>=4
+Pillow
+pypdf
+# Blender 4.3.2 was used as a separate executable for optional previews.

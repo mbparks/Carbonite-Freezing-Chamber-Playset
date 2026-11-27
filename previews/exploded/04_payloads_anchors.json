@@ -1,0 +1,216 @@
+{
+  "items": [
+    {
+      "name": "40_han_figure_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/40_han_figure_tray.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          205
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        0,
+        0
+      ],
+      "xyz": [
+        -80,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        613.6315584182739,
+        962.6067638397217
+      ],
+      "origin_anchor": [
+        613.6315584182739,
+        962.6067638397217
+      ],
+      "bbox": [
+        324.0006923675537,
+        811.3057136535645,
+        903.2623529434204,
+        1113.907814025879
+      ]
+    },
+    {
+      "name": "41_carbonite_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/41_carbonite_tray.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          0,
+          70
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        140,
+        0,
+        0
+      ],
+      "xyz": [
+        140,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        1786.369800567627,
+        1132.221269607544
+      ],
+      "origin_anchor": [
+        1786.369800567627,
+        1132.221269607544
+      ],
+      "bbox": [
+        1496.7390060424805,
+        961.2547397613525,
+        2076.000738143921,
+        1303.1878232955933
+      ]
+    },
+    {
+      "name": "42_figure_back_support",
+      "instance": 0,
+      "stl": "fabrication/stl/42_figure_back_support.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          27,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        27,
+        5
+      ],
+      "xyz": [
+        -80,
+        52,
+        30
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        25,
+        25
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        706.0291528701782,
+        506.36816024780273
+      ],
+      "origin_anchor": [
+        661.6071939468384,
+        693.8045501708984
+      ],
+      "bbox": [
+        604.7471523284912,
+        296.8081474304199,
+        807.3110818862915,
+        715.9281730651855
+      ]
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_carbonite_block_stylized.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          0,
+          75
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        140,
+        0,
+        5
+      ],
+      "xyz": [
+        140,
+        0,
+        55
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        50
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        1772.1548080444336,
+        631.7353248596191
+      ],
+      "origin_anchor": [
+        1772.1548080444336,
+        877.5535583496094
+      ],
+      "bbox": [
+        1608.6822509765625,
+        311.6800308227539,
+        1935.6275081634521,
+        951.7906665802002
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

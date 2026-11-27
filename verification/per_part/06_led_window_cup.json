@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "06_led_window_cup",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:52.977172+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 1319.8200000000006,
+        "bounding_box_mm": {
+          "min": [
+            -9.0,
+            -13.0,
+            0.0
+          ],
+          "max": [
+            9.0,
+            13.0,
+            10.0
+          ],
+          "size": [
+            18.0,
+            26.0,
+            10.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 1319.8200000000006,
+          "bounding_box_mm": {
+            "min": [
+              -9.0,
+              -13.0,
+              0.0
+            ],
+            "max": [
+              9.0,
+              13.0,
+              10.0
+            ],
+            "size": [
+              18.0,
+              26.0,
+              10.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 0.0,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 200,
+          "assembled_vertex_count": 64,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 64,
+          "triangles": 124,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 1319.8200000000002,
+          "bounding_box_mm": {
+            "min": [
+              -9.0,
+              -13.0,
+              0.0
+            ],
+            "max": [
+              9.0,
+              13.0,
+              10.0
+            ],
+            "size": [
+              18.0,
+              26.0,
+              10.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 3.4455255329246707e-16
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 64,
+        "triangles": 124,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 1319.819999556541,
+        "bounding_box_mm": {
+          "min": [
+            -9.0,
+            -13.0,
+            0.0
+          ],
+          "max": [
+            9.0,
+            13.0,
+            10.0
+          ],
+          "size": [
+            18.0,
+            26.0,
+            10.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/06_led_window_cup.step",
+      "role": "solid_cad",
+      "bytes": 120268,
+      "sha256": "0f99b8ad3922743db0be5d982f298ddfd6e15ac57f19259064ea37f801464e20"
+    },
+    {
+      "path": "fabrication/stl/06_led_window_cup.stl",
+      "role": "prototype_mesh",
+      "bytes": 6284,
+      "sha256": "30a1f6aa608d8be8de170b3e41cd5c1617ba0429f80e691bcbf930bd5cfd5e1e"
+    },
+    {
+      "path": "previews/parts/06_led_window_cup.svg",
+      "role": "undimensioned_preview",
+      "bytes": 7173,
+      "sha256": "9354186149396e326637aad05e1bd71c63a900944149f8c51da45d5005c9fc92"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 1319.8200000000006,
+    "bounding_box_mm": {
+      "min": [
+        -9.0,
+        -13.0,
+        0.0
+      ],
+      "max": [
+        9.0,
+        13.0,
+        10.0
+      ],
+      "size": [
+        18.0,
+        26.0,
+        10.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

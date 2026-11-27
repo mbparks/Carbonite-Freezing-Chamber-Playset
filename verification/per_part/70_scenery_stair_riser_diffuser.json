@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "70_scenery_stair_riser_diffuser",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:55.678136+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 948.0,
+        "bounding_box_mm": {
+          "min": [
+            -39.5,
+            -5.0,
+            0.0
+          ],
+          "max": [
+            39.5,
+            5.0,
+            1.2
+          ],
+          "size": [
+            79.0,
+            10.0,
+            1.2
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 948.0,
+          "bounding_box_mm": {
+            "min": [
+              -39.5,
+              -5.0,
+              0.0
+            ],
+            "max": [
+              39.5,
+              5.0,
+              1.2
+            ],
+            "size": [
+              79.0,
+              10.0,
+              1.2
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 0.0,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 24,
+          "assembled_vertex_count": 8,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 8,
+          "triangles": 12,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 948.0,
+          "bounding_box_mm": {
+            "min": [
+              -39.5,
+              -5.0,
+              0.0
+            ],
+            "max": [
+              39.5,
+              5.0,
+              1.2
+            ],
+            "size": [
+              79.0,
+              10.0,
+              1.2
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.0
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 8,
+        "triangles": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 948.0000376701356,
+        "bounding_box_mm": {
+          "min": [
+            -39.5,
+            -5.0,
+            0.0
+          ],
+          "max": [
+            39.5,
+            5.0,
+            1.2000000476837158
+          ],
+          "size": [
+            79.0,
+            10.0,
+            1.2000000476837158
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/70_scenery_stair_riser_diffuser.step",
+      "role": "solid_cad",
+      "bytes": 15472,
+      "sha256": "0928bfdbccbf3f357850b4476cfc02bf503800f0b5a6ddc4c656aa1c66e65dc2"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "role": "prototype_mesh",
+      "bytes": 684,
+      "sha256": "2a1617a457a2d288aa45225d64f3bca1d200f54bd9cd0bf191d3666afcff1d02"
+    },
+    {
+      "path": "previews/parts/70_scenery_stair_riser_diffuser.svg",
+      "role": "undimensioned_preview",
+      "bytes": 1459,
+      "sha256": "cceb09c29cb78d09bf1e4ff994bc3b1c48ce7d3a57887df20aae137c8d5613a5"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 948.0,
+    "bounding_box_mm": {
+      "min": [
+        -39.5,
+        -5.0,
+        0.0
+      ],
+      "max": [
+        39.5,
+        5.0,
+        1.2
+      ],
+      "size": [
+        79.0,
+        10.0,
+        1.2
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

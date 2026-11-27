@@ -1,0 +1,1152 @@
+{
+  "items": [
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_illuminated_stair.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          125,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        125,
+        210
+      ],
+      "xyz": [
+        0,
+        90,
+        255
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -35,
+        45
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1083.0096244812012,
+        749.6182441711426
+      ],
+      "origin_anchor": [
+        1120.567274093628,
+        819.6448802947998
+      ],
+      "bbox": [
+        926.6472816467285,
+        589.8481369018555,
+        1239.3719673156738,
+        909.3884944915771
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          129.2,
+          216
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        129.2,
+        216
+      ],
+      "xyz": [
+        0,
+        49.19999999999999,
+        261
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        974.1998434066772,
+        909.9684715270996
+      ],
+      "origin_anchor": [
+        1060.045838356018,
+        945.9510803222656
+      ],
+      "bbox": [
+        892.8199052810669,
+        883.1031799316406,
+        1055.5797815322876,
+        936.8337631225586
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          149.2,
+          231
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        149.2,
+        231
+      ],
+      "xyz": [
+        0,
+        69.19999999999999,
+        276
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        995.6613063812256,
+        862.6694202423096
+      ],
+      "origin_anchor": [
+        1081.5073013305664,
+        898.6520290374756
+      ],
+      "bbox": [
+        914.2813682556152,
+        835.8041286468506,
+        1077.041244506836,
+        889.5347595214844
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          169.2,
+          246
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        169.2,
+        246
+      ],
+      "xyz": [
+        0,
+        89.19999999999999,
+        291
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1017.1228408813477,
+        815.3703689575195
+      ],
+      "origin_anchor": [
+        1102.9688358306885,
+        851.3530254364014
+      ],
+      "bbox": [
+        935.7429027557373,
+        788.5050773620605,
+        1098.502779006958,
+        842.2357082366943
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          189.2,
+          261
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        189.2,
+        261
+      ],
+      "xyz": [
+        0,
+        109.19999999999999,
+        306
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1038.584303855896,
+        768.0713653564453
+      ],
+      "origin_anchor": [
+        1124.4302988052368,
+        804.0539741516113
+      ],
+      "bbox": [
+        957.2043657302856,
+        741.2060737609863,
+        1119.9642419815063,
+        794.9366569519043
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 4,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          209.2,
+          276
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        209.2,
+        276
+      ],
+      "xyz": [
+        0,
+        129.2,
+        321
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1060.045838356018,
+        720.7723617553711
+      ],
+      "origin_anchor": [
+        1145.891833305359,
+        756.7549705505371
+      ],
+      "bbox": [
+        978.6659002304077,
+        693.9070701599121,
+        1141.4257764816284,
+        747.6376533508301
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 5,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          229.2,
+          291
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        229.2,
+        291
+      ],
+      "xyz": [
+        0,
+        149.2,
+        336
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -80,
+        45
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1081.5073013305664,
+        673.4733581542969
+      ],
+      "origin_anchor": [
+        1167.3532962799072,
+        709.4558715820312
+      ],
+      "bbox": [
+        1000.127363204956,
+        646.6079711914062,
+        1162.8873109817505,
+        700.3386497497559
+      ]
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        270,
+        294
+      ],
+      "xyz": [
+        -110,
+        270,
+        379
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -30,
+        0,
+        85
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        986.9439125061035,
+        458.5918426513672
+      ],
+      "origin_anchor": [
+        1048.2625007629395,
+        652.7948379516602
+      ],
+      "bbox": [
+        796.6009140014648,
+        382.16943740844727,
+        1177.286982536316,
+        535.0142478942871
+      ]
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        270,
+        294
+      ],
+      "xyz": [
+        110,
+        270,
+        379
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        0,
+        85
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1436.6133213043213,
+        545.9713935852051
+      ],
+      "origin_anchor": [
+        1375.2947330474854,
+        716.3435935974121
+      ],
+      "bbox": [
+        1246.2703227996826,
+        469.54898834228516,
+        1626.95631980896,
+        622.3937034606934
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        250.2,
+        285
+      ],
+      "xyz": [
+        -110,
+        205.2,
+        370
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -30,
+        -45,
+        85
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        916.7648077011108,
+        514.5027160644531
+      ],
+      "origin_anchor": [
+        1026.3717412948608,
+        674.6617317199707
+      ],
+      "bbox": [
+        773.0443239212036,
+        475.9524345397949,
+        1060.485291481018,
+        553.053092956543
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        250.2,
+        285
+      ],
+      "xyz": [
+        110,
+        205.2,
+        370
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        -45,
+        85
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1366.4342880249023,
+        601.8821716308594
+      ],
+      "origin_anchor": [
+        1353.4040451049805,
+        738.2104873657227
+      ],
+      "bbox": [
+        1222.7138042449951,
+        563.3318901062012,
+        1510.1547718048096,
+        640.4325485229492
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_join_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          282,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        282,
+        290
+      ],
+      "xyz": [
+        0,
+        282,
+        330
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1224.6555805206299,
+        581.1301231384277
+      ],
+      "origin_anchor": [
+        1224.6555805206299,
+        666.9125556945801
+      ],
+      "bbox": [
+        1178.3089399337769,
+        563.9988899230957,
+        1271.0021495819092,
+        598.2614517211914
+      ]
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "source_placement": {
+        "xyz": [
+          -30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -30,
+        245,
+        290
+      ],
+      "xyz": [
+        -30,
+        245,
+        330
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1123.6332178115845,
+        595.0618743896484
+      ],
+      "origin_anchor": [
+        1123.6332178115845,
+        680.8443069458008
+      ],
+      "bbox": [
+        1094.30251121521,
+        575.2565383911133,
+        1152.963924407959,
+        614.8673057556152
+      ]
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "source_placement": {
+        "xyz": [
+          30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        30,
+        245,
+        290
+      ],
+      "xyz": [
+        30,
+        245,
+        330
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1246.2703227996826,
+        618.8926696777344
+      ],
+      "origin_anchor": [
+        1246.2703227996826,
+        704.6751022338867
+      ],
+      "bbox": [
+        1216.9395446777344,
+        599.0873336791992,
+        1275.6009578704834,
+        638.6981010437012
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        -8
+      ],
+      "xyz": [
+        -138,
+        280,
+        -48
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        940.4439926147461,
+        1336.3314628601074
+      ],
+      "origin_anchor": [
+        940.4439926147461,
+        1250.549077987671
+      ],
+      "bbox": [
+        887.4545574188232,
+        1310.284686088562,
+        993.433427810669,
+        1362.3782396316528
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        -8
+      ],
+      "xyz": [
+        138,
+        280,
+        -48
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1504.5747756958008,
+        1445.9530234336853
+      ],
+      "origin_anchor": [
+        1504.5747756958008,
+        1360.170602798462
+      ],
+      "bbox": [
+        1451.585340499878,
+        1419.90624666214,
+        1557.5642108917236,
+        1471.9998002052307
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        -2
+      ],
+      "xyz": [
+        -138,
+        280,
+        -2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        940.4439926147461,
+        1085.4179859161377
+      ],
+      "origin_anchor": [
+        940.4439926147461,
+        1085.4179859161377
+      ],
+      "bbox": [
+        909.2737197875977,
+        915.1834487915039,
+        971.6142654418945,
+        1255.6525230407715
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        146
+      ],
+      "xyz": [
+        -138,
+        280,
+        186
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        940.4439926147461,
+        682.2407722473145
+      ],
+      "origin_anchor": [
+        940.4439926147461,
+        768.0232048034668
+      ],
+      "bbox": [
+        909.2737197875977,
+        512.0061874389648,
+        971.6143369674683,
+        852.4752616882324
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        -2
+      ],
+      "xyz": [
+        138,
+        280,
+        -2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1504.5747756958008,
+        1195.0395107269287
+      ],
+      "origin_anchor": [
+        1504.5747756958008,
+        1195.0395107269287
+      ],
+      "bbox": [
+        1473.4045028686523,
+        1024.8050212860107,
+        1535.7450485229492,
+        1365.2740478515625
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        146
+      ],
+      "xyz": [
+        138,
+        280,
+        186
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        40
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1504.5747756958008,
+        791.8622970581055
+      ],
+      "origin_anchor": [
+        1504.5747756958008,
+        877.644681930542
+      ],
+      "bbox": [
+        1473.4045028686523,
+        621.6277122497559,
+        1535.7450485229492,
+        962.0968341827393
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        290,
+        300
+      ],
+      "xyz": [
+        -110,
+        290,
+        455
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -30,
+        0,
+        155
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1008.4054470062256,
+        213.99335861206055
+      ],
+      "origin_anchor": [
+        1069.7239637374878,
+        558.3154678344727
+      ],
+      "bbox": [
+        855.8755159378052,
+        127.99978256225586,
+        1160.935378074646,
+        299.98693466186523
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        290,
+        300
+      ],
+      "xyz": [
+        110,
+        290,
+        455
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        0,
+        155
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1458.0748558044434,
+        301.3728141784668
+      ],
+      "origin_anchor": [
+        1396.7562675476074,
+        621.8642234802246
+      ],
+      "bbox": [
+        1305.5449962615967,
+        215.3792381286621,
+        1610.60471534729,
+        387.3663902282715
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

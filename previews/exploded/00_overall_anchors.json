@@ -1,0 +1,9316 @@
+{
+  "items": [
+    {
+      "name": "01_wall_front_back",
+      "instance": 0,
+      "stl": "fabrication/stl/01_wall_front_back.stl",
+      "source_placement": {
+        "xyz": [
+          -70,
+          -170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -70,
+        -170,
+        6
+      ],
+      "xyz": [
+        -100,
+        -265,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -30,
+        -95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        632.6319873332977,
+        1978.1817868351936
+      ],
+      "origin_anchor": [
+        725.5078732967377,
+        1954.3126970529556
+      ],
+      "bbox": [
+        554.234504699707,
+        1845.669001340866,
+        711.0294163227081,
+        2110.694609582424
+      ]
+    },
+    {
+      "name": "01_wall_front_back",
+      "instance": 1,
+      "stl": "fabrication/stl/01_wall_front_back.stl",
+      "source_placement": {
+        "xyz": [
+          70,
+          -170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        70,
+        -170,
+        6
+      ],
+      "xyz": [
+        100,
+        -265,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        30,
+        -95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        848.9183485507965,
+        2023.402750492096
+      ],
+      "origin_anchor": [
+        876.9083261489868,
+        1985.9673455357552
+      ],
+      "bbox": [
+        770.5208659172058,
+        1890.8899277448654,
+        927.3157238960266,
+        2155.9154987335205
+      ]
+    },
+    {
+      "name": "01_wall_front_back",
+      "instance": 2,
+      "stl": "fabrication/stl/01_wall_front_back.stl",
+      "source_placement": {
+        "xyz": [
+          -70,
+          170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        -70,
+        170,
+        6
+      ],
+      "xyz": [
+        -100,
+        265,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        -30,
+        95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        963.740873336792,
+        1778.1131714582443
+      ],
+      "origin_anchor": [
+        935.750949382782,
+        1827.2758275270462
+      ],
+      "bbox": [
+        885.3434979915619,
+        1645.6004232168198,
+        1042.138409614563,
+        1910.6259569525719
+      ]
+    },
+    {
+      "name": "01_wall_front_back",
+      "instance": 3,
+      "stl": "fabrication/stl/01_wall_front_back.stl",
+      "source_placement": {
+        "xyz": [
+          70,
+          170,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        70,
+        170,
+        6
+      ],
+      "xyz": [
+        100,
+        265,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        30,
+        95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1180.0272345542908,
+        1823.3340978622437
+      ],
+      "origin_anchor": [
+        1087.1513485908508,
+        1858.9305132627487
+      ],
+      "bbox": [
+        1101.6298055648804,
+        1690.821349620819,
+        1258.4247708320618,
+        1955.8469206094742
+      ]
+    },
+    {
+      "name": "01_wall_sides",
+      "instance": 0,
+      "stl": "fabrication/stl/01_wall_sides.stl",
+      "source_placement": {
+        "xyz": [
+          190,
+          -60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        190,
+        -60,
+        6
+      ],
+      "xyz": [
+        285,
+        -90,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        95,
+        -30,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1152.1485686302185,
+        1998.7177848815918
+      ],
+      "origin_anchor": [
+        1068.4966921806335,
+        1971.5701043605804
+      ],
+      "bbox": [
+        1109.034526348114,
+        1859.7689270973206,
+        1195.2627182006836,
+        2137.66660541296
+      ]
+    },
+    {
+      "name": "01_wall_sides",
+      "instance": 1,
+      "stl": "fabrication/stl/01_wall_sides.stl",
+      "source_placement": {
+        "xyz": [
+          190,
+          60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        190,
+        60,
+        6
+      ],
+      "xyz": [
+        285,
+        90,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        95,
+        30,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1266.6531443595886,
+        1929.529756307602
+      ],
+      "origin_anchor": [
+        1144.83300447464,
+        1925.4447892308235
+      ],
+      "bbox": [
+        1223.5389947891235,
+        1790.5808985233307,
+        1309.7672939300537,
+        2068.47857683897
+      ]
+    },
+    {
+      "name": "01_wall_sides",
+      "instance": 2,
+      "stl": "fabrication/stl/01_wall_sides.stl",
+      "source_placement": {
+        "xyz": [
+          -190,
+          -60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -90
+      },
+      "base_xyz": [
+        -190,
+        -60,
+        6
+      ],
+      "xyz": [
+        -285,
+        -90,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        -90
+      ],
+      "delta": [
+        -95,
+        -30,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        546.0061311721802,
+        1871.9861656427383
+      ],
+      "origin_anchor": [
+        667.8262174129486,
+        1887.7983838319778
+      ],
+      "bbox": [
+        502.8919279575348,
+        1733.037307858467,
+        589.120227098465,
+        2010.9349861741066
+      ]
+    },
+    {
+      "name": "01_wall_sides",
+      "instance": 3,
+      "stl": "fabrication/stl/01_wall_sides.stl",
+      "source_placement": {
+        "xyz": [
+          -190,
+          60,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -90
+      },
+      "base_xyz": [
+        -190,
+        60,
+        6
+      ],
+      "xyz": [
+        -285,
+        90,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        -90
+      ],
+      "delta": [
+        -95,
+        30,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        660.51065325737,
+        1802.7981370687485
+      ],
+      "origin_anchor": [
+        744.1625833511353,
+        1841.673031449318
+      ],
+      "bbox": [
+        617.3965036869049,
+        1663.8492792844772,
+        703.6247491836548,
+        1941.7469576001167
+      ]
+    },
+    {
+      "name": "01_wall_corners",
+      "instance": 0,
+      "stl": "fabrication/stl/01_wall_corners.stl",
+      "source_placement": {
+        "xyz": [
+          165,
+          145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 135
+      },
+      "base_xyz": [
+        165,
+        145,
+        6
+      ],
+      "xyz": [
+        260,
+        240,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        135
+      ],
+      "delta": [
+        95,
+        95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1334.4057440757751,
+        1867.82605946064
+      ],
+      "origin_anchor": [
+        1171.236777305603,
+        1888.725683093071
+      ],
+      "bbox": [
+        1317.5989151000977,
+        1737.2344434261322,
+        1351.2125730514526,
+        1998.4177500009537
+      ]
+    },
+    {
+      "name": "01_wall_corners",
+      "instance": 1,
+      "stl": "fabrication/stl/01_wall_corners.stl",
+      "source_placement": {
+        "xyz": [
+          -165,
+          145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 225
+      },
+      "base_xyz": [
+        -165,
+        145,
+        6
+      ],
+      "xyz": [
+        -260,
+        240,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        225
+      ],
+      "delta": [
+        -95,
+        95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        779.3257534503937,
+        1751.7706006765366
+      ],
+      "origin_anchor": [
+        821.6288030147552,
+        1815.6300485134125
+      ],
+      "bbox": [
+        735.2552354335785,
+        1630.8693587779999,
+        823.3962178230286,
+        1872.6717680692673
+      ]
+    },
+    {
+      "name": "01_wall_corners",
+      "instance": 2,
+      "stl": "fabrication/stl/01_wall_corners.stl",
+      "source_placement": {
+        "xyz": [
+          -165,
+          -145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 315
+      },
+      "base_xyz": [
+        -165,
+        -145,
+        6
+      ],
+      "xyz": [
+        -260,
+        -240,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        315
+      ],
+      "delta": [
+        -95,
+        -95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        478.25353145599365,
+        1933.6897879838943
+      ],
+      "origin_anchor": [
+        641.4224982261658,
+        1924.5175644755363
+      ],
+      "bbox": [
+        461.44670248031616,
+        1803.0981719493866,
+        495.06036043167114,
+        2064.281478524208
+      ]
+    },
+    {
+      "name": "01_wall_corners",
+      "instance": 3,
+      "stl": "fabrication/stl/01_wall_corners.stl",
+      "source_placement": {
+        "xyz": [
+          165,
+          -145,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      "base_xyz": [
+        165,
+        -145,
+        6
+      ],
+      "xyz": [
+        260,
+        -240,
+        11
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "delta": [
+        95,
+        -95,
+        5
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1033.3335757255554,
+        2049.7453585267067
+      ],
+      "origin_anchor": [
+        991.0304188728333,
+        1997.6131245493889
+      ],
+      "bbox": [
+        989.2630577087402,
+        1928.844153881073,
+        1077.40398645401,
+        2170.6466004252434
+      ]
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "instance": 0,
+      "stl": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "source_placement": {
+        "xyz": [
+          -34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -34,
+        100,
+        6
+      ],
+      "xyz": [
+        -34,
+        135,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        955.4393291473389,
+        1921.5114042162895
+      ],
+      "origin_anchor": [
+        933.1746339797974,
+        1970.1465219259262
+      ],
+      "bbox": [
+        931.8386793136597,
+        1907.5290858745575,
+        979.0399789810181,
+        1935.4936853051186
+      ]
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "instance": 1,
+      "stl": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "source_placement": {
+        "xyz": [
+          34,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        34,
+        100,
+        6
+      ],
+      "xyz": [
+        34,
+        135,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1028.9767026901245,
+        1936.8864595890045
+      ],
+      "origin_anchor": [
+        1006.7119002342224,
+        1985.5215772986412
+      ],
+      "bbox": [
+        1005.3760528564453,
+        1922.9042157530785,
+        1052.5773525238037,
+        1950.8688151836395
+      ]
+    },
+    {
+      "name": "11_thrust_stool",
+      "instance": 0,
+      "stl": "fabrication/stl/11_thrust_stool.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        6
+      ],
+      "xyz": [
+        0,
+        135,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        992.2080159187317,
+        1928.6125898361206
+      ],
+      "origin_anchor": [
+        969.9432134628296,
+        1977.2477075457573
+      ],
+      "bbox": [
+        957.8566431999207,
+        1910.5393067002296,
+        1026.5593886375427,
+        1946.6858729720116
+      ]
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "instance": 0,
+      "stl": "fabrication/stl/12_thrust_support_plate.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          16
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        16
+      ],
+      "xyz": [
+        0,
+        135,
+        46
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        992.2080159187317,
+        1919.817104935646
+      ],
+      "origin_anchor": [
+        969.9432134628296,
+        1968.4522226452827
+      ],
+      "bbox": [
+        957.8566431999207,
+        1904.6756252646446,
+        1026.5593886375427,
+        1934.9585473537445
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 0,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        100,
+        6
+      ],
+      "xyz": [
+        -60,
+        135,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        927.3221611976624,
+        1848.2007086277008
+      ],
+      "origin_anchor": [
+        905.0573587417603,
+        1896.8358635902405
+      ],
+      "bbox": [
+        908.8741421699524,
+        1768.6178535223007,
+        945.7700729370117,
+        1927.783563733101
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 1,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        100,
+        130
+      ],
+      "xyz": [
+        -60,
+        135,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        927.3221611976624,
+        1691.0549253225327
+      ],
+      "origin_anchor": [
+        905.0573587417603,
+        1751.4173686504364
+      ],
+      "bbox": [
+        908.8741421699524,
+        1611.4721447229385,
+        945.7700729370117,
+        1770.6377804279327
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 2,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          100,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        100,
+        6
+      ],
+      "xyz": [
+        60,
+        135,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1057.0939779281616,
+        1875.3332644701004
+      ],
+      "origin_anchor": [
+        1034.8291754722595,
+        1923.968344926834
+      ],
+      "bbox": [
+        1038.6459589004517,
+        1795.7504838705063,
+        1075.541889667511,
+        1954.9160450696945
+      ]
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "instance": 3,
+      "stl": "fabrication/stl/13_motor_tower_post_half.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          100,
+          130
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        100,
+        130
+      ],
+      "xyz": [
+        60,
+        135,
+        170
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1057.0939779281616,
+        1718.1874811649323
+      ],
+      "origin_anchor": [
+        1034.8291754722595,
+        1778.549924492836
+      ],
+      "bbox": [
+        1038.6459589004517,
+        1638.6047005653381,
+        1075.541889667511,
+        1797.7702617645264
+      ]
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/14_tower_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -60,
+        115,
+        109
+      ],
+      "xyz": [
+        -60,
+        150,
+        149
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        936.864173412323,
+        1757.9985409975052
+      ],
+      "origin_anchor": [
+        914.5993709564209,
+        1818.360909819603
+      ],
+      "bbox": [
+        925.2228498458862,
+        1730.1830649375916,
+        948.5054969787598,
+        1785.8138680458069
+      ]
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "instance": 1,
+      "stl": "fabrication/stl/14_tower_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          60,
+          115,
+          109
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        60,
+        115,
+        109
+      ],
+      "xyz": [
+        60,
+        150,
+        149
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1066.6359901428223,
+        1785.1310223340988
+      ],
+      "origin_anchor": [
+        1044.3711876869202,
+        1845.4934656620026
+      ],
+      "bbox": [
+        1054.9946665763855,
+        1757.3156952857971,
+        1078.277313709259,
+        1812.9464983940125
+      ]
+    },
+    {
+      "name": "15_z_motor_mount",
+      "instance": 0,
+      "stl": "fabrication/stl/15_z_motor_mount.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          254
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        254
+      ],
+      "xyz": [
+        0,
+        135,
+        294
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        992.2080159187317,
+        1628.393828868866
+      ],
+      "origin_anchor": [
+        969.9432134628296,
+        1688.7561976909637
+      ],
+      "bbox": [
+        897.4237382411957,
+        1597.5169092416763,
+        1086.992347240448,
+        1659.2705994844437
+      ]
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "instance": 0,
+      "stl": "fabrication/stl/16_z_top_rod_bridge.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          214
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        214
+      ],
+      "xyz": [
+        0,
+        135,
+        254
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        993.1622385978699,
+        1671.208217740059
+      ],
+      "origin_anchor": [
+        970.8974361419678,
+        1731.5705865621567
+      ],
+      "bbox": [
+        902.6400446891785,
+        1641.0978138446808,
+        1083.6844325065613,
+        1701.318547129631
+      ]
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "instance": 0,
+      "stl": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "source_placement": {
+        "xyz": [
+          -14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -14,
+        100,
+        21
+      ],
+      "xyz": [
+        -14,
+        135,
+        51
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        977.068018913269,
+        1910.201646387577
+      ],
+      "origin_anchor": [
+        954.803216457367,
+        1958.8367640972137
+      ],
+      "bbox": [
+        965.4903173446655,
+        1902.2517651319504,
+        988.6457204818726,
+        1918.1514531373978
+      ]
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "instance": 1,
+      "stl": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "source_placement": {
+        "xyz": [
+          14,
+          100,
+          21
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        14,
+        100,
+        21
+      ],
+      "xyz": [
+        14,
+        135,
+        51
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        30
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        1007.3481202125549,
+        1916.5325164794922
+      ],
+      "origin_anchor": [
+        985.0833177566528,
+        1965.1676341891289
+      ],
+      "bbox": [
+        995.7704186439514,
+        1908.5827097296715,
+        1018.9257144927979,
+        1924.4823977351189
+      ]
+    },
+    {
+      "name": "18_lift_yoke",
+      "instance": 0,
+      "stl": "fabrication/stl/18_lift_yoke.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          178
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        178
+      ],
+      "xyz": [
+        0,
+        35,
+        218
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        957.8566431999207,
+        1731.8276315927505
+      ],
+      "origin_anchor": [
+        935.5919480323792,
+        1792.1900004148483
+      ],
+      "bbox": [
+        863.1359875202179,
+        1672.983095049858,
+        1052.5773525238037,
+        1790.672093629837
+      ]
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "instance": 0,
+      "stl": "fabrication/stl/19_t8_nut_adapter.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          188
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        188
+      ],
+      "xyz": [
+        0,
+        135,
+        228
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        992.2080159187317,
+        1705.7939618825912
+      ],
+      "origin_anchor": [
+        969.9432134628296,
+        1766.156330704689
+      ],
+      "bbox": [
+        961.0373139381409,
+        1691.9880360364914,
+        1023.3787178993225,
+        1719.599887728691
+      ]
+    },
+    {
+      "name": "20_pickup_dowel",
+      "instance": 0,
+      "stl": "fabrication/stl/20_pickup_dowel.stl",
+      "source_placement": {
+        "xyz": [
+          -15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -15,
+        0,
+        201
+      ],
+      "xyz": [
+        -15,
+        35,
+        241
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        912.3729228973389,
+        1724.4219034910202
+      ],
+      "origin_anchor": [
+        890.1081204414368,
+        1784.784346818924
+      ],
+      "bbox": [
+        908.0790281295776,
+        1718.204841017723,
+        916.6668176651001,
+        1730.6391149759293
+      ]
+    },
+    {
+      "name": "20_pickup_dowel",
+      "instance": 1,
+      "stl": "fabrication/stl/20_pickup_dowel.stl",
+      "source_placement": {
+        "xyz": [
+          15,
+          0,
+          201
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        15,
+        0,
+        201
+      ],
+      "xyz": [
+        15,
+        35,
+        241
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        35,
+        40
+      ],
+      "color": "#dca35a",
+      "guide": true,
+      "group": "Z lift",
+      "anchor": [
+        944.8158502578735,
+        1731.2050610780716
+      ],
+      "origin_anchor": [
+        922.5510478019714,
+        1791.5675044059753
+      ],
+      "bbox": [
+        940.5219554901123,
+        1724.9879240989685,
+        949.1097450256348,
+        1737.4221980571747
+      ]
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "instance": 0,
+      "stl": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "source_placement": {
+        "xyz": [
+          -160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -160,
+        -78,
+        6
+      ],
+      "xyz": [
+        -160,
+        -133,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        648.6943960189819,
+        1967.303566634655
+      ],
+      "origin_anchor": [
+        683.6819350719452,
+        1981.3447073101997
+      ],
+      "bbox": [
+        614.0885889530182,
+        1917.5123423337936,
+        683.300256729126,
+        2017.0948654413223
+      ]
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "instance": 1,
+      "stl": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "source_placement": {
+        "xyz": [
+          160,
+          -78,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        160,
+        -78,
+        6
+      ],
+      "xyz": [
+        160,
+        -133,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        994.75257396698,
+        2039.657011628151
+      ],
+      "origin_anchor": [
+        1029.740059375763,
+        2053.6981523036957
+      ],
+      "bbox": [
+        960.1468205451965,
+        1989.8657873272896,
+        1029.358434677124,
+        2089.4483104348183
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 0,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -62,
+        39
+      ],
+      "xyz": [
+        0,
+        -117,
+        69
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        831.9016635417938,
+        1986.1893355846405
+      ],
+      "origin_anchor": [
+        866.8891489505768,
+        2000.2304390072823
+      ],
+      "bbox": [
+        808.4918797016144,
+        1971.5769216418266,
+        855.3115010261536,
+        2000.8017122745514
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 1,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -62,
+        61
+      ],
+      "xyz": [
+        0,
+        -117,
+        91
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        831.9016635417938,
+        1973.2892885804176
+      ],
+      "origin_anchor": [
+        866.8891489505768,
+        1987.3304292559624
+      ],
+      "bbox": [
+        808.4918797016144,
+        1958.6768746376038,
+        855.3115010261536,
+        1987.9017025232315
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 2,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -94,
+        39
+      ],
+      "xyz": [
+        0,
+        -149,
+        69
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        811.5453064441681,
+        1998.489424586296
+      ],
+      "origin_anchor": [
+        846.532791852951,
+        2012.5305652618408
+      ],
+      "bbox": [
+        788.1354689598083,
+        1983.8770106434822,
+        834.9551439285278,
+        2013.10183852911
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 3,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -94,
+        61
+      ],
+      "xyz": [
+        0,
+        -149,
+        91
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        811.5453064441681,
+        1985.5893775820732
+      ],
+      "origin_anchor": [
+        846.532791852951,
+        1999.630518257618
+      ],
+      "bbox": [
+        788.1354689598083,
+        1970.9770008921623,
+        834.9551439285278,
+        2000.201791524887
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 4,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -62,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -62,
+        39
+      ],
+      "xyz": [
+        110,
+        -117,
+        69
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        950.8591890335083,
+        2011.0608637332916
+      ],
+      "origin_anchor": [
+        985.8466744422913,
+        2025.1019671559334
+      ],
+      "bbox": [
+        927.4494051933289,
+        1996.4484497904778,
+        974.2689728736877,
+        2025.6732404232025
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 5,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -62,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -62,
+        61
+      ],
+      "xyz": [
+        110,
+        -117,
+        91
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        950.8591890335083,
+        1998.1608167290688
+      ],
+      "origin_anchor": [
+        985.8466744422913,
+        2012.2018828988075
+      ],
+      "bbox": [
+        927.4494051933289,
+        1983.5484027862549,
+        974.2689728736877,
+        2012.7731561660767
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 6,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -94,
+          39
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -94,
+        39
+      ],
+      "xyz": [
+        110,
+        -149,
+        69
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        930.5028319358826,
+        2023.3609527349472
+      ],
+      "origin_anchor": [
+        965.4903173446655,
+        2037.402018904686
+      ],
+      "bbox": [
+        907.0929408073425,
+        2008.7485387921333,
+        953.912615776062,
+        2037.973292171955
+      ]
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "instance": 7,
+      "stl": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          -94,
+          61
+        ],
+        "rx": 180,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        -94,
+        61
+      ],
+      "xyz": [
+        110,
+        -149,
+        91
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        930.5028319358826,
+        2010.4609057307243
+      ],
+      "origin_anchor": [
+        965.4903173446655,
+        2024.502046406269
+      ],
+      "bbox": [
+        907.0929408073425,
+        1995.8484545350075,
+        953.912615776062,
+        2025.0733196735382
+      ]
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "instance": 0,
+      "stl": "fabrication/stl/32_two_station_shuttle.stl",
+      "source_placement": {
+        "xyz": [
+          55,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        55,
+        0,
+        0
+      ],
+      "xyz": [
+        55,
+        -55,
+        30
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        902.5446653366089,
+        1973.1155410408974
+      ],
+      "origin_anchor": [
+        937.5321507453918,
+        1987.156681716442
+      ],
+      "bbox": [
+        738.3260428905487,
+        1901.2177363038063,
+        1066.7632341384888,
+        2045.0134202837944
+      ]
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "instance": 0,
+      "stl": "fabrication/stl/33_belt_clamp_cap.stl",
+      "source_placement": {
+        "xyz": [
+          50.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        50.5,
+        -132.33,
+        47
+      ],
+      "xyz": [
+        50.5,
+        -187.33,
+        77
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        840.5022203922272,
+        2010.7505097985268
+      ],
+      "origin_anchor": [
+        875.4897594451904,
+        2024.7916504740715
+      ],
+      "bbox": [
+        828.4156501293182,
+        1995.9934428334236,
+        852.5888442993164,
+        2025.5076512694359
+      ]
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "instance": 1,
+      "stl": "fabrication/stl/33_belt_clamp_cap.stl",
+      "source_placement": {
+        "xyz": [
+          82.5,
+          -132.33,
+          47
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        82.5,
+        -132.33,
+        47
+      ],
+      "xyz": [
+        82.5,
+        -187.33,
+        77
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        875.1080811023712,
+        2017.9858431220055
+      ],
+      "origin_anchor": [
+        910.0955128669739,
+        2032.0269837975502
+      ],
+      "bbox": [
+        863.021457195282,
+        2003.2287761569023,
+        887.1946513652802,
+        2032.7429845929146
+      ]
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "instance": 0,
+      "stl": "fabrication/stl/34_x_motor_cradle.stl",
+      "source_placement": {
+        "xyz": [
+          -108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -108,
+        -138,
+        6
+      ],
+      "xyz": [
+        -108,
+        -193,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        669.0825641155243,
+        2008.9297741651535
+      ],
+      "origin_anchor": [
+        704.0700495243073,
+        2022.9709148406982
+      ],
+      "bbox": [
+        615.1063799858093,
+        1965.4721021652222,
+        723.0587482452393,
+        2052.387520670891
+      ]
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "instance": 0,
+      "stl": "fabrication/stl/35_x_idler_pedestal.stl",
+      "source_placement": {
+        "xyz": [
+          108,
+          -138,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        108,
+        -138,
+        6
+      ],
+      "xyz": [
+        108,
+        -193,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -55,
+        30
+      ],
+      "color": "#6fa9b1",
+      "guide": true,
+      "group": "X shuttle",
+      "anchor": [
+        900.3499746322632,
+        2058.584988117218
+      ],
+      "origin_anchor": [
+        935.3374600410461,
+        2072.6261287927628
+      ],
+      "bbox": [
+        865.9986019134521,
+        2019.9889689683914,
+        934.7013473510742,
+        2097.1810817718506
+      ]
+    },
+    {
+      "name": "40_han_figure_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/40_han_figure_tray.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          205
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        205
+      ],
+      "xyz": [
+        -40,
+        -85,
+        700
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        -85,
+        495
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        809.0007483959198,
+        1230.129897594452
+      ],
+      "origin_anchor": [
+        906.3295841217041,
+        1787.0032042264938
+      ],
+      "bbox": [
+        740.043568611145,
+        1201.7206847667694,
+        877.9579281806946,
+        1258.5392594337463
+      ]
+    },
+    {
+      "name": "41_carbonite_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/41_carbonite_tray.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          0,
+          70
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        0,
+        70
+      ],
+      "xyz": [
+        150,
+        -85,
+        700
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        -85,
+        630
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        1014.4728183746338,
+        1268.3989107608795
+      ],
+      "origin_anchor": [
+        1025.2871632575989,
+        1965.5022770166397
+      ],
+      "bbox": [
+        945.5155849456787,
+        1235.2986633777618,
+        1083.4299445152283,
+        1301.4990836381912
+      ]
+    },
+    {
+      "name": "42_figure_back_support",
+      "instance": 0,
+      "stl": "fabrication/stl/42_figure_back_support.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          27,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        27,
+        210
+      ],
+      "xyz": [
+        -40,
+        -58,
+        705
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        -85,
+        495
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        826.1764347553253,
+        1172.2561717033386
+      ],
+      "origin_anchor": [
+        923.5052704811096,
+        1729.1294783353806
+      ],
+      "bbox": [
+        803.9752542972565,
+        1123.3015358448029,
+        848.3775615692139,
+        1221.2108075618744
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -100,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -100,
+        -4
+      ],
+      "xyz": [
+        0,
+        -100,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        842.7160084247589,
+        2198.36900010705
+      ],
+      "origin_anchor": [
+        842.7160084247589,
+        2069.3687349557877
+      ],
+      "bbox": [
+        809.5096707344055,
+        2187.0698034763336,
+        875.922292470932,
+        2209.668178111315
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 1,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -100,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        -100,
+        0,
+        -4
+      ],
+      "xyz": [
+        -100,
+        0,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        798.186457157135,
+        2137.320786714554
+      ],
+      "origin_anchor": [
+        798.186457157135,
+        2008.320540189743
+      ],
+      "bbox": [
+        772.9954719543457,
+        2123.1726557016373,
+        823.3774423599243,
+        2151.4689177274704
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 2,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -40,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -40,
+        -4
+      ],
+      "xyz": [
+        0,
+        -40,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        880.8841645717621,
+        2175.3063052892685
+      ],
+      "origin_anchor": [
+        880.8841645717621,
+        2046.3060587644577
+      ],
+      "bbox": [
+        847.677880525589,
+        2164.0071272850037,
+        914.0905022621155,
+        2186.6055205464363
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 3,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -40,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        -40,
+        0,
+        -4
+      ],
+      "xyz": [
+        -40,
+        0,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        863.0723655223846,
+        2150.8869901299477
+      ],
+      "origin_anchor": [
+        863.0723655223846,
+        2021.8867436051369
+      ],
+      "bbox": [
+        837.8813803195953,
+        2136.738933622837,
+        888.263350725174,
+        2165.035121142864
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 4,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          40,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        40,
+        -4
+      ],
+      "xyz": [
+        0,
+        40,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        931.7750573158264,
+        2144.5561200380325
+      ],
+      "origin_anchor": [
+        931.7750573158264,
+        2015.5558735132217
+      ],
+      "bbox": [
+        898.5687732696533,
+        2133.2569420337677,
+        964.9814486503601,
+        2155.8552980422974
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 5,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          40,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        40,
+        0,
+        -4
+      ],
+      "xyz": [
+        40,
+        0,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        949.5868563652039,
+        2168.9753606915474
+      ],
+      "origin_anchor": [
+        949.5868563652039,
+        2039.9751141667366
+      ],
+      "bbox": [
+        924.3958711624146,
+        2154.827229678631,
+        974.7779488563538,
+        2183.123491704464
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 6,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          100,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        100,
+        -4
+      ],
+      "xyz": [
+        0,
+        100,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        969.9432134628296,
+        2121.4934438467026
+      ],
+      "origin_anchor": [
+        969.9432134628296,
+        1992.4931973218918
+      ],
+      "bbox": [
+        936.7369294166565,
+        2110.1942658424377,
+        1003.1496047973633,
+        2132.7926218509674
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 7,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          100,
+          0,
+          -4
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        100,
+        0,
+        -4
+      ],
+      "xyz": [
+        100,
+        0,
+        -114
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        -110
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        1014.4728183746338,
+        2182.54167586565
+      ],
+      "origin_anchor": [
+        1014.4728183746338,
+        2053.5413920879364
+      ],
+      "bbox": [
+        989.2818331718445,
+        2168.3935448527336,
+        1039.663803577423,
+        2196.6897882521152
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 8,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -145,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -145,
+        198
+      ],
+      "xyz": [
+        0,
+        -145,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        814.0898644924164,
+        1521.410048007965
+      ],
+      "origin_anchor": [
+        814.0898644924164,
+        1849.774345755577
+      ],
+      "bbox": [
+        780.883526802063,
+        1510.1108700037003,
+        847.2961485385895,
+        1532.70922601223
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 9,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        -145,
+        0,
+        198
+      ],
+      "xyz": [
+        -145,
+        0,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        749.5220124721527,
+        1432.890072464943
+      ],
+      "origin_anchor": [
+        749.5220124721527,
+        1761.254370212555
+      ],
+      "bbox": [
+        724.3309736251831,
+        1418.7420159578323,
+        774.712997674942,
+        1447.0382034778595
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 10,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          -70,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        -70,
+        198
+      ],
+      "xyz": [
+        0,
+        -70,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        861.8000864982605,
+        1492.5816655158997
+      ],
+      "origin_anchor": [
+        861.8000864982605,
+        1820.9460377693176
+      ],
+      "bbox": [
+        828.5937488079071,
+        1481.2824875116348,
+        895.0063705444336,
+        1503.8809180259705
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 11,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -70,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        -70,
+        0,
+        198
+      ],
+      "xyz": [
+        -70,
+        0,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        830.6293845176697,
+        1449.8478919267654
+      ],
+      "origin_anchor": [
+        830.6293845176697,
+        1778.2122641801834
+      ],
+      "bbox": [
+        805.4383993148804,
+        1435.6998354196548,
+        855.820369720459,
+        1463.996022939682
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 12,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          70,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        70,
+        198
+      ],
+      "xyz": [
+        0,
+        70,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        950.8591890335083,
+        1438.7688040733337
+      ],
+      "origin_anchor": [
+        950.8591890335083,
+        1767.1331018209457
+      ],
+      "bbox": [
+        917.6527976989746,
+        1427.469626069069,
+        984.0654730796814,
+        1450.0679820775986
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 13,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          70,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        70,
+        0,
+        198
+      ],
+      "xyz": [
+        70,
+        0,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        982.0297837257385,
+        1481.502577662468
+      ],
+      "origin_anchor": [
+        982.0298910140991,
+        1809.86687541008
+      ],
+      "bbox": [
+        956.8387985229492,
+        1467.3544466495514,
+        1007.2208762168884,
+        1495.6507086753845
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 14,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          145,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        145,
+        198
+      ],
+      "xyz": [
+        0,
+        145,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        998.5693573951721,
+        1409.9404960870743
+      ],
+      "origin_anchor": [
+        998.5693573951721,
+        1738.3047938346863
+      ],
+      "bbox": [
+        965.363073348999,
+        1398.6413180828094,
+        1031.7757487297058,
+        1421.239674091339
+      ]
+    },
+    {
+      "name": "02_joint_strap",
+      "instance": 15,
+      "stl": "fabrication/stl/02_joint_strap.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          0,
+          198
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        145,
+        0,
+        198
+      ],
+      "xyz": [
+        145,
+        0,
+        478
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        0,
+        280
+      ],
+      "color": "#b6c1c8",
+      "guide": true,
+      "group": "Chassis / deck seams",
+      "anchor": [
+        1063.1372094154358,
+        1498.4603971242905
+      ],
+      "origin_anchor": [
+        1063.1372094154358,
+        1826.8247693777084
+      ],
+      "bbox": [
+        1037.9462242126465,
+        1484.3123406171799,
+        1088.328194618225,
+        1512.608528137207
+      ]
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "source_placement": {
+        "xyz": [
+          -126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -126,
+        85,
+        18
+      ],
+      "xyz": [
+        -286,
+        135,
+        78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -160,
+        50,
+        60
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        682.9185247421265,
+        1818.796619772911
+      ],
+      "origin_anchor": [
+        824.1407990455627,
+        1944.556012749672
+      ],
+      "bbox": [
+        602.256453037262,
+        1791.374608874321,
+        763.5806500911713,
+        1846.2185561656952
+      ]
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "instance": 1,
+      "stl": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "source_placement": {
+        "xyz": [
+          126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        126,
+        85,
+        18
+      ],
+      "xyz": [
+        286,
+        135,
+        78
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        160,
+        50,
+        60
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1301.497507095337,
+        1948.128379881382
+      ],
+      "origin_anchor": [
+        1096.6616034507751,
+        2001.534327864647
+      ],
+      "bbox": [
+        1220.8354353904724,
+        1920.7064062356949,
+        1382.1595788002014,
+        1975.550353527069
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 0,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -171,
+        58,
+        6
+      ],
+      "xyz": [
+        -331,
+        108,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        617.078447341919,
+        1862.9774451255798
+      ],
+      "origin_anchor": [
+        758.3007216453552,
+        1953.5549357533455
+      ],
+      "bbox": [
+        608.4906041622162,
+        1852.8886139392853,
+        625.6662905216217,
+        1873.0662018060684
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 1,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -171,
+        112,
+        6
+      ],
+      "xyz": [
+        -331,
+        162,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        651.42982006073,
+        1842.2210216522217
+      ],
+      "origin_anchor": [
+        792.652040719986,
+        1932.7985867857933
+      ],
+      "bbox": [
+        642.8419232368469,
+        1832.132264971733,
+        660.0176632404327,
+        1852.3097783327103
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 2,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -81,
+        58,
+        6
+      ],
+      "xyz": [
+        -241,
+        108,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        714.4072830677032,
+        1883.326843380928
+      ],
+      "origin_anchor": [
+        855.6295573711395,
+        1973.9043712615967
+      ],
+      "bbox": [
+        705.8194398880005,
+        1873.2380867004395,
+        722.995126247406,
+        1893.4156373143196
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 3,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -81,
+        112,
+        6
+      ],
+      "xyz": [
+        -241,
+        162,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        748.7586557865143,
+        1862.5704199075699
+      ],
+      "origin_anchor": [
+        889.9809300899506,
+        1953.1479477882385
+      ],
+      "bbox": [
+        740.1708126068115,
+        1852.4816632270813,
+        757.346498966217,
+        1872.6592510938644
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 4,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        81,
+        58,
+        6
+      ],
+      "xyz": [
+        241,
+        108,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1235.6574296951294,
+        1992.3092424869537
+      ],
+      "origin_anchor": [
+        1030.8215260505676,
+        2010.5333253741264
+      ],
+      "bbox": [
+        1227.0695328712463,
+        1982.2204485535622,
+        1244.2452192306519,
+        2002.3980364203453
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 5,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        81,
+        112,
+        6
+      ],
+      "xyz": [
+        241,
+        162,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1270.0088024139404,
+        1971.5528935194016
+      ],
+      "origin_anchor": [
+        1065.1728987693787,
+        1989.7769019007683
+      ],
+      "bbox": [
+        1261.4209055900574,
+        1961.46409958601,
+        1278.596591949463,
+        1981.6416874527931
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 6,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        171,
+        58,
+        6
+      ],
+      "xyz": [
+        331,
+        108,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1332.9862117767334,
+        2012.658677995205
+      ],
+      "origin_anchor": [
+        1128.1504154205322,
+        2030.8826863765717
+      ],
+      "bbox": [
+        1324.398422241211,
+        2002.5698840618134,
+        1341.5741086006165,
+        2022.7474719285965
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 7,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        171,
+        112,
+        6
+      ],
+      "xyz": [
+        331,
+        162,
+        36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        160,
+        50,
+        30
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1367.3375844955444,
+        1991.9022545218468
+      ],
+      "origin_anchor": [
+        1162.5017881393433,
+        2010.1263001561165
+      ],
+      "bbox": [
+        1358.749794960022,
+        1981.8134605884552,
+        1375.9254813194275,
+        2001.9910484552383
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 0,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          -68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -68,
+        -63,
+        210
+      ],
+      "xyz": [
+        -108,
+        -103,
+        805
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        -40,
+        595
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        724.0129172801971,
+        1021.1367905139923
+      ],
+      "origin_anchor": [
+        792.7156627178192,
+        1712.5800997018814
+      ],
+      "bbox": [
+        703.4021258354187,
+        935.2381527423859,
+        744.6237623691559,
+        1107.0355772972107
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 1,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          68,
+          -63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        68,
+        -63,
+        210
+      ],
+      "xyz": [
+        108,
+        -103,
+        805
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        40,
+        -40,
+        595
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        957.6021552085876,
+        1069.97549533844
+      ],
+      "origin_anchor": [
+        939.7903561592102,
+        1743.3302849531174
+      ],
+      "bbox": [
+        936.9914174079895,
+        984.0767085552216,
+        978.2130002975464,
+        1155.8741331100464
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 2,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        68,
+        63,
+        210
+      ],
+      "xyz": [
+        108,
+        103,
+        805
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        40,
+        40,
+        595
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        1088.6463046073914,
+        990.7935559749603
+      ],
+      "origin_anchor": [
+        1019.9435591697693,
+        1694.8986798524857
+      ],
+      "bbox": [
+        1068.0354595184326,
+        904.8949182033539,
+        1109.2570424079895,
+        1076.6923427581787
+      ]
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "instance": 3,
+      "stl": "fabrication/stl/55_clear_guard_corner.stl",
+      "source_placement": {
+        "xyz": [
+          -68,
+          63,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      },
+      "base_xyz": [
+        -68,
+        63,
+        210
+      ],
+      "xyz": [
+        -108,
+        103,
+        805
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "delta": [
+        -40,
+        40,
+        595
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        855.0570130348206,
+        941.9550001621246
+      ],
+      "origin_anchor": [
+        872.8688657283783,
+        1664.1484200954437
+      ],
+      "bbox": [
+        834.4462215900421,
+        856.0563623905182,
+        875.667804479599,
+        1027.853637933731
+      ]
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "instance": 0,
+      "stl": "fabrication/stl/56_clear_guard_lid_frame.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          344
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        344
+      ],
+      "xyz": [
+        0,
+        0,
+        1019
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        675
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        863.7084782123566,
+        856.9818735122681
+      ],
+      "origin_anchor": [
+        863.7084782123566,
+        1648.5743969678879
+      ],
+      "bbox": [
+        782.4102401733398,
+        785.6293022632599,
+        1030.2489280700684,
+        876.8278360366821
+      ]
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "instance": 0,
+      "stl": "fabrication/stl/62_base_and_stair_foot.stl",
+      "source_placement": {
+        "xyz": [
+          -150,
+          -140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -150,
+        -140,
+        -8
+      ],
+      "xyz": [
+        -195,
+        -185,
+        -128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -45,
+        -120
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        577.7652561664581,
+        2201.023418456316
+      ],
+      "origin_anchor": [
+        655.0557911396027,
+        2053.1735941767693
+      ],
+      "bbox": [
+        560.5895698070526,
+        2190.22773206234,
+        594.9408888816833,
+        2211.819179356098
+      ]
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "instance": 1,
+      "stl": "fabrication/stl/62_base_and_stair_foot.stl",
+      "source_placement": {
+        "xyz": [
+          -150,
+          140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -150,
+        140,
+        -8
+      ],
+      "xyz": [
+        -195,
+        185,
+        -128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        45,
+        -120
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        813.1356418132782,
+        2058.8036999106407
+      ],
+      "origin_anchor": [
+        833.173942565918,
+        1945.5478340387344
+      ],
+      "bbox": [
+        795.960009098053,
+        2048.00795763731,
+        830.3113281726837,
+        2069.5994049310684
+      ]
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "instance": 2,
+      "stl": "fabrication/stl/62_base_and_stair_foot.stl",
+      "source_placement": {
+        "xyz": [
+          150,
+          -140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        150,
+        -140,
+        -8
+      ],
+      "xyz": [
+        195,
+        -185,
+        -128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        -45,
+        -120
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        999.5235800743103,
+        2289.204280823469
+      ],
+      "origin_anchor": [
+        979.4853329658508,
+        2121.0049465298653
+      ],
+      "bbox": [
+        982.3478937149048,
+        2278.408519923687,
+        1016.6992664337158,
+        2299.9999672174454
+      ]
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "instance": 3,
+      "stl": "fabrication/stl/62_base_and_stair_foot.stl",
+      "source_placement": {
+        "xyz": [
+          150,
+          140,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        150,
+        140,
+        -8
+      ],
+      "xyz": [
+        195,
+        185,
+        -128
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        45,
+        -120
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1234.894073009491,
+        2146.984487771988
+      ],
+      "origin_anchor": [
+        1157.6035380363464,
+        2013.3792236447334
+      ],
+      "bbox": [
+        1217.7183866500854,
+        2136.1887082457542,
+        1252.0697593688965,
+        2157.7802672982216
+      ]
+    },
+    {
+      "name": "04_base_NE",
+      "instance": 0,
+      "stl": "fabrication/stl/04_base_NE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        0
+      ],
+      "xyz": [
+        45,
+        45,
+        -75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        45,
+        -75
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        1140.427851676941,
+        2094.707526266575
+      ],
+      "origin_anchor": [
+        1063.1372094154358,
+        2013.8751342892647
+      ],
+      "bbox": [
+        983.6202263832092,
+        2037.0373502373695,
+        1297.235369682312,
+        2152.377814054489
+      ]
+    },
+    {
+      "name": "05_deck_NE",
+      "instance": 0,
+      "stl": "fabrication/stl/05_deck_NE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        50,
+        50,
+        582
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        50,
+        50,
+        380
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1157.6034307479858,
+        1321.4687258005142
+      ],
+      "origin_anchor": [
+        1071.7251062393188,
+        1775.0196158885956
+      ],
+      "bbox": [
+        992.2080159187317,
+        1259.5734000205994,
+        1322.9989528656006,
+        1383.364126086235
+      ]
+    },
+    {
+      "name": "07_grille_diffuser_NE",
+      "instance": 0,
+      "stl": "fabrication/stl/07_grille_diffuser_NE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        50,
+        50,
+        492
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        50,
+        50,
+        290
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1130.0421237945557,
+        1426.64834856987
+      ],
+      "origin_anchor": [
+        1044.1637992858887,
+        1774.6536433696747
+      ],
+      "bbox": [
+        993.0667519569397,
+        1373.6235350370407,
+        1267.0176029205322,
+        1479.6732366085052
+      ]
+    },
+    {
+      "name": "04_base_NW",
+      "instance": 0,
+      "stl": "fabrication/stl/04_base_NW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        0
+      ],
+      "xyz": [
+        -45,
+        45,
+        -75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        45,
+        -75
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        837.6268923282623,
+        2031.3982665538788
+      ],
+      "origin_anchor": [
+        857.6651930809021,
+        1970.9152355790138
+      ],
+      "bbox": [
+        680.8192670345306,
+        1973.7280160188675,
+        994.4344639778137,
+        2089.068479835987
+      ]
+    },
+    {
+      "name": "05_deck_NW",
+      "instance": 0,
+      "stl": "fabrication/stl/05_deck_NW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        -50,
+        50,
+        582
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -50,
+        50,
+        380
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        833.173942565918,
+        1253.6372989416122
+      ],
+      "origin_anchor": [
+        855.4386913776398,
+        1729.7986894845963
+      ],
+      "bbox": [
+        667.7784740924835,
+        1191.7419731616974,
+        998.5693573951721,
+        1315.532699227333
+      ]
+    },
+    {
+      "name": "07_grille_diffuser_NW",
+      "instance": 0,
+      "stl": "fabrication/stl/07_grille_diffuser_NW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        -50,
+        50,
+        492
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -50,
+        50,
+        290
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        848.3300864696503,
+        1367.7483052015305
+      ],
+      "origin_anchor": [
+        870.5948352813721,
+        1738.3640259504318
+      ],
+      "bbox": [
+        711.354660987854,
+        1314.7234916687012,
+        985.3054046630859,
+        1420.7731187343597
+      ]
+    },
+    {
+      "name": "04_base_SW",
+      "instance": 0,
+      "stl": "fabrication/stl/04_base_SW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        0
+      ],
+      "xyz": [
+        -45,
+        -45,
+        -75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -45,
+        -45,
+        -75
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        672.2314774990082,
+        2131.3365176320076
+      ],
+      "origin_anchor": [
+        749.5220124721527,
+        2036.2594723701477
+      ],
+      "bbox": [
+        515.4238522052765,
+        2073.6662298440933,
+        829.0390491485596,
+        2189.006693661213
+      ]
+    },
+    {
+      "name": "05_deck_SW",
+      "instance": 0,
+      "stl": "fabrication/stl/05_deck_SW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        -50,
+        -50,
+        582
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -50,
+        -50,
+        380
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        655.0557374954224,
+        1361.26309633255
+      ],
+      "origin_anchor": [
+        740.93416929245,
+        1798.9867180585861
+      ],
+      "bbox": [
+        489.6603226661682,
+        1299.3677705526352,
+        820.4512059688568,
+        1423.1584966182709
+      ]
+    },
+    {
+      "name": "07_grille_diffuser_SW",
+      "instance": 0,
+      "stl": "fabrication/stl/07_grille_diffuser_SW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        -50,
+        -50,
+        492
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -50,
+        -50,
+        290
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        682.6170444488525,
+        1467.878445982933
+      ],
+      "origin_anchor": [
+        768.4954762458801,
+        1800.0563979148865
+      ],
+      "bbox": [
+        545.6416189670563,
+        1414.8536324501038,
+        819.5924162864685,
+        1520.9032595157623
+      ]
+    },
+    {
+      "name": "04_base_SE",
+      "instance": 0,
+      "stl": "fabrication/stl/04_base_SE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        0
+      ],
+      "xyz": [
+        45,
+        -45,
+        -75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        45,
+        -45,
+        -75
+      ],
+      "color": "#95a5ad",
+      "guide": true,
+      "group": "Chassis",
+      "anchor": [
+        975.0323295593262,
+        2194.645758718252
+      ],
+      "origin_anchor": [
+        954.9940824508667,
+        2079.2193710803986
+      ],
+      "bbox": [
+        818.2247579097748,
+        2136.9755640625954,
+        1131.8399548530579,
+        2252.316027879715
+      ]
+    },
+    {
+      "name": "05_deck_SE",
+      "instance": 0,
+      "stl": "fabrication/stl/05_deck_SE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        50,
+        -50,
+        582
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        50,
+        -50,
+        380
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        979.4853329658508,
+        1429.094448685646
+      ],
+      "origin_anchor": [
+        957.2205305099487,
+        1844.2076444625854
+      ],
+      "bbox": [
+        814.0898644924164,
+        1367.1991229057312,
+        1144.880747795105,
+        1490.9899234771729
+      ]
+    },
+    {
+      "name": "07_grille_diffuser_SE",
+      "instance": 0,
+      "stl": "fabrication/stl/07_grille_diffuser_SE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          202
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        202
+      ],
+      "xyz": [
+        50,
+        -50,
+        492
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        50,
+        -50,
+        290
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        964.3291354179382,
+        1526.7784893512726
+      ],
+      "origin_anchor": [
+        942.0644402503967,
+        1836.3459408283234
+      ],
+      "bbox": [
+        827.3537635803223,
+        1473.7536758184433,
+        1101.3046145439148,
+        1579.8033028841019
+      ]
+    },
+    {
+      "name": "08_circular_pit_collar_right",
+      "instance": 0,
+      "stl": "fabrication/stl/08_circular_pit_collar_right.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        210
+      ],
+      "xyz": [
+        65,
+        0,
+        645
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        65,
+        0,
+        435
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1049.0785717964172,
+        1298.5024601221085
+      ],
+      "origin_anchor": [
+        978.7855982780457,
+        1793.9431220293045
+      ],
+      "bbox": [
+        929.5486092567444,
+        1251.3913214206696,
+        1103.7226796150208,
+        1332.0473581552505
+      ]
+    },
+    {
+      "name": "08_circular_pit_collar_left",
+      "instance": 0,
+      "stl": "fabrication/stl/08_circular_pit_collar_left.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        210
+      ],
+      "xyz": [
+        -65,
+        0,
+        645
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -65,
+        0,
+        435
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        763.580596446991,
+        1238.8108670711517
+      ],
+      "origin_anchor": [
+        833.8736772537231,
+        1763.6450380086899
+      ],
+      "bbox": [
+        708.9364886283875,
+        1205.2659690380096,
+        883.1106126308441,
+        1285.9220802783966
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 0,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          76.21023553303061,
+          43.99999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -60
+      },
+      "base_xyz": [
+        76.21023553303061,
+        43.99999999999999,
+        192
+      ],
+      "xyz": [
+        126.21023553303061,
+        94.0,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -60
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1102.614176273346,
+        1520.2351659536362
+      ],
+      "origin_anchor": [
+        1016.7357444763184,
+        1797.8765815496445
+      ],
+      "bbox": [
+        1086.2124681472778,
+        1510.3109925985336,
+        1119.0159916877747,
+        1530.1592648029327
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 1,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -76.21023553303061,
+          43.99999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 60
+      },
+      "base_xyz": [
+        -76.21023553303061,
+        43.99999999999999,
+        192
+      ],
+      "xyz": [
+        -126.21023553303061,
+        94.0,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        60
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        829.638683795929,
+        1463.1617069244385
+      ],
+      "origin_anchor": [
+        851.9034326076508,
+        1763.4136974811554
+      ],
+      "bbox": [
+        811.7738306522369,
+        1450.2755552530289,
+        847.503536939621,
+        1476.0477840900421
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 2,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -76.2102355330306,
+          -44.00000000000001,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      "base_xyz": [
+        -76.2102355330306,
+        -44.00000000000001,
+        192
+      ],
+      "xyz": [
+        -126.2102355330306,
+        -94.0,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        120
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        710.0450456142426,
+        1535.4247391223907
+      ],
+      "origin_anchor": [
+        795.9234237670898,
+        1797.2388863563538
+      ],
+      "bbox": [
+        693.6432838439941,
+        1525.5005657672882,
+        726.446807384491,
+        1545.3488379716873
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 3,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -44.00000000000004,
+          -76.21023553303058,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      "base_xyz": [
+        -44.00000000000004,
+        -76.21023553303058,
+        192
+      ],
+      "xyz": [
+        -94.00000000000004,
+        -126.21023553303058,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        150
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        724.3881046772003,
+        1555.08853495121
+      ],
+      "origin_anchor": [
+        810.2665364742279,
+        1816.902682185173
+      ],
+      "bbox": [
+        704.6306312084198,
+        1542.8750216960907,
+        744.1455781459808,
+        1567.3018991947174
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 4,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          44.00000000000001,
+          -76.2102355330306,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      "base_xyz": [
+        44.00000000000001,
+        -76.2102355330306,
+        192
+      ],
+      "xyz": [
+        94.0,
+        -126.2102355330306,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        210
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        927.6972413063049,
+        1597.5961834192276
+      ],
+      "origin_anchor": [
+        905.4325461387634,
+        1836.799904704094
+      ],
+      "bbox": [
+        916.2731766700745,
+        1585.9027951955795,
+        939.1213059425354,
+        1609.2895716428757
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 5,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          76.21023553303058,
+          -44.00000000000004,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      },
+      "base_xyz": [
+        76.21023553303058,
+        -44.00000000000004,
+        192
+      ],
+      "xyz": [
+        126.21023553303058,
+        -94.00000000000004,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        240
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        983.0205917358398,
+        1592.4981236457825
+      ],
+      "origin_anchor": [
+        960.7557892799377,
+        1831.7018449306488
+      ],
+      "bbox": [
+        965.1556849479675,
+        1579.6120464801788,
+        1000.8853912353516,
+        1605.384275317192
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 6,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          93.90216967044535,
+          19.959522318504895,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -78
+      },
+      "base_xyz": [
+        93.90216967044535,
+        19.959522318504895,
+        192
+      ],
+      "xyz": [
+        143.90216967044535,
+        69.9595223185049,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -78
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1106.453812122345,
+        1533.4759652614594
+      ],
+      "origin_anchor": [
+        1020.5753803253174,
+        1811.1174553632736
+      ],
+      "bbox": [
+        1087.4064803123474,
+        1521.9692140817642,
+        1125.5011439323425,
+        1544.9827164411545
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 7,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -93.90216967044535,
+          19.959522318504895,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 78
+      },
+      "base_xyz": [
+        -93.90216967044535,
+        19.959522318504895,
+        192
+      ],
+      "xyz": [
+        -143.90216967044535,
+        69.9595223185049,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        78
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        795.2130138874054,
+        1468.4020727872849
+      ],
+      "origin_anchor": [
+        817.4778163433075,
+        1768.6540633440018
+      ],
+      "bbox": [
+        775.5573034286499,
+        1455.6636661291122,
+        814.8687243461609,
+        1481.1404794454575
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 8,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          106.03801108328804,
+          49.446336623661836,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -65
+      },
+      "base_xyz": [
+        106.03801108328804,
+        49.446336623661836,
+        192
+      ],
+      "xyz": [
+        156.03801108328804,
+        99.44633662366184,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -65
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1138.3355140686035,
+        1524.885892868042
+      ],
+      "origin_anchor": [
+        1052.457082271576,
+        1802.5273829698563
+      ],
+      "bbox": [
+        1121.0235714912415,
+        1514.4747495651245,
+        1155.6474566459656,
+        1535.2969616651535
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 9,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          82.73149339882606,
+          82.73149339882605,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -45
+      },
+      "base_xyz": [
+        82.73149339882606,
+        82.73149339882605,
+        192
+      ],
+      "xyz": [
+        132.73149339882605,
+        132.73149339882605,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1134.3050122261047,
+        1506.822109222412
+      ],
+      "origin_anchor": [
+        1048.4265804290771,
+        1784.4635993242264
+      ],
+      "bbox": [
+        1115.6826496124268,
+        1495.6184476613998,
+        1152.9273748397827,
+        1518.0256962776184
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 10,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -82.73149339882605,
+          82.73149339882606,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      "base_xyz": [
+        -82.73149339882605,
+        82.73149339882606,
+        192
+      ],
+      "xyz": [
+        -132.73149339882605,
+        132.73149339882605,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        847.2249090671539,
+        1446.799710392952
+      ],
+      "origin_anchor": [
+        869.4896578788757,
+        1747.051626443863
+      ],
+      "bbox": [
+        832.2009980678558,
+        1434.3170076608658,
+        862.2487664222717,
+        1459.2823386192322
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 11,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -106.03801108328804,
+          49.44633662366184,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 65
+      },
+      "base_xyz": [
+        -106.03801108328804,
+        49.44633662366184,
+        192
+      ],
+      "xyz": [
+        -156.03801108328804,
+        99.44633662366184,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        65
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        800.8465647697449,
+        1454.3240517377853
+      ],
+      "origin_anchor": [
+        823.111367225647,
+        1754.5760422945023
+      ],
+      "bbox": [
+        782.2979629039764,
+        1441.4093643426895,
+        819.3951666355133,
+        1467.2387391328812
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 12,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -101.32497224277931,
+          -58.500000000000014,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      "base_xyz": [
+        -101.32497224277931,
+        -58.500000000000014,
+        192
+      ],
+      "xyz": [
+        -151.32497224277932,
+        -108.50000000000001,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        120
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        673.6612021923065,
+        1535.3196114301682
+      ],
+      "origin_anchor": [
+        759.5396339893341,
+        1797.1338331699371
+      ],
+      "bbox": [
+        657.2594404220581,
+        1525.3954380750656,
+        690.0629639625549,
+        1545.2437847852707
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 13,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -58.50000000000005,
+          -101.3249722427793,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      "base_xyz": [
+        -58.50000000000005,
+        -101.3249722427793,
+        192
+      ],
+      "xyz": [
+        -108.50000000000006,
+        -151.3249722427793,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        150
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        692.7309572696686,
+        1561.463549733162
+      ],
+      "origin_anchor": [
+        778.6093890666962,
+        1823.277696967125
+      ],
+      "bbox": [
+        672.9734838008881,
+        1549.2501109838486,
+        712.4884307384491,
+        1573.6769139766693
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 14,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          58.500000000000014,
+          -101.32497224277931,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      "base_xyz": [
+        58.500000000000014,
+        -101.32497224277931,
+        192
+      ],
+      "xyz": [
+        108.50000000000001,
+        -151.32497224277932,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        210
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        927.4016618728638,
+        1610.5282306671143
+      ],
+      "origin_anchor": [
+        905.1368594169617,
+        1849.7319519519806
+      ],
+      "bbox": [
+        915.9775972366333,
+        1598.8347679376602,
+        938.8257265090942,
+        1622.2216188907623
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 15,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          101.3249722427793,
+          -58.50000000000005,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      },
+      "base_xyz": [
+        101.3249722427793,
+        -58.50000000000005,
+        192
+      ],
+      "xyz": [
+        151.3249722427793,
+        -108.50000000000006,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        240
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1000.9564161300659,
+        1603.7502139806747
+      ],
+      "origin_anchor": [
+        978.6917209625244,
+        1842.953935265541
+      ],
+      "bbox": [
+        983.0916166305542,
+        1590.8640623092651,
+        1018.8213229179382,
+        1616.6362911462784
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 16,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          127.30573435631248,
+          73.49999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -60
+      },
+      "base_xyz": [
+        127.30573435631248,
+        73.49999999999999,
+        192
+      ],
+      "xyz": [
+        177.30573435631248,
+        123.49999999999999,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -60
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1176.6364932060242,
+        1520.448923110962
+      ],
+      "origin_anchor": [
+        1090.7581686973572,
+        1798.0904132127762
+      ],
+      "bbox": [
+        1160.234785079956,
+        1510.5247497558594,
+        1193.0383086204529,
+        1530.3730219602585
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 17,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          73.50000000000001,
+          127.30573435631247,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -30
+      },
+      "base_xyz": [
+        73.50000000000001,
+        127.30573435631247,
+        192
+      ],
+      "xyz": [
+        123.50000000000001,
+        177.30573435631248,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        -30
+      ],
+      "delta": [
+        50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1152.677071094513,
+        1487.6014739274979
+      ],
+      "origin_anchor": [
+        1066.7986392974854,
+        1765.2429640293121
+      ],
+      "bbox": [
+        1132.9195976257324,
+        1475.3880351781845,
+        1172.4345445632935,
+        1499.8148381710052
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 18,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -73.49999999999997,
+          127.30573435631248,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 30
+      },
+      "base_xyz": [
+        -73.49999999999997,
+        127.30573435631248,
+        192
+      ],
+      "xyz": [
+        -123.49999999999997,
+        177.30573435631248,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        30
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        885.5633854866028,
+        1431.7536354064941
+      ],
+      "origin_anchor": [
+        907.8281879425049,
+        1732.005551457405
+      ],
+      "bbox": [
+        874.1393744945526,
+        1420.060247182846,
+        896.9875037670135,
+        1443.4470236301422
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 19,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -127.30573435631248,
+          73.49999999999999,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 60
+      },
+      "base_xyz": [
+        -127.30573435631248,
+        73.49999999999999,
+        192
+      ],
+      "xyz": [
+        -177.30573435631248,
+        123.49999999999999,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        60
+      ],
+      "delta": [
+        -50,
+        50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        793.148410320282,
+        1440.269649028778
+      ],
+      "origin_anchor": [
+        815.4131591320038,
+        1740.521565079689
+      ],
+      "bbox": [
+        775.2835035324097,
+        1427.3834973573685,
+        811.013263463974,
+        1453.1557261943817
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 20,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -127.30573435631247,
+          -73.50000000000001,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 120
+      },
+      "base_xyz": [
+        -127.30573435631247,
+        -73.50000000000001,
+        192
+      ],
+      "xyz": [
+        -177.30573435631248,
+        -123.50000000000001,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        120
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        636.0227286815643,
+        1535.210907459259
+      ],
+      "origin_anchor": [
+        721.9011068344116,
+        1797.025129199028
+      ],
+      "bbox": [
+        619.6209669113159,
+        1525.2867341041565,
+        652.4244368076324,
+        1545.1350808143616
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 21,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          -73.50000000000007,
+          -127.30573435631244,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 150
+      },
+      "base_xyz": [
+        -73.50000000000007,
+        -127.30573435631244,
+        192
+      ],
+      "xyz": [
+        -123.50000000000007,
+        -177.30573435631243,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        150
+      ],
+      "delta": [
+        -50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        659.9821507930756,
+        1568.058431148529
+      ],
+      "origin_anchor": [
+        745.8605825901031,
+        1829.872578382492
+      ],
+      "bbox": [
+        640.224677324295,
+        1555.8449178934097,
+        679.7396242618561,
+        1580.2717953920364
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 22,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          73.50000000000001,
+          -127.30573435631247,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 210
+      },
+      "base_xyz": [
+        73.50000000000001,
+        -127.30573435631247,
+        192
+      ],
+      "xyz": [
+        123.50000000000001,
+        -177.30573435631248,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        210
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        927.0957827568054,
+        1623.9062696695328
+      ],
+      "origin_anchor": [
+        904.8310875892639,
+        1863.1099164485931
+      ],
+      "bbox": [
+        915.671718120575,
+        1612.2128069400787,
+        938.5198473930359,
+        1635.5995833873749
+      ]
+    },
+    {
+      "name": "06_led_window_cup",
+      "instance": 23,
+      "stl": "fabrication/stl/06_led_window_cup.stl",
+      "source_placement": {
+        "xyz": [
+          127.30573435631244,
+          -73.50000000000007,
+          192
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 240
+      },
+      "base_xyz": [
+        127.30573435631244,
+        -73.50000000000007,
+        192
+      ],
+      "xyz": [
+        177.30573435631243,
+        -123.50000000000007,
+        422
+      ],
+      "rotation": [
+        0,
+        0,
+        240
+      ],
+      "delta": [
+        50,
+        -50,
+        230
+      ],
+      "color": "#687f91",
+      "guide": true,
+      "group": "Illuminated deck",
+      "anchor": [
+        1019.5108652114868,
+        1615.3902560472488
+      ],
+      "origin_anchor": [
+        997.2460627555847,
+        1854.5939773321152
+      ],
+      "bbox": [
+        1001.6459584236145,
+        1602.5041043758392,
+        1037.3756647109985,
+        1628.2763332128525
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          -175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -152.78388844269253
+      },
+      "base_xyz": [
+        -175,
+        -90,
+        210
+      ],
+      "xyz": [
+        -275,
+        -155,
+        980
+      ],
+      "rotation": [
+        0,
+        0,
+        -152.78388844269253
+      ],
+      "delta": [
+        -100,
+        -65,
+        770
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        537.1329009532928,
+        777.5689661502838
+      ],
+      "origin_anchor": [
+        686.6249620914459,
+        1678.1967133283615
+      ],
+      "bbox": [
+        487.8308415412903,
+        669.3476438522339,
+        586.4349067211151,
+        885.7904374599457
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          -175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 152.78388844269253
+      },
+      "base_xyz": [
+        -175,
+        90,
+        210
+      ],
+      "xyz": [
+        -275,
+        155,
+        980
+      ],
+      "rotation": [
+        0,
+        0,
+        152.78388844269253
+      ],
+      "delta": [
+        -100,
+        65,
+        770
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        721.886944770813,
+        665.9334897994995
+      ],
+      "origin_anchor": [
+        788.681298494339,
+        1616.530418395996
+      ],
+      "bbox": [
+        678.1088411808014,
+        547.7292835712433,
+        765.6651020050049,
+        784.1376960277557
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          175,
+          -90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": -27.216111557307478
+      },
+      "base_xyz": [
+        175,
+        -90,
+        210
+      ],
+      "xyz": [
+        275,
+        -155,
+        980
+      ],
+      "rotation": [
+        0,
+        0,
+        -27.216111557307478
+      ],
+      "delta": [
+        100,
+        -65,
+        770
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1090.7722234725952,
+        893.3232724666595
+      ],
+      "origin_anchor": [
+        1023.9779233932495,
+        1748.730093240738
+      ],
+      "bbox": [
+        1046.9940662384033,
+        775.1190662384033,
+        1134.550380706787,
+        1011.5274786949158
+      ]
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "source_placement": {
+        "xyz": [
+          175,
+          90,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 27.216111557307478
+      },
+      "base_xyz": [
+        175,
+        90,
+        210
+      ],
+      "xyz": [
+        275,
+        155,
+        980
+      ],
+      "rotation": [
+        0,
+        0,
+        27.216111557307478
+      ],
+      "delta": [
+        100,
+        65,
+        770
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1275.5263209342957,
+        781.6877961158752
+      ],
+      "origin_anchor": [
+        1126.0342597961426,
+        1687.0637983083725
+      ],
+      "bbox": [
+        1226.2243151664734,
+        673.4664738178253,
+        1324.828326702118,
+        889.9092674255371
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_NE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        55,
+        55,
+        1310
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        55,
+        55,
+        930
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1139.1887784004211,
+        446.22451066970825
+      ],
+      "origin_anchor": [
+        1044.722557067871,
+        1545.5680340528488
+      ],
+      "bbox": [
+        1001.053512096405,
+        372.4990785121918,
+        1277.3241519927979,
+        519.9497938156128
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_NW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        -55,
+        55,
+        1310
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        55,
+        930
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        845.9586381912231,
+        384.91636514663696
+      ],
+      "origin_anchor": [
+        870.4499423503876,
+        1509.1313421726227
+      ],
+      "bbox": [
+        707.8233182430267,
+        311.1909329891205,
+        984.0940117835999,
+        458.64149928092957
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_SW.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        -55,
+        -55,
+        1310
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        -55,
+        930
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        673.4703361988068,
+        489.1403019428253
+      ],
+      "origin_anchor": [
+        767.9366111755371,
+        1571.07375562191
+      ],
+      "bbox": [
+        535.33496260643,
+        415.41486978530884,
+        811.6057097911835,
+        562.8655850887299
+      ]
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          380
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        380
+      ],
+      "xyz": [
+        55,
+        -55,
+        1310
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        55,
+        -55,
+        930
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        966.7005300521851,
+        550.4484474658966
+      ],
+      "origin_anchor": [
+        942.2092795372009,
+        1607.5105220079422
+      ],
+      "bbox": [
+        828.5651564598083,
+        476.72316431999207,
+        1104.8357963562012,
+        624.1737306118011
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          145.0,
+          0.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145.0,
+        0.0,
+        376
+      ],
+      "xyz": [
+        185.0,
+        0.0,
+        1241
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        0,
+        865
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1106.3944816589355,
+        612.7119064331055
+      ],
+      "origin_anchor": [
+        1063.1372094154358,
+        1618.0787980556488
+      ],
+      "bbox": [
+        1083.0482125282288,
+        600.9605526924133,
+        1129.7406435012817,
+        624.4632601737976
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          8.878689293818311e-15,
+          145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 90
+      },
+      "base_xyz": [
+        8.878689293818311e-15,
+        145.0,
+        376
+      ],
+      "xyz": [
+        8.878689293818311e-15,
+        185.0,
+        1241
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "delta": [
+        0,
+        40,
+        865
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1024.0148305892944,
+        499.7725784778595
+      ],
+      "origin_anchor": [
+        998.5693573951721,
+        1529.5588970184326
+      ],
+      "bbox": [
+        997.5515127182007,
+        489.12912607192993,
+        1050.4780411720276,
+        510.41603088378906
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -145.0,
+          1.7757378587636622e-14,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 180
+      },
+      "base_xyz": [
+        -145.0,
+        1.7757378587636622e-14,
+        376
+      ],
+      "xyz": [
+        -185.0,
+        1.7757378587636622e-14,
+        1241
+      ],
+      "rotation": [
+        0,
+        0,
+        180
+      ],
+      "delta": [
+        -40,
+        0,
+        865
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        706.2646865844727,
+        529.0532112121582
+      ],
+      "origin_anchor": [
+        749.5220124721527,
+        1552.5084733963013
+      ],
+      "bbox": [
+        682.9184710979462,
+        517.3017084598541,
+        729.6109020709991,
+        540.8045649528503
+      ]
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "source_placement": {
+        "xyz": [
+          -2.663606788145493e-14,
+          -145.0,
+          376
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 270
+      },
+      "base_xyz": [
+        -2.663606788145493e-14,
+        -145.0,
+        376
+      ],
+      "xyz": [
+        -2.663606788145493e-14,
+        -185.0,
+        1241
+      ],
+      "rotation": [
+        0,
+        0,
+        270
+      ],
+      "delta": [
+        0,
+        -40,
+        865
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        788.6443376541138,
+        641.9923901557922
+      ],
+      "origin_anchor": [
+        814.0898644924164,
+        1641.0284489393234
+      ],
+      "bbox": [
+        762.1810734272003,
+        631.3489377498627,
+        815.1076555252075,
+        652.6358425617218
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          140.0592448119149,
+          37.528761539865506,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        140.0592448119149,
+        37.528761539865506,
+        382
+      ],
+      "xyz": [
+        195.0592448119149,
+        92.52876153986551,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        55,
+        55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1176.1337399482727,
+        591.7339026927948
+      ],
+      "origin_anchor": [
+        1081.6675186157227,
+        1597.2591936588287
+      ],
+      "bbox": [
+        1168.4046864509583,
+        588.4005129337311,
+        1183.8627934455872,
+        595.0675904750824
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          61.27964795240142,
+          131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        61.27964795240142,
+        131.41462912031423,
+        382
+      ],
+      "xyz": [
+        116.27964795240142,
+        186.41462912031423,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        55,
+        55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1150.663161277771,
+        537.8338694572449
+      ],
+      "origin_anchor": [
+        1056.1970472335815,
+        1543.3591604232788
+      ],
+      "bbox": [
+        1142.9341077804565,
+        534.5003306865692,
+        1158.3922147750854,
+        541.1675572395325
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -61.279647952401405,
+          131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -61.279647952401405,
+        131.41462912031426,
+        382
+      ],
+      "xyz": [
+        -116.2796479524014,
+        186.41462912031426,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        899.1662085056305,
+        485.2510988712311
+      ],
+      "origin_anchor": [
+        923.6575126647949,
+        1515.6479179859161
+      ],
+      "bbox": [
+        891.437155008316,
+        481.91770911216736,
+        906.8952083587646,
+        488.5847866535187
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -140.05924481191488,
+          37.52876153986555,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -140.05924481191488,
+        37.52876153986555,
+        382
+      ],
+      "xyz": [
+        -195.05924481191488,
+        92.52876153986554,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        754.2472064495087,
+        503.52632999420166
+      ],
+      "origin_anchor": [
+        778.7385106086731,
+        1533.9231491088867
+      ],
+      "bbox": [
+        746.5181529521942,
+        500.19294023513794,
+        761.9762599468231,
+        506.86001777648926
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 4,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -140.0592448119149,
+          -37.52876153986551,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -140.0592448119149,
+        -37.52876153986551,
+        382
+      ],
+      "xyz": [
+        -195.0592448119149,
+        -92.52876153986551,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        -55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        636.5253746509552,
+        574.6583640575409
+      ],
+      "origin_anchor": [
+        730.9917032718658,
+        1562.773585319519
+      ],
+      "bbox": [
+        628.7963211536407,
+        571.3249742984772,
+        644.25448179245,
+        577.9920518398285
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 5,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -61.279647952401376,
+          -131.41462912031426,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -61.279647952401376,
+        -131.41462912031426,
+        382
+      ],
+      "xyz": [
+        -116.27964795240138,
+        -186.41462912031426,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -55,
+        -55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        661.9959533214569,
+        628.5583972930908
+      ],
+      "origin_anchor": [
+        756.4622282981873,
+        1616.673618555069
+      ],
+      "bbox": [
+        654.2668998241425,
+        625.2250075340271,
+        669.7250068187714,
+        631.8920850753784
+      ]
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "instance": 6,
+      "stl": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          61.27964795240144,
+          -131.41462912031423,
+          382
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        61.27964795240144,
+        -131.41462912031423,
+        382
+      ],
+      "xyz": [
+        116.27964795240143,
+        -186.41462912031423,
+        1232
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        55,
+        -55,
+        850
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        913.493013381958,
+        681.1411678791046
+      ],
+      "origin_anchor": [
+        889.0017628669739,
+        1644.3848609924316
+      ],
+      "bbox": [
+        905.7639598846436,
+        677.8077781200409,
+        921.2220668792725,
+        684.4747066497803
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          102.5304832720494,
+          102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 45
+      },
+      "base_xyz": [
+        102.5304832720494,
+        102.53048327204938,
+        350
+      ],
+      "xyz": [
+        157.5304832720494,
+        157.53048327204937,
+        1135
+      ],
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "delta": [
+        55,
+        55,
+        785
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1176.8989205360413,
+        655.0136208534241
+      ],
+      "origin_anchor": [
+        1082.4326992034912,
+        1584.3113511800766
+      ],
+      "bbox": [
+        1160.0757837295532,
+        631.4431130886078,
+        1193.7220573425293,
+        678.5839796066284
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          -102.53048327204938,
+          102.5304832720494,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 135
+      },
+      "base_xyz": [
+        -102.53048327204938,
+        102.5304832720494,
+        350
+      ],
+      "xyz": [
+        -157.53048327204937,
+        157.5304832720494,
+        1135
+      ],
+      "rotation": [
+        0,
+        0,
+        135
+      ],
+      "delta": [
+        -55,
+        55,
+        785
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        836.1819863319397,
+        583.7768316268921
+      ],
+      "origin_anchor": [
+        860.6732368469238,
+        1537.9460901021957
+      ],
+      "bbox": [
+        819.3588495254517,
+        560.2063238620758,
+        853.0051231384277,
+        607.3473393917084
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          -102.53048327204941,
+          -102.53048327204938,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 225
+      },
+      "base_xyz": [
+        -102.53048327204941,
+        -102.53048327204938,
+        350
+      ],
+      "xyz": [
+        -157.53048327204942,
+        -157.53048327204937,
+        1135
+      ],
+      "rotation": [
+        0,
+        0,
+        225
+      ],
+      "delta": [
+        -55,
+        -55,
+        785
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        635.760247707367,
+        704.8793137073517
+      ],
+      "origin_anchor": [
+        730.2265226840973,
+        1616.7669743299484
+      ],
+      "bbox": [
+        618.9371109008789,
+        681.3088059425354,
+        652.583384513855,
+        728.449672460556
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "source_placement": {
+        "xyz": [
+          102.53048327204937,
+          -102.53048327204941,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 315
+      },
+      "base_xyz": [
+        102.53048327204937,
+        -102.53048327204941,
+        350
+      ],
+      "xyz": [
+        157.53048327204937,
+        -157.53048327204942,
+        1135
+      ],
+      "rotation": [
+        0,
+        0,
+        315
+      ],
+      "delta": [
+        55,
+        -55,
+        785
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        976.4771819114685,
+        776.1159539222717
+      ],
+      "origin_anchor": [
+        951.9859313964844,
+        1663.1322354078293
+      ],
+      "bbox": [
+        959.6540451049805,
+        752.5455951690674,
+        993.3003187179565,
+        799.686461687088
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          83.16858327090169,
+          118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 55
+      },
+      "base_xyz": [
+        83.16858327090169,
+        118.7770464219038,
+        350
+      ],
+      "xyz": [
+        138.1685832709017,
+        173.7770464219038,
+        1090
+      ],
+      "rotation": [
+        0,
+        0,
+        55
+      ],
+      "delta": [
+        55,
+        55,
+        740
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1166.2953972816467,
+        693.6456263065338
+      ],
+      "origin_anchor": [
+        1071.8291759490967,
+        1570.170521736145
+      ],
+      "bbox": [
+        1151.6567587852478,
+        675.9132444858551,
+        1180.933928489685,
+        711.3780081272125
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          -83.16858327090169,
+          118.77704642190379,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 125
+      },
+      "base_xyz": [
+        -83.16858327090169,
+        118.77704642190379,
+        350
+      ],
+      "xyz": [
+        -138.1685832709017,
+        173.77704642190378,
+        1090
+      ],
+      "rotation": [
+        0,
+        0,
+        125
+      ],
+      "delta": [
+        -55,
+        55,
+        740
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        867.4555778503418,
+        631.1644613742828
+      ],
+      "origin_anchor": [
+        891.9468820095062,
+        1532.5608849525452
+      ],
+      "bbox": [
+        861.3615989685059,
+        612.0607256889343,
+        873.549610376358,
+        650.2681970596313
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          -83.16858327090172,
+          -118.77704642190378,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 235
+      },
+      "base_xyz": [
+        -83.16858327090172,
+        -118.77704642190378,
+        350
+      ],
+      "xyz": [
+        -138.1685832709017,
+        -173.77704642190378,
+        1090
+      ],
+      "rotation": [
+        0,
+        0,
+        235
+      ],
+      "delta": [
+        -55,
+        -55,
+        740
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        646.3637709617615,
+        764.7565007209778
+      ],
+      "origin_anchor": [
+        740.8300459384918,
+        1623.8714009523392
+      ],
+      "bbox": [
+        631.7251861095428,
+        747.0241189002991,
+        661.0024094581604,
+        782.4888825416565
+      ]
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "source_placement": {
+        "xyz": [
+          83.16858327090168,
+          -118.7770464219038,
+          350
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 305
+      },
+      "base_xyz": [
+        83.16858327090168,
+        -118.7770464219038,
+        350
+      ],
+      "xyz": [
+        138.16858327090168,
+        -173.7770464219038,
+        1090
+      ],
+      "rotation": [
+        0,
+        0,
+        305
+      ],
+      "delta": [
+        55,
+        -55,
+        740
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        945.2035903930664,
+        827.2376656532288
+      ],
+      "origin_anchor": [
+        920.7123398780823,
+        1661.481037735939
+      ],
+      "bbox": [
+        939.1096115112305,
+        808.1339299678802,
+        951.2975692749023,
+        846.3414013385773
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -145,
+        -8,
+        388
+      ],
+      "xyz": [
+        -185,
+        -8,
+        1388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        0,
+        1000
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        701.1756241321564,
+        342.14600920677185
+      ],
+      "origin_anchor": [
+        744.4329500198364,
+        1523.9198505878448
+      ],
+      "bbox": [
+        694.3053603172302,
+        319.7677433490753,
+        708.0458879470825,
+        364.5242750644684
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -145,
+        8,
+        388
+      ],
+      "xyz": [
+        -185,
+        8,
+        1388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        0,
+        1000
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        711.3538026809692,
+        335.99600195884705
+      ],
+      "origin_anchor": [
+        754.6111285686493,
+        1517.769768834114
+      ],
+      "bbox": [
+        704.4835388660431,
+        313.6175870895386,
+        718.2240664958954,
+        358.3742678165436
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145,
+        -8,
+        388
+      ],
+      "xyz": [
+        185,
+        -8,
+        1388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        0,
+        1000
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1101.305365562439,
+        425.8047044277191
+      ],
+      "origin_anchor": [
+        1058.0480933189392,
+        1589.4901752471924
+      ],
+      "bbox": [
+        1094.4350481033325,
+        403.4264385700226,
+        1108.1756830215454,
+        448.18297028541565
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145,
+        8,
+        388
+      ],
+      "xyz": [
+        185,
+        8,
+        1388
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        0,
+        1000
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1111.4835977554321,
+        419.6545481681824
+      ],
+      "origin_anchor": [
+        1068.2263255119324,
+        1583.3400934934616
+      ],
+      "bbox": [
+        1104.6132802963257,
+        397.27628231048584,
+        1118.353807926178,
+        442.03296303749084
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_left.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        422
+      ],
+      "xyz": [
+        -40,
+        0,
+        1482
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -40,
+        0,
+        1060
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        776.5577673912048,
+        259.9494159221649
+      ],
+      "origin_anchor": [
+        819.8150932788849,
+        1512.0869874954224
+      ],
+      "bbox": [
+        682.4095487594604,
+        233.73037576675415,
+        870.7059323787689,
+        286.1684560775757
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_right.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        422
+      ],
+      "xyz": [
+        40,
+        0,
+        1482
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        0,
+        1060
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1036.1014008522034,
+        314.2145276069641
+      ],
+      "origin_anchor": [
+        992.8441286087036,
+        1548.2637286186218
+      ],
+      "bbox": [
+        941.953182220459,
+        287.99548745155334,
+        1130.2496194839478,
+        340.43341875076294
+      ]
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_retracted_claw_static.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          354
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        354
+      ],
+      "xyz": [
+        0,
+        -65,
+        1494
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -65,
+        1140
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        864.9807035923004,
+        255.7756006717682
+      ],
+      "origin_anchor": [
+        906.3295841217041,
+        1567.702740430832
+      ],
+      "bbox": [
+        831.3926875591278,
+        199.99995827674866,
+        898.568719625473,
+        311.5510940551758
+      ]
+    },
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_illuminated_stair.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          125,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        125,
+        210
+      ],
+      "xyz": [
+        -270,
+        285,
+        610
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        400
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        833.8100552558899,
+        1066.7890310287476
+      ],
+      "origin_anchor": [
+        1024.0148305892944,
+        1658.429577946663
+      ],
+      "bbox": [
+        746.9774544239044,
+        980.7787835597992,
+        920.6427097320557,
+        1152.799278497696
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          129.2,
+          216
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        129.2,
+        216
+      ],
+      "xyz": [
+        -270,
+        249.2,
+        606
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        772.4864959716797,
+        1161.3067984580994
+      ],
+      "origin_anchor": [
+        988.1367444992065,
+        1725.8448898792267
+      ],
+      "bbox": [
+        729.3882787227631,
+        1146.281361579895,
+        815.5847668647766,
+        1176.3322353363037
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          149.2,
+          231
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        149.2,
+        231
+      ],
+      "xyz": [
+        -270,
+        269.2,
+        621
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        785.2092325687408,
+        1136.0283195972443
+      ],
+      "origin_anchor": [
+        1000.859534740448,
+        1700.5664110183716
+      ],
+      "bbox": [
+        742.1110153198242,
+        1121.00288271904,
+        828.3075034618378,
+        1151.0537564754486
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          169.2,
+          246
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        169.2,
+        246
+      ],
+      "xyz": [
+        -270,
+        289.2,
+        636
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        797.931969165802,
+        1110.7498407363892
+      ],
+      "origin_anchor": [
+        1013.5822176933289,
+        1675.2879321575165
+      ],
+      "bbox": [
+        754.8337519168854,
+        1095.7244038581848,
+        841.0302400588989,
+        1125.7752776145935
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          189.2,
+          261
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        189.2,
+        261
+      ],
+      "xyz": [
+        -270,
+        309.2,
+        651
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        810.6547057628632,
+        1085.471361875534
+      ],
+      "origin_anchor": [
+        1026.3049006462097,
+        1650.0093787908554
+      ],
+      "bbox": [
+        767.5564885139465,
+        1070.4457759857178,
+        853.7529766559601,
+        1100.4966497421265
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 4,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          209.2,
+          276
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        209.2,
+        276
+      ],
+      "xyz": [
+        -270,
+        329.2,
+        666
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        823.3774423599243,
+        1060.192734003067
+      ],
+      "origin_anchor": [
+        1039.0276908874512,
+        1624.7308999300003
+      ],
+      "bbox": [
+        780.2792251110077,
+        1045.1674461364746,
+        866.4756596088409,
+        1075.2181708812714
+      ]
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "instance": 5,
+      "stl": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          229.2,
+          291
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        229.2,
+        291
+      ],
+      "xyz": [
+        -270,
+        349.2,
+        681
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        120,
+        390
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        836.1001789569855,
+        1034.914255142212
+      ],
+      "origin_anchor": [
+        1051.750373840332,
+        1599.4524210691452
+      ],
+      "bbox": [
+        793.0019080638885,
+        1019.8888182640076,
+        879.1983962059021,
+        1049.9396920204163
+      ]
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        270,
+        294
+      ],
+      "xyz": [
+        -375,
+        430,
+        749
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -295,
+        160,
+        455
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        774.3313193321228,
+        907.1756899356842
+      ],
+      "origin_anchor": [
+        991.5719032287598,
+        1568.9689666032791
+      ],
+      "bbox": [
+        671.9133675098419,
+        865.4050529003143,
+        876.7492711544037,
+        948.9463269710541
+      ]
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          270,
+          294
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        270,
+        294
+      ],
+      "xyz": [
+        -165,
+        430,
+        749
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -245,
+        160,
+        455
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1001.4320254325867,
+        954.657644033432
+      ],
+      "origin_anchor": [
+        1164.6009922027588,
+        1605.1457077264786
+      ],
+      "bbox": [
+        899.0140199661255,
+        912.8870069980621,
+        1103.8499236106873,
+        996.4282810688019
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        250.2,
+        285
+      ],
+      "xyz": [
+        -375,
+        350.2,
+        720
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -295,
+        100,
+        435
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        723.1859922409058,
+        965.0523960590363
+      ],
+      "origin_anchor": [
+        978.5947322845459,
+        1580.328494310379
+      ],
+      "bbox": [
+        647.1040606498718,
+        943.3653950691223,
+        799.2678701877594,
+        986.7393970489502
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          250.2,
+          285
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        250.2,
+        285
+      ],
+      "xyz": [
+        -165,
+        350.2,
+        720
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        -245,
+        100,
+        435
+      ],
+      "color": "#edc477",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        950.286591053009,
+        1012.534499168396
+      ],
+      "origin_anchor": [
+        1151.623821258545,
+        1616.5052354335785
+      ],
+      "bbox": [
+        874.2047131061554,
+        990.8473491668701,
+        1026.368522644043,
+        1034.22150015831
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_join_strap.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          282,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        282,
+        290
+      ],
+      "xyz": [
+        -270,
+        442,
+        700
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        410
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        895.5152928829193,
+        974.3860363960266
+      ],
+      "origin_anchor": [
+        1085.7201218605042,
+        1577.753871679306
+      ],
+      "bbox": [
+        870.5151200294495,
+        965.0540351867676,
+        920.5154657363892,
+        983.7181866168976
+      ]
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "source_placement": {
+        "xyz": [
+          -30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -30,
+        245,
+        290
+      ],
+      "xyz": [
+        -300,
+        405,
+        700
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        410
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        839.5352840423584,
+        980.6521236896515
+      ],
+      "origin_anchor": [
+        1029.740059375763,
+        1584.0200334787369
+      ],
+      "bbox": [
+        823.059332370758,
+        970.1700508594513,
+        856.0111820697784,
+        991.1343455314636
+      ]
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "source_placement": {
+        "xyz": [
+          30,
+          245,
+          290
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        30,
+        245,
+        290
+      ],
+      "xyz": [
+        -240,
+        405,
+        700
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        410
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        904.4212460517883,
+        994.2184388637543
+      ],
+      "origin_anchor": [
+        1094.6260213851929,
+        1597.5862741470337
+      ],
+      "bbox": [
+        887.9452407360077,
+        983.7362170219421,
+        920.8970904350281,
+        1004.7006607055664
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        -8
+      ],
+      "xyz": [
+        -408,
+        440,
+        352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        360
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        745.0054407119751,
+        1350.889578461647
+      ],
+      "origin_anchor": [
+        935.2102160453796,
+        1895.620934665203
+      ],
+      "bbox": [
+        715.8068060874939,
+        1336.9932025671005,
+        774.2041289806366,
+        1364.7859543561935
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          -8
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        -8
+      ],
+      "xyz": [
+        -132,
+        440,
+        352
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        360
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1043.4805870056152,
+        1413.2944494485855
+      ],
+      "origin_anchor": [
+        1233.6853623390198,
+        1958.0258056521416
+      ],
+      "bbox": [
+        1014.281952381134,
+        1399.398073554039,
+        1072.6792216300964,
+        1427.190825343132
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        -2
+      ],
+      "xyz": [
+        -408,
+        440,
+        383
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        385
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        745.0054407119751,
+        1231.2711775302887
+      ],
+      "origin_anchor": [
+        935.2102160453796,
+        1805.320754647255
+      ],
+      "bbox": [
+        727.8297543525696,
+        1138.3843421936035,
+        762.1811270713806,
+        1324.157938361168
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          -138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -138,
+        280,
+        146
+      ],
+      "xyz": [
+        -408,
+        440,
+        561
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        415
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        745.0054407119751,
+        1022.525280714035
+      ],
+      "origin_anchor": [
+        935.2102160453796,
+        1631.7567974328995
+      ],
+      "bbox": [
+        727.8297543525696,
+        929.6384453773499,
+        762.1811270713806,
+        1115.4121160507202
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          -2
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        -2
+      ],
+      "xyz": [
+        -132,
+        440,
+        383
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        385
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1043.4805870056152,
+        1293.6760485172272
+      ],
+      "origin_anchor": [
+        1233.6853623390198,
+        1867.7256256341934
+      ],
+      "bbox": [
+        1026.3049006462097,
+        1200.789213180542,
+        1060.6562733650208,
+        1386.5628093481064
+      ]
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "source_placement": {
+        "xyz": [
+          138,
+          280,
+          146
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        138,
+        280,
+        146
+      ],
+      "xyz": [
+        -132,
+        440,
+        561
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -270,
+        160,
+        415
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1043.4805870056152,
+        1084.9301517009735
+      ],
+      "origin_anchor": [
+        1233.6853623390198,
+        1694.161668419838
+      ],
+      "bbox": [
+        1026.3049006462097,
+        992.0433163642883,
+        1060.6562733650208,
+        1177.8169870376587
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "source_placement": {
+        "xyz": [
+          -80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -80,
+        290,
+        300
+      ],
+      "xyz": [
+        -375,
+        450,
+        830
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -295,
+        160,
+        530
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        787.054055929184,
+        768.1424915790558
+      ],
+      "origin_anchor": [
+        1004.2945861816406,
+        1517.8904682397842
+      ],
+      "bbox": [
+        706.01025223732,
+        720.6228375434875,
+        868.0978059768677,
+        815.6619966030121
+      ]
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "source_placement": {
+        "xyz": [
+          80,
+          290,
+          300
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        80,
+        290,
+        300
+      ],
+      "xyz": [
+        -165,
+        450,
+        830
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -245,
+        160,
+        530
+      ],
+      "color": "#839993",
+      "guide": true,
+      "group": "Rear walkway",
+      "anchor": [
+        1014.1547083854675,
+        815.6244456768036
+      ],
+      "origin_anchor": [
+        1177.3236751556396,
+        1554.0671348571777
+      ],
+      "bbox": [
+        933.1109046936035,
+        768.1047916412354,
+        1095.1985120773315,
+        863.1439507007599
+      ]
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_carbonite_block_stylized.stl",
+      "source_placement": {
+        "xyz": [
+          110,
+          0,
+          75
+        ],
+        "rx": 90,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        110,
+        0,
+        75
+      ],
+      "xyz": [
+        150,
+        -85,
+        705
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "delta": [
+        40,
+        -85,
+        630
+      ],
+      "color": "#8597a6",
+      "guide": true,
+      "group": "Payloads",
+      "anchor": [
+        1009.3837022781372,
+        1205.8010697364807
+      ],
+      "origin_anchor": [
+        1020.1980471611023,
+        1902.904435992241
+      ],
+      "bbox": [
+        974.0144848823547,
+        1130.722165107727,
+        1044.752812385559,
+        1280.8798998594284
+      ]
+    },
+    {
+      "name": "70_scenery_control_console",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_control_console.stl",
+      "source_placement": {
+        "xyz": [
+          -165,
+          -35,
+          210
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -165,
+        -35,
+        210
+      ],
+      "xyz": [
+        -345,
+        -130,
+        630
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -180,
+        -95,
+        420
+      ],
+      "color": "#84a4b0",
+      "guide": true,
+      "group": "Guard / console",
+      "anchor": [
+        450.53794384002686,
+        1241.2060797214508
+      ],
+      "origin_anchor": [
+        705.6285738945007,
+        1737.9354685544968
+      ],
+      "bbox": [
+        417.8405284881592,
+        1210.3277444839478,
+        483.23530554771423,
+        1272.0844149589539
+      ]
+    }
+  ],
+  "wh": [
+    1800,
+    2500
+  ]
+}

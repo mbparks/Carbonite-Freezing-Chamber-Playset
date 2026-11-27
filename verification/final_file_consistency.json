@@ -1,0 +1,19 @@
+{
+  "revision": "R2",
+  "status": "pass",
+  "part_count": 75,
+  "source_sha256": {
+    "model.py": "afbda65faffc69559abc249f6ef828e07781d470e2902f801c469eff2715f3e6",
+    "scenery_source.py": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+    "parameters.json": "79acb9273dda7a2f55430a05666fb5134ddc1292440347b5b991edfef45d84bd"
+  },
+  "export_hashes_rechecked": 225,
+  "installed_size_mm": [
+    400.0,
+    477.0,
+    440.0
+  ],
+  "physical_prints": "not_run",
+  "firmware": "not_supplied",
+  "slicing": "not_run"
+}

@@ -1,0 +1,27 @@
+R2 ELECTRONICS AND LIGHTING CHANGE RECORD
+
+Retained automation
+Two motors, rear-guided tray elevator and hidden two-station shuttle; 135 mm visible lift, 15 mm pickup release and 110 mm index. Controller/driver architecture, pin assignment, low-voltage power distribution, limit inputs, hardware guard inhibit and STOP arrangement are unchanged. Firmware is still an implementation requirement, not an included or tested deliverable.
+
+Visible lighting revised from the official film references
+Removed the old four-square-column lighting arrangement. The same 43 installed pixels are reassigned to 24 radial floor-grille pixels, 7 hood downlights, 6 rear stair risers, 4 rear balcony-fascia apertures and 2 blue background washes. The floor stays dark with amber light through slots; the upper background receives a restrained blue accent. These are original model allocations informed by the images, not film-set lamp counts.
+
+Model-specific routing changes
+The floor cups use the collision-checked global angles listed in lighting-layout-R2.csv. Rear positions are offset to clear the Z tower, bearing housings, deck seam straps and opaque guard-foot lands. The inner band uses six pixels at r88 and two at r96; the middle and outer bands each use eight pixels. The four pipe-support feedthroughs and the console feedthrough are already included in the deck STLs. Support/wire centers remain at(+/-175,+/-90), with inward-offset foot holes local (-7,+/-10) where +X points radially outward. The console is at (-165,-35,210), its wire port at (-165,-35), and its two deck mounts at (-175,-35)/(-155,-35), clearing the chassis flange. The four floor diffuser quarters now have 1.2 mm backings plus 6.2 mm raised slot keys, for 7.4 mm total height; the 2.6 mm keys fit 3.2 mm slots and end at z209.4. Their optical performance remains untested. Fixed wiring climbs one hollow support into the accessible top of the broad hood. Rear-stair and balcony harnesses are stationary and serviced from below/rear. Blue wash positions are installed after the sightline and clearance check.
+
+Purchasing effect
+The electrical bill of materials still needs one metre of 60 LED/m bare 10 mm RGB strip, two motor drivers, two motors, one UNO R4 Minima, the same regulator, power adapter and protective parts. The 48-pixel electrical reserve and 2.88 A conservative full-white wiring allowance are retained. No extra motion motor or powered claw is specified. Wiring and removable connectors are an allowance; measure actual routes before cutting. Consult the revised scenic hardware schedule for hood, support, rear-stair and balcony fasteners rather than reusing the obsolete R1 column/gantry rows.
+
+Documentation reconciliation
+The source record and user chapter now consistently identify R2. The old 0.30 kg / 25% screw-efficiency example was replaced with the mechanical design's 0.35 kg / 30% example: about 0.00364 N m ideal and 0.0182 N m with a fivefold planning allowance. This is not a load rating or measured running torque. The electrical power arithmetic and unique pin assignment were checked; no electrical simulation, firmware compilation, physical light or thermal test was performed.
+
+Files to use
+lighting-layout-R2.csv: proposed zero-based data addresses and fixed floor/hood positions.
+lighting-routing-R2.txt: assembly routing, diffuser trial and purchase effects.
+electronics-plan.txt and userguide-electronics.txt: full retained control/power contract.
+electronics-research.json and electronics-bom.csv: structured specifications and purchased components.
+../setup/commissioning-acceptance.txt: manual and powered acceptance work, including the new optical check.
+
+Visual sources
+https://www.starwars.com/news/studying-skywalkers-carbon-freeze
+https://www.lucasfilm.com/news/defining-moments-i-know/

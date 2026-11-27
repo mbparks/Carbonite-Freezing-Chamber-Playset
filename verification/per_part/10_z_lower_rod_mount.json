@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "10_z_lower_rod_mount",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:39.115741+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 6206.19398503247,
+        "bounding_box_mm": {
+          "min": [
+            -13.0,
+            -15.0,
+            0.0
+          ],
+          "max": [
+            13.0,
+            15.0,
+            9.0
+          ],
+          "size": [
+            26.0,
+            30.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 6206.193985032449,
+          "bounding_box_mm": {
+            "min": [
+              -13.0,
+              -15.0,
+              0.0
+            ],
+            "max": [
+              13.0,
+              15.0,
+              9.0
+            ],
+            "size": [
+              26.0,
+              30.0,
+              9.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 2.091837814077735e-11,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 1714,
+          "assembled_vertex_count": 848,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 848,
+          "triangles": 1712,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 6206.952648749832,
+          "bounding_box_mm": {
+            "min": [
+              -13.0,
+              -15.0,
+              0.0
+            ],
+            "max": [
+              13.0,
+              15.0,
+              9.0
+            ],
+            "size": [
+              26.0,
+              30.0,
+              9.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.0001222429913071243
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 848,
+        "triangles": 1712,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 6206.952659604007,
+        "bounding_box_mm": {
+          "min": [
+            -13.0,
+            -15.0,
+            0.0
+          ],
+          "max": [
+            13.0,
+            15.0,
+            9.0
+          ],
+          "size": [
+            26.0,
+            30.0,
+            9.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/10_z_lower_rod_mount.step",
+      "role": "solid_cad",
+      "bytes": 33607,
+      "sha256": "da8b14a606a6407362b48373b78a55c10a612c00611efae02dc40763dbc78ab4"
+    },
+    {
+      "path": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "role": "prototype_mesh",
+      "bytes": 85684,
+      "sha256": "5bda0634be78dff0328decee4e92d993472a4faffcca93ad1153701ad2a1de49"
+    },
+    {
+      "path": "previews/parts/10_z_lower_rod_mount.svg",
+      "role": "undimensioned_preview",
+      "bytes": 27774,
+      "sha256": "22fc668826bac243880a91a752d5dcfefa8c25f3fabf5070274cae657ae7991d"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 6206.19398503247,
+    "bounding_box_mm": {
+      "min": [
+        -13.0,
+        -15.0,
+        0.0
+      ],
+      "max": [
+        13.0,
+        15.0,
+        9.0
+      ],
+      "size": [
+        26.0,
+        30.0,
+        9.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

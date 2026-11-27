@@ -1,0 +1,372 @@
+{
+  "items": [
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -145,
+        -8,
+        388
+      ],
+      "xyz": [
+        -145,
+        -8,
+        353
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -35
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        550.0802993774414,
+        938.5726451873779
+      ],
+      "origin_anchor": [
+        550.0802993774414,
+        793.632698059082
+      ],
+      "bbox": [
+        526.153814792633,
+        857.0926189422607,
+        574.0066766738892,
+        1020.0527191162109
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 1,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -145,
+        8,
+        388
+      ],
+      "xyz": [
+        -145,
+        8,
+        353
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -35
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        575.4715919494629,
+        906.0089111328125
+      ],
+      "origin_anchor": [
+        575.4715919494629,
+        761.0690116882324
+      ],
+      "bbox": [
+        551.5451788902283,
+        824.5288372039795,
+        599.3979692459106,
+        987.4889850616455
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 2,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          -8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145,
+        -8,
+        388
+      ],
+      "xyz": [
+        145,
+        -8,
+        353
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -35
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1824.528408050537,
+        1151.707124710083
+      ],
+      "origin_anchor": [
+        1824.528408050537,
+        1006.7671298980713
+      ],
+      "bbox": [
+        1800.6019592285156,
+        1070.2270030975342,
+        1848.4548568725586,
+        1233.1871509552002
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "instance": 3,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          145,
+          8,
+          388
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        145,
+        8,
+        388
+      ],
+      "xyz": [
+        145,
+        8,
+        353
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        -35
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1849.9197006225586,
+        1119.1433429718018
+      ],
+      "origin_anchor": [
+        1849.9197006225586,
+        974.2033958435059
+      ],
+      "bbox": [
+        1825.993251800537,
+        1037.6632690429688,
+        1873.84614944458,
+        1200.623369216919
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_left.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        422
+      ],
+      "xyz": [
+        -35,
+        0,
+        437
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        -35,
+        0,
+        15
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        694.6153879165649,
+        654.4594764709473
+      ],
+      "origin_anchor": [
+        848.4281301498413,
+        742.2996520996094
+      ],
+      "bbox": [
+        324.00001287460327,
+        558.8174819946289,
+        1065.2307987213135,
+        750.1012802124023
+      ]
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_claw_bridge_right.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          422
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        422
+      ],
+      "xyz": [
+        35,
+        0,
+        437
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        35,
+        0,
+        15
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1705.3845405578613,
+        823.4971046447754
+      ],
+      "origin_anchor": [
+        1551.5719413757324,
+        859.8910808563232
+      ],
+      "bbox": [
+        1334.7692012786865,
+        727.855110168457,
+        2075.999879837036,
+        919.1389560699463
+      ]
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "instance": 0,
+      "stl": "fabrication/stl/70_scenery_retracted_claw_static.stl",
+      "source_placement": {
+        "xyz": [
+          0,
+          0,
+          354
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        0,
+        0,
+        354
+      ],
+      "xyz": [
+        0,
+        -25,
+        454
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        -25,
+        100
+      ],
+      "color": "#8499a8",
+      "guide": true,
+      "group": "Overhead machinery",
+      "anchor": [
+        1160.3260517120361,
+        570.3787803649902
+      ],
+      "origin_anchor": [
+        1200.0,
+        933.6118221282959
+      ],
+      "bbox": [
+        1035.8109712600708,
+        366.81270599365234,
+        1284.8410606384277,
+        773.9446640014648
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

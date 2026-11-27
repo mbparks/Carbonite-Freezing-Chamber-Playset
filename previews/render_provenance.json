@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "model.py": "afbda65faffc69559abc249f6ef828e07781d470e2902f801c469eff2715f3e6",
+    "scenery_source.py": "d99c654ccebe82645694c04e1dacb300e47468069382a75231dabde3347ab92f",
+    "parameters.json": "79acb9273dda7a2f55430a05666fb5134ddc1292440347b5b991edfef45d84bd"
+  },
+  "method": "CadQuery tessellation rendered in Blender",
+  "geometry_deflection_mm": 0.08,
+  "reference_figure_height_mm": 95.25,
+  "reference_figure_included_in_stl": false,
+  "guard_omitted_for_explanation": true,
+  "illumination": "Idealized emitting diffuser surfaces; physical LED spread, hotspots and brightness are untested",
+  "physical_motion_validation": "not_run"
+}

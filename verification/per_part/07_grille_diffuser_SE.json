@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "07_grille_diffuser_SE",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:52.060864+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 34600.700194296165,
+        "bounding_box_mm": {
+          "min": [
+            0.4999999999999099,
+            -159.99921874809263,
+            0.0
+          ],
+          "max": [
+            159.99921874809263,
+            -0.49999999999983635,
+            7.4
+          ],
+          "size": [
+            159.49921874809272,
+            159.4992187480928,
+            7.4
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 34600.70019429313,
+          "bounding_box_mm": {
+            "min": [
+              0.5,
+              -159.99921874809263,
+              0.0
+            ],
+            "max": [
+              159.99921874809263,
+              -0.49999999999997846,
+              7.4
+            ],
+            "size": [
+              159.49921874809263,
+              159.49921874809266,
+              7.4
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 3.0340743251144886e-09,
+          "maximum_bound_error_mm": 1.4210854715202004e-13,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 2680,
+          "assembled_vertex_count": 1100,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1100,
+          "triangles": 2204,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 34598.5526638837,
+          "bounding_box_mm": {
+            "min": [
+              0.4999999999999099,
+              -159.99921874809263,
+              0.0
+            ],
+            "max": [
+              159.99921874809263,
+              -0.49999999999997846,
+              7.4
+            ],
+            "size": [
+              159.49921874809272,
+              159.49921874809266,
+              7.4
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 6.206609694051171e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1100,
+        "triangles": 2204,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 34598.55351049803,
+        "bounding_box_mm": {
+          "min": [
+            0.5,
+            -159.9992218017578,
+            0.0
+          ],
+          "max": [
+            159.9992218017578,
+            -0.5,
+            7.400000095367432
+          ],
+          "size": [
+            159.4992218017578,
+            159.4992218017578,
+            7.400000095367432
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/07_grille_diffuser_SE.step",
+      "role": "solid_cad",
+      "bytes": 958326,
+      "sha256": "3cc25521994a28556799749b0ed86007b2a487429481550d1637f83382e5215c"
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 110284,
+      "sha256": "c699b0bdd79d461cfdf905ec9032b49f2bb466a886e779b8ac9e1baea09eff5e"
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 87850,
+      "sha256": "b06ed7cc7bbf84d056628849edb69b434e4f5c7bd8b461ce8fc9a0faab273d74"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 34600.700194296165,
+    "bounding_box_mm": {
+      "min": [
+        0.4999999999999099,
+        -159.99921874809263,
+        0.0
+      ],
+      "max": [
+        159.99921874809263,
+        -0.49999999999983635,
+        7.4
+      ],
+      "size": [
+        159.49921874809272,
+        159.4992187480928,
+        7.4
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

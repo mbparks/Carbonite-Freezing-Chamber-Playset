@@ -1,0 +1,20 @@
+{
+  "target": "bambulab",
+  "model": null,
+  "configuration_evidence": "User requested STL playset. FDM route chosen; actual machine configuration not confirmed. H2S official envelope checked for reference only.",
+  "nozzle_diameter_mm": null,
+  "assumed_starting_nozzle_diameter_mm": 0.4,
+  "build_plate": null,
+  "filament": null,
+  "proposed_filament": "PETG mechanisms; PLA/PETG scenery; translucent PETG diffusers",
+  "printer_profile": null,
+  "process_profile": null,
+  "filament_profile": null,
+  "minimum_nominal_bed_mm": [
+    220,
+    220
+  ],
+  "max_part_dimension_mm": 202,
+  "sliced": false,
+  "machine_preview": "not_checked"
+}

@@ -1,0 +1,86 @@
+{
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "input_units": "inch",
+  "cad_units": "mm",
+  "exact_conversion_mm_per_inch": 25.4,
+  "user_requirements": [
+    "3.75-inch Star Wars carbon-freezing playset",
+    "STL files and build plan",
+    "space for lights, motors and microcontrollers",
+    "lower standing Han and raise frozen form automatically",
+    "Study online Empire Strikes Back carbon-freezing scene images and revise the visible playset toward movie accuracy"
+  ],
+  "assistant_design_choices": {
+    "mechanism": "rear-guided tray-pickup elevator with front-guided two-station shuttle",
+    "figure_envelope_mm": [
+      60,
+      44,
+      112
+    ],
+    "carbonite_block_mm": [
+      56,
+      16,
+      112
+    ],
+    "stage_mm": [
+      400,
+      360
+    ],
+    "deck_surface_z_mm": 210,
+    "lift_stroke_mm": 135,
+    "release_overtravel_mm": 15,
+    "shuttle_index_mm": 110,
+    "controller": "UNO R4 Minima",
+    "lighting_pixels": 43,
+    "lighting_budget_pixels": 48,
+    "moving_load_allowance_kg": 0.35,
+    "pit_clear_diameter_mm": 120,
+    "pit_collar_od_mm": 148,
+    "scenic_architecture": "Circular grille apron, circular machinery hood, rear rising stair and upper balcony; reduced toy proportions derived from visual references",
+    "lighting_allocation": {
+      "floor": 24,
+      "hood": 7,
+      "stairs": 6,
+      "balcony": 4,
+      "blue_background": 2
+    },
+    "installed_envelope_mm": [
+      400,
+      477,
+      440
+    ],
+    "distinct_stl_designs": 75,
+    "console_center_mm": [
+      -165,
+      -35,
+      210
+    ]
+  },
+  "datums": {
+    "origin": "pit center, base plate underside",
+    "axes": "+X right, +Y rear, +Z up"
+  },
+  "critical_unknowns": [
+    "Exact figure and pose",
+    "Physical printer/nozzle/plate/filament",
+    "Purchased hardware tolerances, shaft journals and coupling grip",
+    "Endswitch/connector/PCB layouts",
+    "Power-loss retention and guards",
+    "Physical stiffness, wiring/thermal results and motor performance"
+  ],
+  "required_finishing": [
+    "Flush countersinks at lower hard stops and yoke-to-adapter attachments",
+    "Actual button/DC connector holes in removable fascia",
+    "Measured clear guard sheet cuts",
+    "Scenic fasteners, support stiffness, diffuser retention and actual strip fit require dry assembly"
+  ],
+  "firmware": "implementation specification only, no firmware supplied",
+  "visual_reference_limits": "No dimensioned official set drawing used. Shapes and lighting observed in film/BTS images; all millimeter dimensions, reduction ratios, support counts and hidden machinery are project choices.",
+  "documentation_edition": "Illustrated assembly",
+  "documentation_requirements": [
+    "Exploded view of the complete printed assembly with readable subassembly details.",
+    "Every distinct STL shown individually on its own page.",
+    "Individual STL pages presented in first-use assembly order, with exact filename and print quantity."
+  ]
+}

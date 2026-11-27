@@ -1,0 +1,1337 @@
+{
+  "plates": [
+    {
+      "id": "00_overall",
+      "filename": "previews/exploded/00_overall.png",
+      "title": "Complete printed assembly / exploded overview",
+      "caption": "All 179 placed printed instances are shown in an exploded reference arrangement. Clear sheets, electronics, motors, rods, purchased bearings, wiring and standard fasteners are not printed parts and are omitted here. Detailed plates resolve individual callouts. Loose fittings and fit coupons have their own plate; they are not assigned fictitious installed positions.",
+      "orientation": "portrait",
+      "pixel_size": [
+        1800,
+        2500
+      ],
+      "printed_instances_shown": 179,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "40_han_figure_tray",
+          "callout": "A02",
+          "title": "Han figure tray",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_NE",
+          "callout": "A04",
+          "title": "Base quadrant - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_NW",
+          "callout": "A05",
+          "title": "Base quadrant - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_SW",
+          "callout": "A06",
+          "title": "Base quadrant - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_SE",
+          "callout": "A07",
+          "title": "Base quadrant - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "02_joint_strap",
+          "callout": "A08",
+          "title": "Base and deck seam strap",
+          "instances_shown": 16,
+          "print_quantity": 16,
+          "loose_reference": false
+        },
+        {
+          "name": "62_base_and_stair_foot",
+          "callout": "A09",
+          "title": "Base foot",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "10_z_lower_rod_mount",
+          "callout": "A10",
+          "title": "Lower Z guide-rod mount",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "11_thrust_stool",
+          "callout": "A11",
+          "title": "Lower thrust-bearing stool",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "12_thrust_support_plate",
+          "callout": "A12",
+          "title": "Stationary thrust support plate",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "17_z_lower_hard_stop",
+          "callout": "A13",
+          "title": "Lower lift hard stop",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "13_motor_tower_post_half",
+          "callout": "A14",
+          "title": "Z motor-tower post half",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "14_tower_joint_strap",
+          "callout": "A15",
+          "title": "Z tower joint strap",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "18_lift_yoke",
+          "callout": "A16",
+          "title": "Lift yoke and pickup arm",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "19_t8_nut_adapter",
+          "callout": "A17",
+          "title": "T8 nut adapter",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "20_pickup_dowel",
+          "callout": "A18",
+          "title": "Tray pickup dowel",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "16_z_top_rod_bridge",
+          "callout": "A19",
+          "title": "Upper Z rod and radial-bearing bridge",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "15_z_motor_mount",
+          "callout": "A20",
+          "title": "Z motor mounting cap",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "30_x_dual_rod_endstand",
+          "callout": "A21",
+          "title": "X guide-rod endstand",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "31_x_lm8uu_clamp_half",
+          "callout": "A22",
+          "title": "Horizontal bearing clamp half",
+          "instances_shown": 8,
+          "print_quantity": 8,
+          "loose_reference": false
+        },
+        {
+          "name": "32_two_station_shuttle",
+          "callout": "A23",
+          "title": "Two-station exchange shuttle",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "34_x_motor_cradle",
+          "callout": "A24",
+          "title": "X motor cradle",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "35_x_idler_pedestal",
+          "callout": "A25",
+          "title": "X belt idler pedestal",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "33_belt_clamp_cap",
+          "callout": "A26",
+          "title": "Shuttle belt clamp cap",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "41_carbonite_tray",
+          "callout": "A27",
+          "title": "Carbonite socket tray",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "42_figure_back_support",
+          "callout": "A28",
+          "title": "Optional figure back support",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_carbonite_block_stylized",
+          "callout": "A29",
+          "title": "Stylized carbonite block",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "51_electronics_standoff",
+          "callout": "A30",
+          "title": "Electronics tray standoff",
+          "instances_shown": 8,
+          "print_quantity": 8,
+          "loose_reference": false
+        },
+        {
+          "name": "50_electronics_mounting_tray",
+          "callout": "A31",
+          "title": "Slotted electronics mounting tray",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_NE",
+          "callout": "A36",
+          "title": "Deck quadrant - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_NW",
+          "callout": "A37",
+          "title": "Deck quadrant - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_SW",
+          "callout": "A38",
+          "title": "Deck quadrant - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_SE",
+          "callout": "A39",
+          "title": "Deck quadrant - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_NE",
+          "callout": "A40",
+          "title": "Keyed floor diffuser - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_NW",
+          "callout": "A41",
+          "title": "Keyed floor diffuser - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_SW",
+          "callout": "A42",
+          "title": "Keyed floor diffuser - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_SE",
+          "callout": "A43",
+          "title": "Keyed floor diffuser - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "06_led_window_cup",
+          "callout": "A44",
+          "title": "Floor LED cup and mixing standoffs",
+          "instances_shown": 24,
+          "print_quantity": 24,
+          "loose_reference": false
+        },
+        {
+          "name": "08_circular_pit_collar_right",
+          "callout": "A45",
+          "title": "Pit collar - right half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "08_circular_pit_collar_left",
+          "callout": "A46",
+          "title": "Pit collar - left half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_front_back",
+          "callout": "A47",
+          "title": "Front and rear wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_sides",
+          "callout": "A48",
+          "title": "Left and right wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_corners",
+          "callout": "A49",
+          "title": "Clipped-corner wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_illuminated_stair",
+          "callout": "A50",
+          "title": "Rear illuminated stair",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_stair_riser_diffuser",
+          "callout": "A51",
+          "title": "Stair-riser light diffuser",
+          "instances_shown": 6,
+          "print_quantity": 6,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_balcony_half",
+          "callout": "A52",
+          "title": "Raised rear balcony half",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_fascia_diffuser",
+          "callout": "A53",
+          "title": "Balcony fascia light diffuser",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_join_strap",
+          "callout": "A54",
+          "title": "Balcony centre-seam strap",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_stair_balcony_join",
+          "callout": "A55",
+          "title": "Stepped stair-to-balcony connector",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_leg_foot",
+          "callout": "A56",
+          "title": "Rear balcony support foot",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_leg_half",
+          "callout": "A57",
+          "title": "Rear support-leg half",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_triple_rail",
+          "callout": "A58",
+          "title": "Rear triple-rail section",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_tubular_hood_pier",
+          "callout": "A59",
+          "title": "Tubular hood support pier",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_NE",
+          "callout": "A60",
+          "title": "Machinery hood - rear-right quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_NW",
+          "callout": "A61",
+          "title": "Machinery hood - rear-left quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_SW",
+          "callout": "A62",
+          "title": "Machinery hood - front-left quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_SE",
+          "callout": "A63",
+          "title": "Machinery hood - front-right quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_seam_strap",
+          "callout": "A64",
+          "title": "Hood underside seam strap",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_downlight_diffuser",
+          "callout": "A65",
+          "title": "Hood downlight diffuser disc",
+          "instances_shown": 7,
+          "print_quantity": 7,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hanging_tool_canister",
+          "callout": "A66",
+          "title": "Hanging machinery canister",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hanging_hose_loop",
+          "callout": "A67",
+          "title": "Fixed hanging hose loop",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_claw_bridge_standoff",
+          "callout": "A68",
+          "title": "High-bridge standoff",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_claw_bridge_left",
+          "callout": "A69",
+          "title": "High claw bridge - left half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_claw_bridge_right",
+          "callout": "A70",
+          "title": "High claw bridge - right half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_control_console",
+          "callout": "A71",
+          "title": "Control-console scenery",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "55_clear_guard_corner",
+          "callout": "A72",
+          "title": "Clear guard corner post",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "56_clear_guard_lid_frame",
+          "callout": "A73",
+          "title": "Clear guard lid frame",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_retracted_claw_static",
+          "callout": "A74",
+          "title": "Optional retracted static claw",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "01_chassis",
+      "filename": "previews/exploded/01_chassis.png",
+      "title": "Base, feet and removable wall skins",
+      "caption": "Base quarters move outward; underside seam straps and feet move down. Wall skins move outward and up. The eight other seam straps belong beneath the deck and appear on the deck plate. Standard fasteners are not exploded.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 28,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "04_base_NE",
+          "callout": "A04",
+          "title": "Base quadrant - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_NW",
+          "callout": "A05",
+          "title": "Base quadrant - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_SW",
+          "callout": "A06",
+          "title": "Base quadrant - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "04_base_SE",
+          "callout": "A07",
+          "title": "Base quadrant - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "02_joint_strap",
+          "callout": "A08",
+          "title": "Base and deck seam strap",
+          "instances_shown": 8,
+          "print_quantity": 16,
+          "loose_reference": false
+        },
+        {
+          "name": "62_base_and_stair_foot",
+          "callout": "A09",
+          "title": "Base foot",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_front_back",
+          "callout": "A47",
+          "title": "Front and rear wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_sides",
+          "callout": "A48",
+          "title": "Left and right wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "01_wall_corners",
+          "callout": "A49",
+          "title": "Clipped-corner wall panel",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "02_z_lift",
+      "filename": "previews/exploded/02_z_lift.png",
+      "title": "Vertical lift and screw support",
+      "caption": "The guide rods and screw remain on their assembled axes. Gray motor, coupling and bearing envelopes are separated along the screw axis; amber printed items move apart to expose the nut adapter, pickup dowels, hard stops and stacked tower posts. Hardware envelopes are simplified; standard fasteners are not exploded.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 18,
+      "hardware_reference_count": 12,
+      "parts": [
+        {
+          "name": "10_z_lower_rod_mount",
+          "callout": "A10",
+          "title": "Lower Z guide-rod mount",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "11_thrust_stool",
+          "callout": "A11",
+          "title": "Lower thrust-bearing stool",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "12_thrust_support_plate",
+          "callout": "A12",
+          "title": "Stationary thrust support plate",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "17_z_lower_hard_stop",
+          "callout": "A13",
+          "title": "Lower lift hard stop",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "13_motor_tower_post_half",
+          "callout": "A14",
+          "title": "Z motor-tower post half",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "14_tower_joint_strap",
+          "callout": "A15",
+          "title": "Z tower joint strap",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "18_lift_yoke",
+          "callout": "A16",
+          "title": "Lift yoke and pickup arm",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "19_t8_nut_adapter",
+          "callout": "A17",
+          "title": "T8 nut adapter",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "20_pickup_dowel",
+          "callout": "A18",
+          "title": "Tray pickup dowel",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "16_z_top_rod_bridge",
+          "callout": "A19",
+          "title": "Upper Z rod and radial-bearing bridge",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "15_z_motor_mount",
+          "callout": "A20",
+          "title": "Z motor mounting cap",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "03_x_shuttle",
+      "filename": "previews/exploded/03_x_shuttle.png",
+      "title": "Horizontal shuttle and bearing clamps",
+      "caption": "Four purchased linear bearings sit on the two gray guide rods. Eight printed clamp halves separate above and below them; the shuttle rises clear of the clamps. Pulley, idler and belt shapes are reference envelopes. Standard fasteners are not exploded.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 15,
+      "hardware_reference_count": 11,
+      "parts": [
+        {
+          "name": "30_x_dual_rod_endstand",
+          "callout": "A21",
+          "title": "X guide-rod endstand",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "31_x_lm8uu_clamp_half",
+          "callout": "A22",
+          "title": "Horizontal bearing clamp half",
+          "instances_shown": 8,
+          "print_quantity": 8,
+          "loose_reference": false
+        },
+        {
+          "name": "32_two_station_shuttle",
+          "callout": "A23",
+          "title": "Two-station exchange shuttle",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "34_x_motor_cradle",
+          "callout": "A24",
+          "title": "X motor cradle",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "35_x_idler_pedestal",
+          "callout": "A25",
+          "title": "X belt idler pedestal",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "33_belt_clamp_cap",
+          "callout": "A26",
+          "title": "Shuttle belt clamp cap",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "04_payloads",
+      "filename": "previews/exploded/04_payloads.png",
+      "title": "Two interchangeable payload trays",
+      "caption": "Standing-figure tray at left; carbonite tray at right. The back support lifts out from the Han tray. The stylized carbonite block lifts out of its slotted tray. The actual action figure, its retaining tie and adhesive are not modeled. Both trays are shown at a common bench level.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 4,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "40_han_figure_tray",
+          "callout": "A02",
+          "title": "Han figure tray",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "41_carbonite_tray",
+          "callout": "A27",
+          "title": "Carbonite socket tray",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "42_figure_back_support",
+          "callout": "A28",
+          "title": "Optional figure back support",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_carbonite_block_stylized",
+          "callout": "A29",
+          "title": "Stylized carbonite block",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "05_electronics",
+      "filename": "previews/exploded/05_electronics.png",
+      "title": "Electronics trays and adjustable fittings",
+      "caption": "The two electronics trays lift off eight standoffs. One representative of each adjustable fitting is shown along the front: angle bracket, switch bracket, striker and wire clip. Their final positions depend on the actual switches and routed harness; these are deliberately unplaced in the CAD. Read each part page for its total print quantity.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 14,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "51_electronics_standoff",
+          "callout": "A30",
+          "title": "Electronics tray standoff",
+          "instances_shown": 8,
+          "print_quantity": 8,
+          "loose_reference": false
+        },
+        {
+          "name": "50_electronics_mounting_tray",
+          "callout": "A31",
+          "title": "Slotted electronics mounting tray",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "03_m3_angle_bracket",
+          "callout": "A32",
+          "title": "Optional universal angle bracket",
+          "instances_shown": 1,
+          "print_quantity": 8,
+          "loose_reference": true
+        },
+        {
+          "name": "52_adjustable_switch_bracket",
+          "callout": "A33",
+          "title": "Adjustable switch bracket",
+          "instances_shown": 1,
+          "print_quantity": 7,
+          "loose_reference": true
+        },
+        {
+          "name": "53_limit_switch_striker",
+          "callout": "A34",
+          "title": "Adjustable limit-switch striker",
+          "instances_shown": 1,
+          "print_quantity": 5,
+          "loose_reference": true
+        },
+        {
+          "name": "54_wire_clip",
+          "callout": "A35",
+          "title": "Fixed-frame wire clip",
+          "instances_shown": 1,
+          "print_quantity": 12,
+          "loose_reference": true
+        }
+      ]
+    },
+    {
+      "id": "06_deck",
+      "filename": "previews/exploded/06_deck.png",
+      "title": "Illuminated deck, diffuser keys and pit collar",
+      "caption": "Four deck quarters separate above four keyed translucent inserts. Twenty-four LED cups move down; eight seam straps sit below the deck. The two collar halves move outward above the pit. Actual LEDs and wiring are purchased parts and are omitted. Diffuser keys enter the slots from below; do not drill their thin backing.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 42,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "02_joint_strap",
+          "callout": "A08",
+          "title": "Base and deck seam strap",
+          "instances_shown": 8,
+          "print_quantity": 16,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_NE",
+          "callout": "A36",
+          "title": "Deck quadrant - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_NW",
+          "callout": "A37",
+          "title": "Deck quadrant - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_SW",
+          "callout": "A38",
+          "title": "Deck quadrant - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "05_deck_SE",
+          "callout": "A39",
+          "title": "Deck quadrant - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_NE",
+          "callout": "A40",
+          "title": "Keyed floor diffuser - rear right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_NW",
+          "callout": "A41",
+          "title": "Keyed floor diffuser - rear left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_SW",
+          "callout": "A42",
+          "title": "Keyed floor diffuser - front left",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "07_grille_diffuser_SE",
+          "callout": "A43",
+          "title": "Keyed floor diffuser - front right",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "06_led_window_cup",
+          "callout": "A44",
+          "title": "Floor LED cup and mixing standoffs",
+          "instances_shown": 24,
+          "print_quantity": 24,
+          "loose_reference": false
+        },
+        {
+          "name": "08_circular_pit_collar_right",
+          "callout": "A45",
+          "title": "Pit collar - right half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "08_circular_pit_collar_left",
+          "callout": "A46",
+          "title": "Pit collar - left half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "07_rear_walkway",
+      "filename": "previews/exploded/07_rear_walkway.png",
+      "title": "Rear illuminated stairs and raised walkway",
+      "caption": "Riser diffusers pull forward from the stair. The two balcony halves lift off their support legs; rails lift from the balcony. Fascia inserts and joining straps are separated. Four leg halves form two columns above two feet. Long metal tie rods and other fasteners are listed in the hardware schedule.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 22,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "70_scenery_rear_illuminated_stair",
+          "callout": "A50",
+          "title": "Rear illuminated stair",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_stair_riser_diffuser",
+          "callout": "A51",
+          "title": "Stair-riser light diffuser",
+          "instances_shown": 6,
+          "print_quantity": 6,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_balcony_half",
+          "callout": "A52",
+          "title": "Raised rear balcony half",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_fascia_diffuser",
+          "callout": "A53",
+          "title": "Balcony fascia light diffuser",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_join_strap",
+          "callout": "A54",
+          "title": "Balcony centre-seam strap",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_stair_balcony_join",
+          "callout": "A55",
+          "title": "Stepped stair-to-balcony connector",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_leg_foot",
+          "callout": "A56",
+          "title": "Rear balcony support foot",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_rear_leg_half",
+          "callout": "A57",
+          "title": "Rear support-leg half",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_balcony_triple_rail",
+          "callout": "A58",
+          "title": "Rear triple-rail section",
+          "instances_shown": 2,
+          "print_quantity": 2,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "08_hood",
+      "filename": "previews/exploded/08_hood.png",
+      "title": "Overhead ring, hollow piers and hanging machinery",
+      "caption": "Four hood quadrants move outward above four hollow support piers. Seam straps, seven translucent downlight windows, four canisters and four hose loops separate below the ring. The open hood trough and hollow piers carry wiring. Actual LEDs and fasteners are omitted.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 27,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "70_scenery_tubular_hood_pier",
+          "callout": "A59",
+          "title": "Tubular hood support pier",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_NE",
+          "callout": "A60",
+          "title": "Machinery hood - rear-right quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_NW",
+          "callout": "A61",
+          "title": "Machinery hood - rear-left quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_SW",
+          "callout": "A62",
+          "title": "Machinery hood - front-left quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_quadrant_SE",
+          "callout": "A63",
+          "title": "Machinery hood - front-right quadrant",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_seam_strap",
+          "callout": "A64",
+          "title": "Hood underside seam strap",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hood_downlight_diffuser",
+          "callout": "A65",
+          "title": "Hood downlight diffuser disc",
+          "instances_shown": 7,
+          "print_quantity": 7,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hanging_tool_canister",
+          "callout": "A66",
+          "title": "Hanging machinery canister",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_hanging_hose_loop",
+          "callout": "A67",
+          "title": "Fixed hanging hose loop",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "09_claw",
+      "filename": "previews/exploded/09_claw.png",
+      "title": "Bridge and optional static retracted claw",
+      "caption": "Four standoffs support the two bridge halves above the ring. The static claw separates upward from the bridge. This decorative claw has no actuator and does not lift the slab; the hidden elevator performs the reveal. Remove the claw before lifting the clear lid.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 7,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "70_scenery_claw_bridge_standoff",
+          "callout": "A68",
+          "title": "High-bridge standoff",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_claw_bridge_left",
+          "callout": "A69",
+          "title": "High claw bridge - left half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_claw_bridge_right",
+          "callout": "A70",
+          "title": "High claw bridge - right half",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "70_scenery_retracted_claw_static",
+          "callout": "A74",
+          "title": "Optional retracted static claw",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "10_guard",
+      "filename": "previews/exploded/10_guard.png",
+      "title": "Clear guard framework and side console",
+      "caption": "Four corner posts locate the cut clear side panels. The lid frame lifts off the posts; the console is separate at the left. Clear sheet material, its lid insert and interlock hardware are purchased/cut items and are not STLs. Fit the guard and verify the interlock before powered motion.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 6,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "70_scenery_control_console",
+          "callout": "A71",
+          "title": "Control-console scenery",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        },
+        {
+          "name": "55_clear_guard_corner",
+          "callout": "A72",
+          "title": "Clear guard corner post",
+          "instances_shown": 4,
+          "print_quantity": 4,
+          "loose_reference": false
+        },
+        {
+          "name": "56_clear_guard_lid_frame",
+          "callout": "A73",
+          "title": "Clear guard lid frame",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": false
+        }
+      ]
+    },
+    {
+      "id": "11_fit_tools",
+      "filename": "previews/exploded/11_fit_tools.png",
+      "title": "Fit coupons and removable parking prop",
+      "caption": "These three items are loose references, not installed geometry. Print the two coupons before the mechanism parts. Use the parking prop only for a powered-off display and remove it before homing or motion. Apparent positions on this plate are a bench arrangement, not installation coordinates.",
+      "orientation": "landscape",
+      "pixel_size": [
+        2400,
+        1600
+      ],
+      "printed_instances_shown": 3,
+      "hardware_reference_count": 0,
+      "parts": [
+        {
+          "name": "00_dock_fit_coupon",
+          "callout": "A01",
+          "title": "Dock fit coupon",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": true
+        },
+        {
+          "name": "00_bearing_fit_coupon",
+          "callout": "A03",
+          "title": "Rod and bearing fit coupon",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": true
+        },
+        {
+          "name": "21_manual_parking_bar",
+          "callout": "A75",
+          "title": "Removable parked-display prop",
+          "instances_shown": 1,
+          "print_quantity": 1,
+          "loose_reference": true
+        }
+      ]
+    }
+  ],
+  "labels": "A-number leader labels only; filenames and titles are supplied in metadata for a separate guide legend."
+}

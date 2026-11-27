@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "20_pickup_dowel",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:40.365505+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 157.07963267948963,
+        "bounding_box_mm": {
+          "min": [
+            -2.5,
+            -2.5,
+            0.0
+          ],
+          "max": [
+            2.5,
+            2.5,
+            8.0
+          ],
+          "size": [
+            5.0,
+            5.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 157.0796326794897,
+          "bounding_box_mm": {
+            "min": [
+              -2.5,
+              -2.5,
+              0.0
+            ],
+            "max": [
+              2.5,
+              2.5,
+              8.0
+            ],
+            "size": [
+              5.0,
+              5.0,
+              8.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 5.684341886080802e-14,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 338,
+          "assembled_vertex_count": 168,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 168,
+          "triangles": 332,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 156.93319653149112,
+          "bounding_box_mm": {
+            "min": [
+              -2.5,
+              -2.5,
+              0.0
+            ],
+            "max": [
+              2.5,
+              2.5,
+              8.0
+            ],
+            "size": [
+              5.0,
+              5.0,
+              8.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.0009322414720519967
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 168,
+        "triangles": 332,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 156.93319824158257,
+        "bounding_box_mm": {
+          "min": [
+            -2.5,
+            -2.5,
+            0.0
+          ],
+          "max": [
+            2.5,
+            2.5,
+            8.0
+          ],
+          "size": [
+            5.0,
+            5.0,
+            8.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/20_pickup_dowel.step",
+      "role": "solid_cad",
+      "bytes": 5662,
+      "sha256": "991309d9bcd7b231c1f7422f90b7a0ee2912f67db9aac4b77d521ab6c749e592"
+    },
+    {
+      "path": "fabrication/stl/20_pickup_dowel.stl",
+      "role": "prototype_mesh",
+      "bytes": 16684,
+      "sha256": "6fca200e5bd7d4483a12b0737fd681f77d825313019d12fcfff10e2e351ea13b"
+    },
+    {
+      "path": "previews/parts/20_pickup_dowel.svg",
+      "role": "undimensioned_preview",
+      "bytes": 9225,
+      "sha256": "0a35f16abb1aee79718d5c80fc98a64123c36e4b3b599e5bc2fbbe0ad39e155f"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 157.07963267948963,
+    "bounding_box_mm": {
+      "min": [
+        -2.5,
+        -2.5,
+        0.0
+      ],
+      "max": [
+        2.5,
+        2.5,
+        8.0
+      ],
+      "size": [
+        5.0,
+        5.0,
+        8.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

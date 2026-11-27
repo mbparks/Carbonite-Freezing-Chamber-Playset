@@ -1,0 +1,1748 @@
+{
+  "schema_version": 1,
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "units": "mm",
+  "geometry_status": "PASS",
+  "scope": "Separate exported solids; see exact part count below",
+  "part_count": 75,
+  "checks": [
+    {
+      "name": "01_wall_front_back",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/01_wall_front_back.json"
+    },
+    {
+      "name": "01_wall_sides",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/01_wall_sides.json"
+    },
+    {
+      "name": "01_wall_corners",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/01_wall_corners.json"
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/10_z_lower_rod_mount.json"
+    },
+    {
+      "name": "11_thrust_stool",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/11_thrust_stool.json"
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/12_thrust_support_plate.json"
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/13_motor_tower_post_half.json"
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/14_tower_joint_strap.json"
+    },
+    {
+      "name": "15_z_motor_mount",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/15_z_motor_mount.json"
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/16_z_top_rod_bridge.json"
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/17_z_lower_hard_stop.json"
+    },
+    {
+      "name": "18_lift_yoke",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/18_lift_yoke.json"
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/19_t8_nut_adapter.json"
+    },
+    {
+      "name": "20_pickup_dowel",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/20_pickup_dowel.json"
+    },
+    {
+      "name": "21_manual_parking_bar",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/21_manual_parking_bar.json"
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/30_x_dual_rod_endstand.json"
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/31_x_lm8uu_clamp_half.json"
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/32_two_station_shuttle.json"
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/33_belt_clamp_cap.json"
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/34_x_motor_cradle.json"
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/35_x_idler_pedestal.json"
+    },
+    {
+      "name": "40_han_figure_tray",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/40_han_figure_tray.json"
+    },
+    {
+      "name": "41_carbonite_tray",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/41_carbonite_tray.json"
+    },
+    {
+      "name": "42_figure_back_support",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/42_figure_back_support.json"
+    },
+    {
+      "name": "00_dock_fit_coupon",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/00_dock_fit_coupon.json"
+    },
+    {
+      "name": "00_bearing_fit_coupon",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/00_bearing_fit_coupon.json"
+    },
+    {
+      "name": "02_joint_strap",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/02_joint_strap.json"
+    },
+    {
+      "name": "03_m3_angle_bracket",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/03_m3_angle_bracket.json"
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/50_electronics_mounting_tray.json"
+    },
+    {
+      "name": "51_electronics_standoff",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/51_electronics_standoff.json"
+    },
+    {
+      "name": "52_adjustable_switch_bracket",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/52_adjustable_switch_bracket.json"
+    },
+    {
+      "name": "53_limit_switch_striker",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/53_limit_switch_striker.json"
+    },
+    {
+      "name": "54_wire_clip",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/54_wire_clip.json"
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/55_clear_guard_corner.json"
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/56_clear_guard_lid_frame.json"
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/62_base_and_stair_foot.json"
+    },
+    {
+      "name": "04_base_NE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/04_base_NE.json"
+    },
+    {
+      "name": "05_deck_NE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/05_deck_NE.json"
+    },
+    {
+      "name": "07_grille_diffuser_NE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/07_grille_diffuser_NE.json"
+    },
+    {
+      "name": "04_base_NW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/04_base_NW.json"
+    },
+    {
+      "name": "05_deck_NW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/05_deck_NW.json"
+    },
+    {
+      "name": "07_grille_diffuser_NW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/07_grille_diffuser_NW.json"
+    },
+    {
+      "name": "04_base_SW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/04_base_SW.json"
+    },
+    {
+      "name": "05_deck_SW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/05_deck_SW.json"
+    },
+    {
+      "name": "07_grille_diffuser_SW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/07_grille_diffuser_SW.json"
+    },
+    {
+      "name": "04_base_SE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/04_base_SE.json"
+    },
+    {
+      "name": "05_deck_SE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/05_deck_SE.json"
+    },
+    {
+      "name": "07_grille_diffuser_SE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/07_grille_diffuser_SE.json"
+    },
+    {
+      "name": "08_circular_pit_collar_right",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/08_circular_pit_collar_right.json"
+    },
+    {
+      "name": "08_circular_pit_collar_left",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/08_circular_pit_collar_left.json"
+    },
+    {
+      "name": "06_led_window_cup",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/06_led_window_cup.json"
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_tubular_hood_pier.json"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_quadrant_NE.json"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_quadrant_NW.json"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_quadrant_SW.json"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_quadrant_SE.json"
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_seam_strap.json"
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hood_downlight_diffuser.json"
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hanging_tool_canister.json"
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_hanging_hose_loop.json"
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_claw_bridge_standoff.json"
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_claw_bridge_left.json"
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_claw_bridge_right.json"
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_retracted_claw_static.json"
+    },
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_rear_illuminated_stair.json"
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_stair_riser_diffuser.json"
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_rear_balcony_half.json"
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_balcony_fascia_diffuser.json"
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_balcony_join_strap.json"
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_stair_balcony_join.json"
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_rear_leg_foot.json"
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_rear_leg_half.json"
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_balcony_triple_rail.json"
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_carbonite_block_stylized.json"
+    },
+    {
+      "name": "70_scenery_control_console",
+      "status": "PASS",
+      "evidence_file": "verification/per_part/70_scenery_control_console.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/01_wall_front_back.step",
+      "role": "solid_cad",
+      "bytes": 137991,
+      "sha256": "d312bc2909601c2ddaa04580f418cafad6516937f98b88cd2e4dfa6c45cdf780"
+    },
+    {
+      "path": "fabrication/stl/01_wall_front_back.stl",
+      "role": "prototype_mesh",
+      "bytes": 74884,
+      "sha256": "2e443ec2eb8027bc148f8b579ebf9cc75a9a545c2e38de7b35898f8f91065896"
+    },
+    {
+      "path": "previews/parts/01_wall_front_back.svg",
+      "role": "undimensioned_preview",
+      "bytes": 14040,
+      "sha256": "9d8bb0fdff55f12031d1091a1270d0712f7ccdab5436ee9d35f36e527ef58ca6"
+    },
+    {
+      "path": "cad/step/01_wall_sides.step",
+      "role": "solid_cad",
+      "bytes": 138011,
+      "sha256": "87c8b0cd4d7df548cb2327601718ef31c9249c4e78e1411c8ea98e043475cd24"
+    },
+    {
+      "path": "fabrication/stl/01_wall_sides.stl",
+      "role": "prototype_mesh",
+      "bytes": 74884,
+      "sha256": "ab10868658478cbd54c5fc3f6fef4775dc518c305443887b34b81ce84e98e435"
+    },
+    {
+      "path": "previews/parts/01_wall_sides.svg",
+      "role": "undimensioned_preview",
+      "bytes": 14148,
+      "sha256": "e3a9ccf4e9450c372eb0ee65d0ee07651ceae85993a50298854f1248202e4852"
+    },
+    {
+      "path": "cad/step/01_wall_corners.step",
+      "role": "solid_cad",
+      "bytes": 141337,
+      "sha256": "243981ac344a0142da82794099a2cac226b47175d58331e799613205520897e4"
+    },
+    {
+      "path": "fabrication/stl/01_wall_corners.stl",
+      "role": "prototype_mesh",
+      "bytes": 74884,
+      "sha256": "8985d82a952a29fa72ec89e6273e9f0341ba93955c60632b1a96dbe1f31794e6"
+    },
+    {
+      "path": "previews/parts/01_wall_corners.svg",
+      "role": "undimensioned_preview",
+      "bytes": 14017,
+      "sha256": "8e11de3102308dc2f6eb8abdbad478fe0dd626e93d3e4274306ce4257599d8a9"
+    },
+    {
+      "path": "cad/step/10_z_lower_rod_mount.step",
+      "role": "solid_cad",
+      "bytes": 33607,
+      "sha256": "da8b14a606a6407362b48373b78a55c10a612c00611efae02dc40763dbc78ab4"
+    },
+    {
+      "path": "fabrication/stl/10_z_lower_rod_mount.stl",
+      "role": "prototype_mesh",
+      "bytes": 85684,
+      "sha256": "5bda0634be78dff0328decee4e92d993472a4faffcca93ad1153701ad2a1de49"
+    },
+    {
+      "path": "previews/parts/10_z_lower_rod_mount.svg",
+      "role": "undimensioned_preview",
+      "bytes": 27774,
+      "sha256": "22fc668826bac243880a91a752d5dcfefa8c25f3fabf5070274cae657ae7991d"
+    },
+    {
+      "path": "cad/step/11_thrust_stool.step",
+      "role": "solid_cad",
+      "bytes": 40984,
+      "sha256": "0090439e5f4b66d4081f44f95692d335c5a0e35f9ee3e13a2891e05aee2022f2"
+    },
+    {
+      "path": "fabrication/stl/11_thrust_stool.stl",
+      "role": "prototype_mesh",
+      "bytes": 119684,
+      "sha256": "3a1a93f6d7f70fb860b5adc3de3c8e0f218e29f4696d310771aab0a4fc666e01"
+    },
+    {
+      "path": "previews/parts/11_thrust_stool.svg",
+      "role": "undimensioned_preview",
+      "bytes": 43660,
+      "sha256": "b8f33ac0682318719a64f7aa46449bd54698eb82bca3ce31f645945d07dcab02"
+    },
+    {
+      "path": "cad/step/12_thrust_support_plate.step",
+      "role": "solid_cad",
+      "bytes": 40950,
+      "sha256": "8dd8f6a839ab65511f4942ad1e9415eb7795b57406433754d6996d64a10d4779"
+    },
+    {
+      "path": "fabrication/stl/12_thrust_support_plate.stl",
+      "role": "prototype_mesh",
+      "bytes": 119684,
+      "sha256": "81ec4bdf3d91af2f8504c94e50b122033a39fbc4056c88bfd65cf8d04118d8b3"
+    },
+    {
+      "path": "previews/parts/12_thrust_support_plate.svg",
+      "role": "undimensioned_preview",
+      "bytes": 38518,
+      "sha256": "a5cc2aeb7fbf7a8da2a9571b22d53d3178f51d45469227e68815a4993d673d78"
+    },
+    {
+      "path": "cad/step/13_motor_tower_post_half.step",
+      "role": "solid_cad",
+      "bytes": 30048,
+      "sha256": "7407cfd7d185a33ca58c8e5a26a022de44ebe9b45564de7720a5374a393673e7"
+    },
+    {
+      "path": "fabrication/stl/13_motor_tower_post_half.stl",
+      "role": "prototype_mesh",
+      "bytes": 68684,
+      "sha256": "fae2901348dd437babfd4e3b6dfbded0d60241a40003ec656d05d7f2b07a872a"
+    },
+    {
+      "path": "previews/parts/13_motor_tower_post_half.svg",
+      "role": "undimensioned_preview",
+      "bytes": 20354,
+      "sha256": "10e9e9aa27c339fed7f450b23418038964536de3f144464a74a6450e9e5ee294"
+    },
+    {
+      "path": "cad/step/14_tower_joint_strap.step",
+      "role": "solid_cad",
+      "bytes": 22655,
+      "sha256": "9791687e1c125c8ac9b8cc295479179826449693174da0a050594ce80c92fba1"
+    },
+    {
+      "path": "fabrication/stl/14_tower_joint_strap.stl",
+      "role": "prototype_mesh",
+      "bytes": 34684,
+      "sha256": "4f81a58b45d37685ad6d385cffe55f387ebde8381fa9c13462d7f3b95eb4f433"
+    },
+    {
+      "path": "previews/parts/14_tower_joint_strap.svg",
+      "role": "undimensioned_preview",
+      "bytes": 11039,
+      "sha256": "2fa5f7416255043847ee17844beb7dc6f9ff731dd6fbdf8655117a9b46c12e32"
+    },
+    {
+      "path": "cad/step/15_z_motor_mount.step",
+      "role": "solid_cad",
+      "bytes": 41026,
+      "sha256": "8ad3f350b7ec7e68561489cacf42c939925ebbfe6b946c133028a7f1ce6d6e73"
+    },
+    {
+      "path": "fabrication/stl/15_z_motor_mount.stl",
+      "role": "prototype_mesh",
+      "bytes": 119684,
+      "sha256": "25505e2381721707c2ba9c5a697498ef3cc2997a3f75a131648daef255eb8109"
+    },
+    {
+      "path": "previews/parts/15_z_motor_mount.svg",
+      "role": "undimensioned_preview",
+      "bytes": 46328,
+      "sha256": "a6db100d994d92ff3abe1ebb526efd0c069c9c7b04bda361ac8b046cffdf347a"
+    },
+    {
+      "path": "cad/step/16_z_top_rod_bridge.step",
+      "role": "solid_cad",
+      "bytes": 92669,
+      "sha256": "4b6eb0e1035a4f32ae99c426e119a1fdc8fb3712aca4b9da1a1940a437d3d2fb"
+    },
+    {
+      "path": "fabrication/stl/16_z_top_rod_bridge.stl",
+      "role": "prototype_mesh",
+      "bytes": 155684,
+      "sha256": "da1d76208d3e0524cfde5549f33e269f383638763bfd7f3317c10283ae5c9447"
+    },
+    {
+      "path": "previews/parts/16_z_top_rod_bridge.svg",
+      "role": "undimensioned_preview",
+      "bytes": 61046,
+      "sha256": "8dde4d717007a224fcb195a6e4e1f75a0c5554f69567818fb709a36dd48e838e"
+    },
+    {
+      "path": "cad/step/17_z_lower_hard_stop.step",
+      "role": "solid_cad",
+      "bytes": 19061,
+      "sha256": "53ea2d0c0365f582fa40ecca8c89f0de12eea37c2223bff7d3e5d31178349ba2"
+    },
+    {
+      "path": "fabrication/stl/17_z_lower_hard_stop.stl",
+      "role": "prototype_mesh",
+      "bytes": 17684,
+      "sha256": "2724f2ca0698d93f7069ea15554772c57d60d2d4d7955e4692d49f4eb50987d3"
+    },
+    {
+      "path": "previews/parts/17_z_lower_hard_stop.svg",
+      "role": "undimensioned_preview",
+      "bytes": 6105,
+      "sha256": "69eabf0b7ae90445b19cc4f3e5246c0545b507e1400318fd62b28bdb76d15348"
+    },
+    {
+      "path": "cad/step/18_lift_yoke.step",
+      "role": "solid_cad",
+      "bytes": 274192,
+      "sha256": "7086a1bd7e74ad140632a4742995ab69bd6e6d3bad1f38287d5b39e69acef3e1"
+    },
+    {
+      "path": "fabrication/stl/18_lift_yoke.stl",
+      "role": "prototype_mesh",
+      "bytes": 130484,
+      "sha256": "4a6bdb333a443a7c62ba91c27784245fd999ef3147bd236f9191cea07f8b41c1"
+    },
+    {
+      "path": "previews/parts/18_lift_yoke.svg",
+      "role": "undimensioned_preview",
+      "bytes": 55684,
+      "sha256": "660dae2ec51a8e82e5b3ddc174ae9af4e46d01cdb9ecddc12eac03a30de100ea"
+    },
+    {
+      "path": "cad/step/19_t8_nut_adapter.step",
+      "role": "solid_cad",
+      "bytes": 41000,
+      "sha256": "58afc48cb3cb20e84c698398a04af61389ad92ff6e32e7ed340ae93d4d15e34a"
+    },
+    {
+      "path": "fabrication/stl/19_t8_nut_adapter.stl",
+      "role": "prototype_mesh",
+      "bytes": 119684,
+      "sha256": "da65899be60ae272dd40fac95c2991b7b7b31c9b53fec942397d8d2756a3d136"
+    },
+    {
+      "path": "previews/parts/19_t8_nut_adapter.svg",
+      "role": "undimensioned_preview",
+      "bytes": 39643,
+      "sha256": "df088c38c6890c37c8a6364138921812f155430ddc94d1542922f7040d8e3e80"
+    },
+    {
+      "path": "cad/step/20_pickup_dowel.step",
+      "role": "solid_cad",
+      "bytes": 5662,
+      "sha256": "991309d9bcd7b231c1f7422f90b7a0ee2912f67db9aac4b77d521ab6c749e592"
+    },
+    {
+      "path": "fabrication/stl/20_pickup_dowel.stl",
+      "role": "prototype_mesh",
+      "bytes": 16684,
+      "sha256": "6fca200e5bd7d4483a12b0737fd681f77d825313019d12fcfff10e2e351ea13b"
+    },
+    {
+      "path": "previews/parts/20_pickup_dowel.svg",
+      "role": "undimensioned_preview",
+      "bytes": 9225,
+      "sha256": "0a35f16abb1aee79718d5c80fc98a64123c36e4b3b599e5bc2fbbe0ad39e155f"
+    },
+    {
+      "path": "cad/step/21_manual_parking_bar.step",
+      "role": "solid_cad",
+      "bytes": 42129,
+      "sha256": "6baf8ed73cd970ee1c2d2d0ab8e08f23d1f637e7f91e2d880c613e8f74793596"
+    },
+    {
+      "path": "fabrication/stl/21_manual_parking_bar.stl",
+      "role": "prototype_mesh",
+      "bytes": 2284,
+      "sha256": "f1d32fb6c49c72ac19a64dea29284155769ba52ff20dcb71f20e980828d3e1e3"
+    },
+    {
+      "path": "previews/parts/21_manual_parking_bar.svg",
+      "role": "undimensioned_preview",
+      "bytes": 3271,
+      "sha256": "37ae2f5f7eb45226bd38caef9ebe9c13a74bb9e0f01c33a0bb3223426b1b0307"
+    },
+    {
+      "path": "cad/step/30_x_dual_rod_endstand.step",
+      "role": "solid_cad",
+      "bytes": 103967,
+      "sha256": "c385fa30a230ee608a60657edf04abc3f1f70c661412c2c327dadf53529e6dab"
+    },
+    {
+      "path": "fabrication/stl/30_x_dual_rod_endstand.stl",
+      "role": "prototype_mesh",
+      "bytes": 172284,
+      "sha256": "13dcf44e6f0d62282dab20e8baeb7fc31ce0a3d4a803f0890f03ecdd998c5c42"
+    },
+    {
+      "path": "previews/parts/30_x_dual_rod_endstand.svg",
+      "role": "undimensioned_preview",
+      "bytes": 40862,
+      "sha256": "6a119b099d1f33efb329fce6256b6618d3bb7745e0f0ad913534eec979a135af"
+    },
+    {
+      "path": "cad/step/31_x_lm8uu_clamp_half.step",
+      "role": "solid_cad",
+      "bytes": 52961,
+      "sha256": "3427035bda25a4b47ac2681a31f46b6f043fc1916dcfb1d72c883bf24dcb7cef"
+    },
+    {
+      "path": "fabrication/stl/31_x_lm8uu_clamp_half.stl",
+      "role": "prototype_mesh",
+      "bytes": 94484,
+      "sha256": "5fbd54cf840567c572b396b8ac6cf2c6e054750ead71bd1b532079539c008daa"
+    },
+    {
+      "path": "previews/parts/31_x_lm8uu_clamp_half.svg",
+      "role": "undimensioned_preview",
+      "bytes": 36990,
+      "sha256": "f4416edf39aa7d69314410f69e3358cda912c386ca88ba6d9e766de5b77e9f84"
+    },
+    {
+      "path": "cad/step/32_two_station_shuttle.step",
+      "role": "solid_cad",
+      "bytes": 424620,
+      "sha256": "0b989e7c97d7c041a8f5fe20afbd436ff352685724b53bd51dd1dee850ad4ea3"
+    },
+    {
+      "path": "fabrication/stl/32_two_station_shuttle.stl",
+      "role": "prototype_mesh",
+      "bytes": 425884,
+      "sha256": "c7d11683c192a6cd0db7f5ee1f1a3ede57faa61ac9a75d9968b1c3446b08616e"
+    },
+    {
+      "path": "previews/parts/32_two_station_shuttle.svg",
+      "role": "undimensioned_preview",
+      "bytes": 129726,
+      "sha256": "17d451484598c19c1441321899e2f732bd73a4bec80b7668883caa892887ce60"
+    },
+    {
+      "path": "cad/step/33_belt_clamp_cap.step",
+      "role": "solid_cad",
+      "bytes": 29872,
+      "sha256": "6f0d7835498f08ba66322597fb24538acbe4b252f771073f6e675826669b8f3d"
+    },
+    {
+      "path": "fabrication/stl/33_belt_clamp_cap.stl",
+      "role": "prototype_mesh",
+      "bytes": 68684,
+      "sha256": "4de599f452562edb9a87c0b528cb1ccd37b556fb66feaa486390b5c7f26a6e1a"
+    },
+    {
+      "path": "previews/parts/33_belt_clamp_cap.svg",
+      "role": "undimensioned_preview",
+      "bytes": 20311,
+      "sha256": "f800aa2fa2a52790825c0c01f12ffc226e717966a61e19ac0f217cdf017fdb39"
+    },
+    {
+      "path": "cad/step/34_x_motor_cradle.step",
+      "role": "solid_cad",
+      "bytes": 94116,
+      "sha256": "527a555c1beb52bbe477ea7743322493adb661c569beb4429a46230b140b5554"
+    },
+    {
+      "path": "fabrication/stl/34_x_motor_cradle.stl",
+      "role": "prototype_mesh",
+      "bytes": 170284,
+      "sha256": "bde35d61d621851a67cf8355f3675e72d633038b858a7c5ccd16ae06a260a5a1"
+    },
+    {
+      "path": "previews/parts/34_x_motor_cradle.svg",
+      "role": "undimensioned_preview",
+      "bytes": 63115,
+      "sha256": "8e362a26f440918dd7c4456610e12fa701ccf0495aa2c110d225eb2b6111cd7b"
+    },
+    {
+      "path": "cad/step/35_x_idler_pedestal.step",
+      "role": "solid_cad",
+      "bytes": 47493,
+      "sha256": "a267a54a6ec4d94f2ae45423c8654edb3519a513a9026a8b05c9cc33c78b1896"
+    },
+    {
+      "path": "fabrication/stl/35_x_idler_pedestal.stl",
+      "role": "prototype_mesh",
+      "bytes": 86484,
+      "sha256": "44e919661418a48a0ddb69acb1cdeb12c897a077cc5e03ae677bd2857a8d5781"
+    },
+    {
+      "path": "previews/parts/35_x_idler_pedestal.svg",
+      "role": "undimensioned_preview",
+      "bytes": 22322,
+      "sha256": "1c1cad25e553fcba8416d3c9958522f55db9cdb1755833abd5bcc48dff8fe054"
+    },
+    {
+      "path": "cad/step/40_han_figure_tray.step",
+      "role": "solid_cad",
+      "bytes": 178834,
+      "sha256": "c636ecaf2e6a797d562fe5af4ecf6170c75a1ca69335a9faaad83457cf968c11"
+    },
+    {
+      "path": "fabrication/stl/40_han_figure_tray.stl",
+      "role": "prototype_mesh",
+      "bytes": 77484,
+      "sha256": "47a2e2a16c5a9e614838b907021be71a816921f917b942e907ced03ce67bb51e"
+    },
+    {
+      "path": "previews/parts/40_han_figure_tray.svg",
+      "role": "undimensioned_preview",
+      "bytes": 12783,
+      "sha256": "2f38a7b3aadc0708fd30c01528d84807a258839ba030328959976b5434ea972f"
+    },
+    {
+      "path": "cad/step/41_carbonite_tray.step",
+      "role": "solid_cad",
+      "bytes": 89167,
+      "sha256": "6b8dd5a9c99d63c4f0a85b8809d3e861d57d5258bc429ac231cd3df2cdcddad1"
+    },
+    {
+      "path": "fabrication/stl/41_carbonite_tray.stl",
+      "role": "prototype_mesh",
+      "bytes": 71484,
+      "sha256": "e6384be3b77687ec1e221f699e208b8f869ba16739d66d4d707bc3bd08b4d443"
+    },
+    {
+      "path": "previews/parts/41_carbonite_tray.svg",
+      "role": "undimensioned_preview",
+      "bytes": 12490,
+      "sha256": "f3452d6706827309da079e290eae677516fbfde95cc12fb7fabdccf40a6622a9"
+    },
+    {
+      "path": "cad/step/42_figure_back_support.step",
+      "role": "solid_cad",
+      "bytes": 57888,
+      "sha256": "3935570644537b1cd9fc0f8cd81a32fbc7f455ab64b62b5c902a1a49ba1fd2bd"
+    },
+    {
+      "path": "fabrication/stl/42_figure_back_support.stl",
+      "role": "prototype_mesh",
+      "bytes": 44684,
+      "sha256": "cb71df2233216b29818f16608a1593e957cc3f0508e9814f5cdd52a07f8a77d6"
+    },
+    {
+      "path": "previews/parts/42_figure_back_support.svg",
+      "role": "undimensioned_preview",
+      "bytes": 16525,
+      "sha256": "ca15c3cb654b491326cb7efde97c0e22fe68c45b188a8c955c77661633ed2ccc"
+    },
+    {
+      "path": "cad/step/00_dock_fit_coupon.step",
+      "role": "solid_cad",
+      "bytes": 35901,
+      "sha256": "cd882773e863c6c6a0ce250bf79c67618271023f2efbb2bac1a8c483c7ac0afa"
+    },
+    {
+      "path": "fabrication/stl/00_dock_fit_coupon.stl",
+      "role": "prototype_mesh",
+      "bytes": 1884,
+      "sha256": "b188adb0fa370275bf3475ab3dbca860b100676e0eb65e6975ca9fdc6ac6eee9"
+    },
+    {
+      "path": "previews/parts/00_dock_fit_coupon.svg",
+      "role": "undimensioned_preview",
+      "bytes": 2605,
+      "sha256": "c800a3d04ca22899056f7b08ffa831a82d25311f15ea116b0ce76164af33da60"
+    },
+    {
+      "path": "cad/step/00_bearing_fit_coupon.step",
+      "role": "solid_cad",
+      "bytes": 33864,
+      "sha256": "153a3471e934df242e993b735eb964952fe88f40ca03a663d217a9d90fa500e4"
+    },
+    {
+      "path": "fabrication/stl/00_bearing_fit_coupon.stl",
+      "role": "prototype_mesh",
+      "bytes": 85684,
+      "sha256": "3a7252c6fbb454e5ea2e6be6be14158c25304488517e70649780390588d9a2aa"
+    },
+    {
+      "path": "previews/parts/00_bearing_fit_coupon.svg",
+      "role": "undimensioned_preview",
+      "bytes": 46584,
+      "sha256": "a5337d7776e81a9054d28f96ce93ec348d57d0593389a530261069bbbd3e2ef1"
+    },
+    {
+      "path": "cad/step/02_joint_strap.step",
+      "role": "solid_cad",
+      "bytes": 22761,
+      "sha256": "02ddc4c46556683350c8e97ffb75af0ddc448dbb0c73c71303acfb9ff0df88e4"
+    },
+    {
+      "path": "fabrication/stl/02_joint_strap.stl",
+      "role": "prototype_mesh",
+      "bytes": 34684,
+      "sha256": "f14d7b66b7bf43a09de0652c8ab08ac8e88cf261beadbbb5614e7951232fba7c"
+    },
+    {
+      "path": "previews/parts/02_joint_strap.svg",
+      "role": "undimensioned_preview",
+      "bytes": 10888,
+      "sha256": "0042b2977f5d371d1ea606b05c9a987b057ae2eb60c0aa1cbea8c87a8cd5697f"
+    },
+    {
+      "path": "cad/step/03_m3_angle_bracket.step",
+      "role": "solid_cad",
+      "bytes": 36741,
+      "sha256": "0abb01b9282e57ffd529f132f7b6ccdc230d67cae45cc8535d81e0f2f4973ba4"
+    },
+    {
+      "path": "fabrication/stl/03_m3_angle_bracket.stl",
+      "role": "prototype_mesh",
+      "bytes": 69084,
+      "sha256": "df245eb323e622df75e94e015cce1632657788bc93ca60f5f0d34a2da211728b"
+    },
+    {
+      "path": "previews/parts/03_m3_angle_bracket.svg",
+      "role": "undimensioned_preview",
+      "bytes": 20980,
+      "sha256": "3d42d27055d542a708aa03f5cb5eb27ad41db8e81fd20323ce6f65d3507ee200"
+    },
+    {
+      "path": "cad/step/50_electronics_mounting_tray.step",
+      "role": "solid_cad",
+      "bytes": 106246,
+      "sha256": "ecbbdce659c84c833959a870d04cbbaff6bbfc36771d852c277a150fdd10c31a"
+    },
+    {
+      "path": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "role": "prototype_mesh",
+      "bytes": 73684,
+      "sha256": "1d99dd8305eeac16aae40bf666b963416b58eeaea375881272e392968772322c"
+    },
+    {
+      "path": "previews/parts/50_electronics_mounting_tray.svg",
+      "role": "undimensioned_preview",
+      "bytes": 23687,
+      "sha256": "655bbccc190fb3b140b9c875f6c936b7d7f7ce0cb05190ab6abca1993a1f59fe"
+    },
+    {
+      "path": "cad/step/51_electronics_standoff.step",
+      "role": "solid_cad",
+      "bytes": 19077,
+      "sha256": "53f2956466ac5714e3de2b622f6acced67a874fc959071413c74dd530cdea7aa"
+    },
+    {
+      "path": "fabrication/stl/51_electronics_standoff.stl",
+      "role": "prototype_mesh",
+      "bytes": 17684,
+      "sha256": "d25823763a5a7a63ae288a673fbd5902a13b36e9f7a4fa8ca638fe94e4b17a97"
+    },
+    {
+      "path": "previews/parts/51_electronics_standoff.svg",
+      "role": "undimensioned_preview",
+      "bytes": 6116,
+      "sha256": "155b1090a9e93e176651d8efec1e898519941a0e873b69dfec17b430c3222d61"
+    },
+    {
+      "path": "cad/step/52_adjustable_switch_bracket.step",
+      "role": "solid_cad",
+      "bytes": 59391,
+      "sha256": "06fc98aafcc09ec0de68876c205df4c72ae85cd85466473333c45e392b75b036"
+    },
+    {
+      "path": "fabrication/stl/52_adjustable_switch_bracket.stl",
+      "role": "prototype_mesh",
+      "bytes": 37084,
+      "sha256": "7fbdc3e853aaefc509be0844b867080f91fd8e71b3ff8724753a2a1d0d28be47"
+    },
+    {
+      "path": "previews/parts/52_adjustable_switch_bracket.svg",
+      "role": "undimensioned_preview",
+      "bytes": 11060,
+      "sha256": "66f5212b41d4e24bcc57bfd856a0d80db720adf1eedcdefc6e40288f38cede47"
+    },
+    {
+      "path": "cad/step/53_limit_switch_striker.step",
+      "role": "solid_cad",
+      "bytes": 25892,
+      "sha256": "5940f823886b94d8d518f50217f60cc1ff3f994ca59390543a85551b393b30bc"
+    },
+    {
+      "path": "fabrication/stl/53_limit_switch_striker.stl",
+      "role": "prototype_mesh",
+      "bytes": 18084,
+      "sha256": "cd937ece206f90fecc3718b3a5a83ec7b774088550e638528ee2499a8f616004"
+    },
+    {
+      "path": "previews/parts/53_limit_switch_striker.svg",
+      "role": "undimensioned_preview",
+      "bytes": 6669,
+      "sha256": "ab25462eec7eef580c234afd4067c563d56fc3f52b67f734c948a3084f226c8c"
+    },
+    {
+      "path": "cad/step/54_wire_clip.step",
+      "role": "solid_cad",
+      "bytes": 45866,
+      "sha256": "9372ac45ecf561afe8985995e14e75b2fd97f0fd532cb5744229ff9d571796ce"
+    },
+    {
+      "path": "fabrication/stl/54_wire_clip.stl",
+      "role": "prototype_mesh",
+      "bytes": 19284,
+      "sha256": "1fa63e06179b53f01a673197a48cf81a704fed262aab0e6b12c8a17390c9cf54"
+    },
+    {
+      "path": "previews/parts/54_wire_clip.svg",
+      "role": "undimensioned_preview",
+      "bytes": 5558,
+      "sha256": "0b07c3c9a649c3f091588e6772fad525d0f215c9c201a528a2a44dd166a65a4b"
+    },
+    {
+      "path": "cad/step/55_clear_guard_corner.step",
+      "role": "solid_cad",
+      "bytes": 64508,
+      "sha256": "1b8e131aafa16fffcaf5d6f79c9ef98fc5583048ea38fa9481d5d4f8dbcd85ce"
+    },
+    {
+      "path": "fabrication/stl/55_clear_guard_corner.stl",
+      "role": "prototype_mesh",
+      "bytes": 36884,
+      "sha256": "25c9f8e45526d1101988c1d94e3e36d5dd54127c4738b1f96904a2871704bbe5"
+    },
+    {
+      "path": "previews/parts/55_clear_guard_corner.svg",
+      "role": "undimensioned_preview",
+      "bytes": 12373,
+      "sha256": "3c83456021b30258e9bf2e624b260b715c96d328a3340d5f3b79008009c7e882"
+    },
+    {
+      "path": "cad/step/56_clear_guard_lid_frame.step",
+      "role": "solid_cad",
+      "bytes": 44786,
+      "sha256": "53b7e4aab722549a0f0b71222d4628085530b21ac236d9d04030399581d89c7a"
+    },
+    {
+      "path": "fabrication/stl/56_clear_guard_lid_frame.stl",
+      "role": "prototype_mesh",
+      "bytes": 69684,
+      "sha256": "48d3b80e1047c9adab673e347ee8081167642295a297e2aecec2564b01c0adce"
+    },
+    {
+      "path": "previews/parts/56_clear_guard_lid_frame.svg",
+      "role": "undimensioned_preview",
+      "bytes": 20924,
+      "sha256": "e74dd1e03aec435bacb38e4ef1428ea08706d1a0d01f8a088aa0e6946cbfe1f0"
+    },
+    {
+      "path": "cad/step/62_base_and_stair_foot.step",
+      "role": "solid_cad",
+      "bytes": 13197,
+      "sha256": "68806c2ac2cec1ce020d5a67f359bfcf054d2daf766381d3a9fc7835649d7513"
+    },
+    {
+      "path": "fabrication/stl/62_base_and_stair_foot.stl",
+      "role": "prototype_mesh",
+      "bytes": 50484,
+      "sha256": "bfcc7d0286283736655e1fecc3799e7731163a52be66c4835ad8b05e6f62c944"
+    },
+    {
+      "path": "previews/parts/62_base_and_stair_foot.svg",
+      "role": "undimensioned_preview",
+      "bytes": 22108,
+      "sha256": "52556771d7e856b0f3bf7b7b36146b3c2cf74dd1d45e887dad7b7ebe8495513a"
+    },
+    {
+      "path": "cad/step/04_base_NE.step",
+      "role": "solid_cad",
+      "bytes": 161175,
+      "sha256": "b8d1c17ad5ac07106bee4eec3e08028a9a586f3bda72c463e5152c08608a93ea"
+    },
+    {
+      "path": "fabrication/stl/04_base_NE.stl",
+      "role": "prototype_mesh",
+      "bytes": 604484,
+      "sha256": "a39f8d4c575e001f7c3bd2c0ee76a247fe6abc85094977b9fe7f361d4f12822c"
+    },
+    {
+      "path": "previews/parts/04_base_NE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 170209,
+      "sha256": "19bf82977a4f69660d8239c567fda8a5adbf4c05fdbeaa5788510fdf30f0b7f7"
+    },
+    {
+      "path": "cad/step/05_deck_NE.step",
+      "role": "solid_cad",
+      "bytes": 1175699,
+      "sha256": "f78faa3b8825ed0479e8437a00501e83bd7d178a35d0b49d01c6688c08c1bec0"
+    },
+    {
+      "path": "fabrication/stl/05_deck_NE.stl",
+      "role": "prototype_mesh",
+      "bytes": 469784,
+      "sha256": "7cb2689c3b446f563f72c748bdad1472a24634508ea9ee1bfbe0175214ceab9c"
+    },
+    {
+      "path": "previews/parts/05_deck_NE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 135413,
+      "sha256": "b8e96d247ca06a510f8500aaccd501e53006968ef3dc94de518a6995eea367fe"
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_NE.step",
+      "role": "solid_cad",
+      "bytes": 1040346,
+      "sha256": "770d8bc153de361bef0224b1ac7e54762b2071c8b0f09ba2595aebe5b4f4d9ec"
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_NE.stl",
+      "role": "prototype_mesh",
+      "bytes": 155684,
+      "sha256": "9caedf09e49399178ac2c8c17787faf2bd994b0dca5728e61412c86d0d983b9c"
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_NE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 105300,
+      "sha256": "d7c1c9eaf64c4eed93d252226bcbf3b4e444d9d17b968778b35c3bc7a51d4de2"
+    },
+    {
+      "path": "cad/step/04_base_NW.step",
+      "role": "solid_cad",
+      "bytes": 207046,
+      "sha256": "5331ba4b704f3aa1619bb91cd47532644908dd5fde43d2c89f0238ebb0fe3eec"
+    },
+    {
+      "path": "fabrication/stl/04_base_NW.stl",
+      "role": "prototype_mesh",
+      "bytes": 604484,
+      "sha256": "98ffce8208597860ef4c9d04032229f1a0713a24d810371b406fd6423ab04b15"
+    },
+    {
+      "path": "previews/parts/04_base_NW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 176209,
+      "sha256": "72e77a16997f67fe0f2e5203843e79bddc1c933b52b3b823722449920afb9409"
+    },
+    {
+      "path": "cad/step/05_deck_NW.step",
+      "role": "solid_cad",
+      "bytes": 1172833,
+      "sha256": "e7054dcb7c38ae4b9db9da371a3f87ae2f87586ee2ef05405e18f13e7009f75d"
+    },
+    {
+      "path": "fabrication/stl/05_deck_NW.stl",
+      "role": "prototype_mesh",
+      "bytes": 469584,
+      "sha256": "f29661f7adccaf0374237198c79aa05676c9649d50d44792d1f42f58f333aa04"
+    },
+    {
+      "path": "previews/parts/05_deck_NW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 145406,
+      "sha256": "028f4837cb184e4014d52516765d0a77d6af5a157dbf7c0e2927c69be87b1714"
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_NW.step",
+      "role": "solid_cad",
+      "bytes": 1039650,
+      "sha256": "bc8f3fb4e84e8968d9ce7d745899e3669f5f32a3c8f731996fcc06f6e65c3320"
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_NW.stl",
+      "role": "prototype_mesh",
+      "bytes": 155684,
+      "sha256": "1283de65441eeb728579c56c255fd25ccb158641e2a9f410e5e44f6d207619ac"
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_NW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 118982,
+      "sha256": "51503aca6ab7377c8a671cc4e23a762d52c028a5b0b0cf51b09741eddcfdf988"
+    },
+    {
+      "path": "cad/step/04_base_SW.step",
+      "role": "solid_cad",
+      "bytes": 161725,
+      "sha256": "c06ed9fed8936635197162348ff977b70e69e08be920b8bbef781fb4dcc431d3"
+    },
+    {
+      "path": "fabrication/stl/04_base_SW.stl",
+      "role": "prototype_mesh",
+      "bytes": 604484,
+      "sha256": "34dfa6f3d6ea59b8c7cc84e54bea1697937f404669dc7f3af50994fba7da5325"
+    },
+    {
+      "path": "previews/parts/04_base_SW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 181100,
+      "sha256": "214004db655f16292eaac45f80e26dbf2c76ec6df51c420503d0acded3800d8c"
+    },
+    {
+      "path": "cad/step/05_deck_SW.step",
+      "role": "solid_cad",
+      "bytes": 1082120,
+      "sha256": "5cd1cf076937f9a99e393c7412c290788e6338dc8e714261f4d8c5ebb80c7f20"
+    },
+    {
+      "path": "fabrication/stl/05_deck_SW.stl",
+      "role": "prototype_mesh",
+      "bytes": 425984,
+      "sha256": "02de86c8cba5b05728c39279d569c07278a4ae58af6db56390c0dd97d31e5852"
+    },
+    {
+      "path": "previews/parts/05_deck_SW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 137404,
+      "sha256": "2ca4b2df14b5655e7d68fd4f9feeaccca9fd36c3aff764bd38a81e09d1b0befa"
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_SW.step",
+      "role": "solid_cad",
+      "bytes": 956205,
+      "sha256": "f4f4cebb1fc3ae2082665da487c677eb62ca159059c0cca6f96a4db7ee17c4d7"
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_SW.stl",
+      "role": "prototype_mesh",
+      "bytes": 103484,
+      "sha256": "6f4b84d94bfa5478ab4e403f3e708fd62d66e0241fa440450623aba42bbfc4fe"
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_SW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 91923,
+      "sha256": "ed0d8163479727706d053f942ebca5bb10159f254739665a03c1912011c61911"
+    },
+    {
+      "path": "cad/step/04_base_SE.step",
+      "role": "solid_cad",
+      "bytes": 206963,
+      "sha256": "6276dd766659e505214740452994eb4481e367b4ce6e396592ac26b7671db045"
+    },
+    {
+      "path": "fabrication/stl/04_base_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 604484,
+      "sha256": "810e096875fbe72fc481e4f21378fa6c34824dbd6528d22b37293c5e90f095c2"
+    },
+    {
+      "path": "previews/parts/04_base_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 172825,
+      "sha256": "d84a50d61b8e110c4b08c52901192af872b282a03711bbf80bc54d29d59922fa"
+    },
+    {
+      "path": "cad/step/05_deck_SE.step",
+      "role": "solid_cad",
+      "bytes": 1067240,
+      "sha256": "237fe624ce320a39b863c8f073da751317875db0aaae2af8e5ba3b4319998be8"
+    },
+    {
+      "path": "fabrication/stl/05_deck_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 381184,
+      "sha256": "968e928b441550ccf35fc69c494c47d73650510a189370d2a646234a3c60b4c1"
+    },
+    {
+      "path": "previews/parts/05_deck_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 116759,
+      "sha256": "b29a395c5a84f251585831051b124546e245bfa20b7d46b6eb322e9b89416267"
+    },
+    {
+      "path": "cad/step/07_grille_diffuser_SE.step",
+      "role": "solid_cad",
+      "bytes": 958326,
+      "sha256": "3cc25521994a28556799749b0ed86007b2a487429481550d1637f83382e5215c"
+    },
+    {
+      "path": "fabrication/stl/07_grille_diffuser_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 110284,
+      "sha256": "c699b0bdd79d461cfdf905ec9032b49f2bb466a886e779b8ac9e1baea09eff5e"
+    },
+    {
+      "path": "previews/parts/07_grille_diffuser_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 87850,
+      "sha256": "b06ed7cc7bbf84d056628849edb69b434e4f5c7bd8b461ce8fc9a0faab273d74"
+    },
+    {
+      "path": "cad/step/08_circular_pit_collar_right.step",
+      "role": "solid_cad",
+      "bytes": 34192,
+      "sha256": "429c07bcf631be28dbaeaafa0743d95d807d0496a99066ac5a02b1c0a8a167db"
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_right.stl",
+      "role": "prototype_mesh",
+      "bytes": 93684,
+      "sha256": "dd0a6b0a1dcf75bb1eed1ccd73be510e572c58b53d567556e8e7d30c40545ec7"
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_right.svg",
+      "role": "undimensioned_preview",
+      "bytes": 58019,
+      "sha256": "7bbdff4786e788161570ef7fcb904ef1484d0edfcdcc5e92cfaecb42ae5ccee9"
+    },
+    {
+      "path": "cad/step/08_circular_pit_collar_left.step",
+      "role": "solid_cad",
+      "bytes": 32957,
+      "sha256": "ba1e2bb8f044aa3fb6cae5b519a520df7aabe3b14a11b1c100223909d08fee68"
+    },
+    {
+      "path": "fabrication/stl/08_circular_pit_collar_left.stl",
+      "role": "prototype_mesh",
+      "bytes": 93684,
+      "sha256": "b48d230ffee7b22befd0ff0782092157e832400a32840a83bba4f8b620a4c51a"
+    },
+    {
+      "path": "previews/parts/08_circular_pit_collar_left.svg",
+      "role": "undimensioned_preview",
+      "bytes": 62358,
+      "sha256": "b7509b62f85d562497974b48d4f14776de8b43e1daa6b59d2d8b414a5f5e72ae"
+    },
+    {
+      "path": "cad/step/06_led_window_cup.step",
+      "role": "solid_cad",
+      "bytes": 120268,
+      "sha256": "0f99b8ad3922743db0be5d982f298ddfd6e15ac57f19259064ea37f801464e20"
+    },
+    {
+      "path": "fabrication/stl/06_led_window_cup.stl",
+      "role": "prototype_mesh",
+      "bytes": 6284,
+      "sha256": "30a1f6aa608d8be8de170b3e41cd5c1617ba0429f80e691bcbf930bd5cfd5e1e"
+    },
+    {
+      "path": "previews/parts/06_led_window_cup.svg",
+      "role": "undimensioned_preview",
+      "bytes": 7173,
+      "sha256": "9354186149396e326637aad05e1bd71c63a900944149f8c51da45d5005c9fc92"
+    },
+    {
+      "path": "cad/step/70_scenery_tubular_hood_pier.step",
+      "role": "solid_cad",
+      "bytes": 128962,
+      "sha256": "bba638f15cc8f479bed6142e24152c1c3d789bc197b4f0e83aa9789e032f1a60"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_tubular_hood_pier.stl",
+      "role": "prototype_mesh",
+      "bytes": 154884,
+      "sha256": "3d01c4fd6a119f64ed6c5b38626010639537b8031312b8e41eea193410c19ec6"
+    },
+    {
+      "path": "previews/parts/70_scenery_tubular_hood_pier.svg",
+      "role": "undimensioned_preview",
+      "bytes": 46671,
+      "sha256": "b22b2db76cd44c4e65c3c2396ed9e2123d8875617a959fdf448f146337ee9c18"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_NE.step",
+      "role": "solid_cad",
+      "bytes": 141450,
+      "sha256": "6e5757b293f5709157b68b7ca1dbecdc27152bd4caffd15e97db2fc1551b09a6"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_NE.stl",
+      "role": "prototype_mesh",
+      "bytes": 217284,
+      "sha256": "055797e3b650a55ccb186c06a472e50469169d19cc21e5a6b293942074337936"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_NE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 110484,
+      "sha256": "7a029e92413c8c34fcabe941ca69b045386bda00dc9288afbb9b2550aaabcfff"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_NW.step",
+      "role": "solid_cad",
+      "bytes": 141768,
+      "sha256": "3b267decdd5d58341d57d995010d5e4cfcc33855d05e24bb6c8d8922a41b7d18"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_NW.stl",
+      "role": "prototype_mesh",
+      "bytes": 217284,
+      "sha256": "c3fd58bf9df52bada2e6ba1ae9cddccb4393fa8c80b850f7eab7b0f77eeb78bb"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_NW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 66561,
+      "sha256": "7aeb1db4dce6f9dc9fe293f5f84f3fd78abd1a49a232144f47acf0d32fc5b324"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_SW.step",
+      "role": "solid_cad",
+      "bytes": 141876,
+      "sha256": "b30260204ba1b3ed04193be754b2eee06a57a5b00c8e05808cde298bb2a13ce8"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_SW.stl",
+      "role": "prototype_mesh",
+      "bytes": 217284,
+      "sha256": "ccc521a1eae68d84ff40483aa51c360bc04dce2c277912169f52dc846efe9b1f"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_SW.svg",
+      "role": "undimensioned_preview",
+      "bytes": 115977,
+      "sha256": "aad50c89c1e812df3a87dc47447b9506e9fcf89b86c888c300c032cfb12f7481"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_SE.step",
+      "role": "solid_cad",
+      "bytes": 121015,
+      "sha256": "3ba01c6ab719bb58246643c13f4da74050a4addcacb102c940b8c26beb9c8d8d"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 199484,
+      "sha256": "09c6763b37bcf3629f87c763badd720cfe4323f4c2cef72608c9ff6cf62b0e1b"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 110857,
+      "sha256": "24c7464dbbd4e46dc5796467fc901fee50e40b2ee2cffcda7f9dc18e390d3762"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_seam_strap.step",
+      "role": "solid_cad",
+      "bytes": 24947,
+      "sha256": "2e42ab08523928261f31252a3c520afd251d6a2f8585f792d7c27841c2a61e2f"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_seam_strap.stl",
+      "role": "prototype_mesh",
+      "bytes": 34684,
+      "sha256": "0a4a7a785642e08c3c89fe21f0d2e7c9f3d73e912a00d3ea71acb6b25e5cf619"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_seam_strap.svg",
+      "role": "undimensioned_preview",
+      "bytes": 10991,
+      "sha256": "12da32d03136738c875844ad9b909e42c6a6ca69a76ccbb194f6c19cd7d5dd61"
+    },
+    {
+      "path": "cad/step/70_scenery_hood_downlight_diffuser.step",
+      "role": "solid_cad",
+      "bytes": 5752,
+      "sha256": "945dfd02f9de594f90b5c3840ba41f873b74689ab02c504202441bd62de1e8e2"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_downlight_diffuser.stl",
+      "role": "prototype_mesh",
+      "bytes": 16684,
+      "sha256": "dfd8d78060b7726a350018a1e5c868d0512bfeadec0859cf6a0b2a9ace967097"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_downlight_diffuser.svg",
+      "role": "undimensioned_preview",
+      "bytes": 12031,
+      "sha256": "bdc339b5783f98404fbb82add0edd3808b2a5eb0ff44fcba244af1cec0643d71"
+    },
+    {
+      "path": "cad/step/70_scenery_hanging_tool_canister.step",
+      "role": "solid_cad",
+      "bytes": 69676,
+      "sha256": "209ff54f7213ffbe09cc3bd5a842f51f70e296f8ff114ddb098c7d7a42325ec9"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "role": "prototype_mesh",
+      "bytes": 136384,
+      "sha256": "215288d4efdccdd9422feeba2521b273d24e1397c0b43b590fe8118ea871cdab"
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_tool_canister.svg",
+      "role": "undimensioned_preview",
+      "bytes": 70859,
+      "sha256": "96de472f01c6ee05a447f6022211f872a0450cfa0f0e9a6b6de41c2a4d954424"
+    },
+    {
+      "path": "cad/step/70_scenery_hanging_hose_loop.step",
+      "role": "solid_cad",
+      "bytes": 31689,
+      "sha256": "a95c6ea23b9ade1720e25b56f44bb83710a8485bae3724ec4fb13937163c5378"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "role": "prototype_mesh",
+      "bytes": 48284,
+      "sha256": "bda068e7620c2f0b0859b1be61c76321e2bc83691d95f11aa4703bd31fcc2141"
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_hose_loop.svg",
+      "role": "undimensioned_preview",
+      "bytes": 28442,
+      "sha256": "378bcdba910ad5e3a27a72dfac75933a73b5b9fc666255cfb6cb320dc485e24b"
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_standoff.step",
+      "role": "solid_cad",
+      "bytes": 9566,
+      "sha256": "9d1ffe795dec3876ee122dbbc5af41a3ea6d3b21d39badd50273a8da1973672c"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_standoff.stl",
+      "role": "prototype_mesh",
+      "bytes": 33684,
+      "sha256": "41747d4bdab38a63638359a342c3a426f33da9ef47ea9b901853cd52719bb1bc"
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_standoff.svg",
+      "role": "undimensioned_preview",
+      "bytes": 16251,
+      "sha256": "46fc08c7abb00fc590786f608f055f280f1dcf663becfcd5046b4b21aa8441d8"
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_left.step",
+      "role": "solid_cad",
+      "bytes": 38055,
+      "sha256": "0795310909236018e8db37d083dfe1f1bd64e7aad03d5506e670eb3410f9f31f"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_left.stl",
+      "role": "prototype_mesh",
+      "bytes": 60284,
+      "sha256": "0afb01ab57b22ac8345c438aa51d7b407bd1cf6497e14f0c90e8ae640c19db6f"
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_left.svg",
+      "role": "undimensioned_preview",
+      "bytes": 23446,
+      "sha256": "c2a9d02595988fa86c24f90ef7894de46823a61e4f52c1533a562662f71e8fe6"
+    },
+    {
+      "path": "cad/step/70_scenery_claw_bridge_right.step",
+      "role": "solid_cad",
+      "bytes": 38014,
+      "sha256": "a566c47f3361421f61f9bfd7ab0eea7fa0f275093f2f1a66513dfe8d1f7f62f3"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_claw_bridge_right.stl",
+      "role": "prototype_mesh",
+      "bytes": 60284,
+      "sha256": "861ac5c37935cadf91c98f0633f8124bc97633bdf2efffa70419e5ef51b57003"
+    },
+    {
+      "path": "previews/parts/70_scenery_claw_bridge_right.svg",
+      "role": "undimensioned_preview",
+      "bytes": 19743,
+      "sha256": "009fd3681bd9e97194aaddd19ed740bb533b44cd9fa5244339cb5ceb618021c7"
+    },
+    {
+      "path": "cad/step/70_scenery_retracted_claw_static.step",
+      "role": "solid_cad",
+      "bytes": 88894,
+      "sha256": "7eb8a0f1dd5b27bdb71849ba9d9b993ad237b1a28164d4dbf8d3612eab84a7f5"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_retracted_claw_static.stl",
+      "role": "prototype_mesh",
+      "bytes": 54684,
+      "sha256": "89a9cd65b181e4e5a117331e6be25e94340f4f33efe240bea7ad7067b055dae5"
+    },
+    {
+      "path": "previews/parts/70_scenery_retracted_claw_static.svg",
+      "role": "undimensioned_preview",
+      "bytes": 17702,
+      "sha256": "2ded7d5456510b552f2006c7d9cd5a1d7d86d8f62e45d37b73784af8a3279766"
+    },
+    {
+      "path": "cad/step/70_scenery_rear_illuminated_stair.step",
+      "role": "solid_cad",
+      "bytes": 341450,
+      "sha256": "0c30533629b698f39f1033c2248bdd04bd3695012ab9db132e2e1cb67b7d51a6"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_illuminated_stair.stl",
+      "role": "prototype_mesh",
+      "bytes": 412284,
+      "sha256": "08b5e308596bb11b1138d159f67765b023434ccccc36f60ef59754ba57325ef2"
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_illuminated_stair.svg",
+      "role": "undimensioned_preview",
+      "bytes": 146421,
+      "sha256": "e7b025c0ef862c5d4ed0aa962df855af82f4a61beb8e0b1df04ca2a3c4297f7b"
+    },
+    {
+      "path": "cad/step/70_scenery_stair_riser_diffuser.step",
+      "role": "solid_cad",
+      "bytes": 15472,
+      "sha256": "0928bfdbccbf3f357850b4476cfc02bf503800f0b5a6ddc4c656aa1c66e65dc2"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_stair_riser_diffuser.stl",
+      "role": "prototype_mesh",
+      "bytes": 684,
+      "sha256": "2a1617a457a2d288aa45225d64f3bca1d200f54bd9cd0bf191d3666afcff1d02"
+    },
+    {
+      "path": "previews/parts/70_scenery_stair_riser_diffuser.svg",
+      "role": "undimensioned_preview",
+      "bytes": 1459,
+      "sha256": "cceb09c29cb78d09bf1e4ff994bc3b1c48ce7d3a57887df20aae137c8d5613a5"
+    },
+    {
+      "path": "cad/step/70_scenery_rear_balcony_half.step",
+      "role": "solid_cad",
+      "bytes": 149351,
+      "sha256": "517b759e2120343c9a01f89da1d07998af158e92ea0301031ccbd9c644fc96d9"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_balcony_half.stl",
+      "role": "prototype_mesh",
+      "bytes": 175484,
+      "sha256": "4a665fe58bf4f223fa9addf69fb53856dd3682037585ecb205971302f656f6c9"
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_balcony_half.svg",
+      "role": "undimensioned_preview",
+      "bytes": 58505,
+      "sha256": "f40b2f44ddacd692fa6c46b21a76a6394b69d97f43afa8672bab8b1eef1dba29"
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_fascia_diffuser.step",
+      "role": "solid_cad",
+      "bytes": 15476,
+      "sha256": "84ca23d4717cb9b32f3059adcd858ffcc48daa4a41c3a8ef9bd9426a503e3de0"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_fascia_diffuser.stl",
+      "role": "prototype_mesh",
+      "bytes": 684,
+      "sha256": "47209d027bf7af028318c411d6676a151426f6da3bfed374596b8f805712d41b"
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_fascia_diffuser.svg",
+      "role": "undimensioned_preview",
+      "bytes": 1435,
+      "sha256": "b84047780718e5c1dd5c2fba44f606698fe7226cfd8ab9280e3620c7a05bf32b"
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_join_strap.step",
+      "role": "solid_cad",
+      "bytes": 24899,
+      "sha256": "e44b0146838256374d1e7fdd13fd6b8d807fc30c55628cad760517ffb4dc637e"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_join_strap.stl",
+      "role": "prototype_mesh",
+      "bytes": 34684,
+      "sha256": "f9b15d059c5908e6340ca057a62e855eb36cd199e0c14e612ae120c5235f0806"
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_join_strap.svg",
+      "role": "undimensioned_preview",
+      "bytes": 10929,
+      "sha256": "58a6ac0533a5b28b0181d44b880e62ca6d98749542abddb9b8de855f24cfd5b8"
+    },
+    {
+      "path": "cad/step/70_scenery_stair_balcony_join.step",
+      "role": "solid_cad",
+      "bytes": 31532,
+      "sha256": "9b36e9295d644f381a296ea1cc0fca32ecc0caae0391b516ad32adcad5d70ad1"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_stair_balcony_join.stl",
+      "role": "prototype_mesh",
+      "bytes": 35084,
+      "sha256": "fb7e558b08b23232296e656a112bc71d00eac75c4d4abd8c1e9fb1415532512f"
+    },
+    {
+      "path": "previews/parts/70_scenery_stair_balcony_join.svg",
+      "role": "undimensioned_preview",
+      "bytes": 11358,
+      "sha256": "accc72f6a72011487c90c7aacbd5cb7b70d3eae48b3946a8be177c0493874e8f"
+    },
+    {
+      "path": "cad/step/70_scenery_rear_leg_foot.step",
+      "role": "solid_cad",
+      "bytes": 24716,
+      "sha256": "032727d50dbb9ae1c64a0a88cdb4e0ac0db390d4399f8ad5120865ac6b678e81"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_leg_foot.stl",
+      "role": "prototype_mesh",
+      "bytes": 34484,
+      "sha256": "ffdbb4882d26f2fa035ffec4e60a0bb9f894cc104f7276338332e72065de5fc4"
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_leg_foot.svg",
+      "role": "undimensioned_preview",
+      "bytes": 6199,
+      "sha256": "2625e6c026cdc6fc84fce3159a36ede6ef23cfbfc8bdffeb34392f622b47f836"
+    },
+    {
+      "path": "cad/step/70_scenery_rear_leg_half.step",
+      "role": "solid_cad",
+      "bytes": 48868,
+      "sha256": "744bfd403f0c1f23bdb53a139b0ba00cde86802f71c4a2b92f5d8e56c506bec7"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_rear_leg_half.stl",
+      "role": "prototype_mesh",
+      "bytes": 19284,
+      "sha256": "d7e7a9bfc1fa17e385bb70a615aab08c88aa25ee7d2821675db38e8ff7027505"
+    },
+    {
+      "path": "previews/parts/70_scenery_rear_leg_half.svg",
+      "role": "undimensioned_preview",
+      "bytes": 7540,
+      "sha256": "23ed8beeb28ff00b6a0f28a8ae22d64d5722cf7bfe0a5ef5f30979f81928e1c6"
+    },
+    {
+      "path": "cad/step/70_scenery_balcony_triple_rail.step",
+      "role": "solid_cad",
+      "bytes": 197001,
+      "sha256": "d86e48ef538da7ec33fb88a8caf03b5dda05e645cfdd0be81e7d1d1ea67213ea"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_balcony_triple_rail.stl",
+      "role": "prototype_mesh",
+      "bytes": 239884,
+      "sha256": "2796d51eae62419b998a84f2d9547054c46566b21420e8df102a28c8dd221676"
+    },
+    {
+      "path": "previews/parts/70_scenery_balcony_triple_rail.svg",
+      "role": "undimensioned_preview",
+      "bytes": 62058,
+      "sha256": "983d1fb96a771521f5426aa02a286c0d441f7842fd2910f8e368ad7a15641d09"
+    },
+    {
+      "path": "cad/step/70_scenery_carbonite_block_stylized.step",
+      "role": "solid_cad",
+      "bytes": 672484,
+      "sha256": "135c4017fc7007072c51ed00a255148b2aa939f59894eca281418e64f282f690"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_carbonite_block_stylized.stl",
+      "role": "prototype_mesh",
+      "bytes": 347384,
+      "sha256": "4912c3e9262bc545dc717c9394da501b95bd6667e099ef9b489a509d34634555"
+    },
+    {
+      "path": "previews/parts/70_scenery_carbonite_block_stylized.svg",
+      "role": "undimensioned_preview",
+      "bytes": 119214,
+      "sha256": "3d0330adb4fb98f848a56cf521de81b4d708b0faa03405ddb29c0c01c93ff30a"
+    },
+    {
+      "path": "cad/step/70_scenery_control_console.step",
+      "role": "solid_cad",
+      "bytes": 110437,
+      "sha256": "c92c8e83f761a103d4c6ef18d090d8390a97088c00f1ecb997fbc734f817db58"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_control_console.stl",
+      "role": "prototype_mesh",
+      "bytes": 122084,
+      "sha256": "8ede0c17184677de0a10fef8446107b29f62002c1abb995ce1c9d59d5b4adc35"
+    },
+    {
+      "path": "previews/parts/70_scenery_control_console.svg",
+      "role": "undimensioned_preview",
+      "bytes": 30635,
+      "sha256": "143888364fb696f646f10943a2eb84c1a55f2eede6b8ad72c600877b7878e72e"
+    }
+  ],
+  "unchecked": [
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance."
+  ],
+  "errors": []
+}

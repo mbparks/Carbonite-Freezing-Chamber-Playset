@@ -1,0 +1,60 @@
+{
+  "checked_date": "2026-11-26",
+  "scope": "Actual images were visually inspected. Image bytes are working references and are not bundled in this authored CAD package.",
+  "sources": [
+    {
+      "id": "F1",
+      "title": "Carbon-freezing, official Star Wars Databank film still",
+      "url": "https://www.starwars.com/databank/carbon-freezing",
+      "image_url": "https://lumiere-a.akamaihd.net/v1/images/carbon-freezing-main-image_92b3d8cd.jpeg",
+      "observed": [
+        "Circular central mouth and heavy dark collar",
+        "Three concentric bands of long narrow radial floor slots",
+        "Amber illuminated stair risers with circular side lights",
+        "Upright slab and side control detail"
+      ],
+      "source_type": "Officially published film frame"
+    },
+    {
+      "id": "F2",
+      "title": "Defining Moments: I Know, Lucasfilm set photograph",
+      "url": "https://www.lucasfilm.com/news/defining-moments-i-know/",
+      "image_url": "https://www.lucasfilm.com/app/uploads/gallery-1-22.jpg",
+      "observed": [
+        "Broad circular overhead drum with deep skirt",
+        "Hanging cylinders, box equipment and looping hoses",
+        "Central retrieval claw",
+        "Rear rising stair and elevated walkway with triple horizontal rails"
+      ],
+      "source_type": "Official Lucasfilm behind-the-scenes photograph"
+    },
+    {
+      "id": "F3",
+      "title": "Bespin, official Star Wars Databank wide film frame",
+      "url": "https://www.starwars.com/databank/bespin/",
+      "image_url": "https://lumiere-a.akamaihd.net/v1/images/bespin-bio-8_e59ad37d.jpeg",
+      "observed": [
+        "Round chamber floor and orange light bands",
+        "Rear stair ascending to an upper walkway",
+        "Blue background versus amber floor",
+        "Dark overhead industrial equipment"
+      ],
+      "source_type": "Officially published film frame"
+    },
+    {
+      "id": "F4",
+      "title": "Studying Skywalkers: Anatomy of a Scene - The Carbon Freeze Aftermath",
+      "url": "https://www.starwars.com/news/studying-skywalkers-carbon-freeze",
+      "observed": [
+        "Text corroborates orange/blue palette and black platform",
+        "Text corroborates overhead claw descending and raising the carbonite slab"
+      ],
+      "source_type": "Official scene analysis"
+    }
+  ],
+  "limitations": [
+    "No absolute movie set dimensions inferred from uncalibrated frames",
+    "Reduced proportions, counts, 120mm pit, printed joins and four pipe supports are original design choices",
+    "Static claw does not replace the hidden lift/shuttle automation"
+  ]
+}

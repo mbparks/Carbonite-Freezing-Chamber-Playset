@@ -1,0 +1,311 @@
+{
+  "geometry_status": "PASS",
+  "part_count": 75,
+  "checks": [
+    {
+      "name": "01_wall_front_back",
+      "status": "PASS"
+    },
+    {
+      "name": "01_wall_sides",
+      "status": "PASS"
+    },
+    {
+      "name": "01_wall_corners",
+      "status": "PASS"
+    },
+    {
+      "name": "10_z_lower_rod_mount",
+      "status": "PASS"
+    },
+    {
+      "name": "11_thrust_stool",
+      "status": "PASS"
+    },
+    {
+      "name": "12_thrust_support_plate",
+      "status": "PASS"
+    },
+    {
+      "name": "13_motor_tower_post_half",
+      "status": "PASS"
+    },
+    {
+      "name": "14_tower_joint_strap",
+      "status": "PASS"
+    },
+    {
+      "name": "15_z_motor_mount",
+      "status": "PASS"
+    },
+    {
+      "name": "16_z_top_rod_bridge",
+      "status": "PASS"
+    },
+    {
+      "name": "17_z_lower_hard_stop",
+      "status": "PASS"
+    },
+    {
+      "name": "18_lift_yoke",
+      "status": "PASS"
+    },
+    {
+      "name": "19_t8_nut_adapter",
+      "status": "PASS"
+    },
+    {
+      "name": "20_pickup_dowel",
+      "status": "PASS"
+    },
+    {
+      "name": "21_manual_parking_bar",
+      "status": "PASS"
+    },
+    {
+      "name": "30_x_dual_rod_endstand",
+      "status": "PASS"
+    },
+    {
+      "name": "31_x_lm8uu_clamp_half",
+      "status": "PASS"
+    },
+    {
+      "name": "32_two_station_shuttle",
+      "status": "PASS"
+    },
+    {
+      "name": "33_belt_clamp_cap",
+      "status": "PASS"
+    },
+    {
+      "name": "34_x_motor_cradle",
+      "status": "PASS"
+    },
+    {
+      "name": "35_x_idler_pedestal",
+      "status": "PASS"
+    },
+    {
+      "name": "40_han_figure_tray",
+      "status": "PASS"
+    },
+    {
+      "name": "41_carbonite_tray",
+      "status": "PASS"
+    },
+    {
+      "name": "42_figure_back_support",
+      "status": "PASS"
+    },
+    {
+      "name": "00_dock_fit_coupon",
+      "status": "PASS"
+    },
+    {
+      "name": "00_bearing_fit_coupon",
+      "status": "PASS"
+    },
+    {
+      "name": "02_joint_strap",
+      "status": "PASS"
+    },
+    {
+      "name": "03_m3_angle_bracket",
+      "status": "PASS"
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "status": "PASS"
+    },
+    {
+      "name": "51_electronics_standoff",
+      "status": "PASS"
+    },
+    {
+      "name": "52_adjustable_switch_bracket",
+      "status": "PASS"
+    },
+    {
+      "name": "53_limit_switch_striker",
+      "status": "PASS"
+    },
+    {
+      "name": "54_wire_clip",
+      "status": "PASS"
+    },
+    {
+      "name": "55_clear_guard_corner",
+      "status": "PASS"
+    },
+    {
+      "name": "56_clear_guard_lid_frame",
+      "status": "PASS"
+    },
+    {
+      "name": "62_base_and_stair_foot",
+      "status": "PASS"
+    },
+    {
+      "name": "04_base_NE",
+      "status": "PASS"
+    },
+    {
+      "name": "05_deck_NE",
+      "status": "PASS"
+    },
+    {
+      "name": "07_grille_diffuser_NE",
+      "status": "PASS"
+    },
+    {
+      "name": "04_base_NW",
+      "status": "PASS"
+    },
+    {
+      "name": "05_deck_NW",
+      "status": "PASS"
+    },
+    {
+      "name": "07_grille_diffuser_NW",
+      "status": "PASS"
+    },
+    {
+      "name": "04_base_SW",
+      "status": "PASS"
+    },
+    {
+      "name": "05_deck_SW",
+      "status": "PASS"
+    },
+    {
+      "name": "07_grille_diffuser_SW",
+      "status": "PASS"
+    },
+    {
+      "name": "04_base_SE",
+      "status": "PASS"
+    },
+    {
+      "name": "05_deck_SE",
+      "status": "PASS"
+    },
+    {
+      "name": "07_grille_diffuser_SE",
+      "status": "PASS"
+    },
+    {
+      "name": "08_circular_pit_collar_right",
+      "status": "PASS"
+    },
+    {
+      "name": "08_circular_pit_collar_left",
+      "status": "PASS"
+    },
+    {
+      "name": "06_led_window_cup",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_tubular_hood_pier",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NE",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_NW",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SW",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_quadrant_SE",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_seam_strap",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hood_downlight_diffuser",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hanging_tool_canister",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_hanging_hose_loop",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_claw_bridge_standoff",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_claw_bridge_left",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_claw_bridge_right",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_retracted_claw_static",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_rear_illuminated_stair",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_stair_riser_diffuser",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_rear_balcony_half",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_balcony_join_strap",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_stair_balcony_join",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_rear_leg_foot",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_rear_leg_half",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_balcony_triple_rail",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_carbonite_block_stylized",
+      "status": "PASS"
+    },
+    {
+      "name": "70_scenery_control_console",
+      "status": "PASS"
+    }
+  ],
+  "units": "mm",
+  "linear_deflection_mm": 0.04,
+  "angular_deflection_rad": 0.15,
+  "physical_test": "not_run",
+  "slicer_preview": "not_run"
+}

@@ -1,0 +1,75 @@
+{
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "target": "bambulab",
+  "units": "mm",
+  "process": "3d_printing",
+  "supplier": "In-house",
+  "material": "PETG mechanical parts; PLA/PETG scenery; translucent PETG diffusers; actual filament unconfirmed",
+  "stock_thickness_mm": null,
+  "status": "concept",
+  "primary_upload": "fabrication/stl/00_dock_fit_coupon.stl",
+  "parameters_file": "source/parameters.json",
+  "model_source": "source/model.py",
+  "drawing_file": "drawings/Carbon-Freezing-Chamber-Dimensioned-Reference-R2.pdf",
+  "geometry_report": "verification/assembly_export_report.json",
+  "machine_setup_file": "setup/machine_setup.json",
+  "checks": {
+    "requirements": {
+      "status": "not_checked",
+      "evidence": "CAD and plan address requested functions; actual figure, physical hardware and automation remain to commission."
+    },
+    "geometry": {
+      "status": "pass",
+      "evidence": "75 valid single solids and reopened STL topology checks."
+    },
+    "export_consistency": {
+      "status": "pass",
+      "evidence": "75 STEP round trips; source bounds/volume checked and exported bytes hashed."
+    },
+    "manufacturability": {
+      "status": "not_checked",
+      "evidence": "Nominal part envelopes reviewed. Actual slicing, supports, material, fit coupons and physical finishing pending."
+    },
+    "drawing": {
+      "status": "pass",
+      "evidence": "112-page illustrated build guide rendered and visually inspected; 12 exploded plates and 75 individual STL pages. Unchanged dimension sheets retain the prior verified hashes. See document_review.json."
+    },
+    "units_revision": {
+      "status": "pass",
+      "evidence": "Current sources, exports and drawings use millimeters and revision R2."
+    },
+    "machine_setup": {
+      "status": "not_checked",
+      "evidence": "Actual printer/nozzle/filament/plate profiles not confirmed; no sliced preview."
+    }
+  },
+  "critical_unknowns": [
+    "Exact Han figure envelope and retention",
+    "Physical fits, screw journals, bearing/collar and coupling assembly",
+    "Slicer/toolpath inspection and printed strength",
+    "Real switches, wires and populated electronics fit",
+    "Controller firmware and powered commissioning",
+    "Power-loss restraint and guard validation",
+    "Scenic overhead support stiffness, rear balcony stability and fastener grip after actual printing"
+  ],
+  "assumptions": [
+    "Indoor adult hobby build",
+    "0.35 kg moving-load allowance, not a rating",
+    "Nominal 60 x 44 x 112 mm maximum standing payload",
+    "No simultaneous axis movement",
+    "43 pixels with 48-pixel electrical allowance",
+    "Film imagery guides visible form and lighting; all dimensions and four support locations are original toy packaging choices"
+  ],
+  "vendor_sources": [
+    {
+      "url": "https://blog.bambulab.com/h2s-the-ultimate-single-nozzle-3d-printer-now-bigger-than-ever/",
+      "checked_date": "2026-11-26",
+      "evidence": "Published H2S build volume 340 x 320 x 340 mm; geometry fits nominal envelope, actual setup unresolved."
+    }
+  ],
+  "documentation_edition": "Illustrated assembly",
+  "assembly_sequence_file": "source/assembly_sequence.json",
+  "assembly_index_file": "setup/assembly-order.csv",
+  "build_guide_file": "drawings/Carbon-Freezing-Chamber-Build-Plan-R2.pdf"
+}

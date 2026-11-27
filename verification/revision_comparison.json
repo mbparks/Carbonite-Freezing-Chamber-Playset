@@ -1,0 +1,545 @@
+{
+  "method": "SHA256 comparison of actual STL bytes",
+  "counts": {
+    "added": 28,
+    "changed": 5,
+    "identical STL geometry": 42,
+    "removed": 14
+  },
+  "files": [
+    {
+      "stl": "00_bearing_fit_coupon.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "3a7252c6fbb454e5ea2e6be6be14158c25304488517e70649780390588d9a2aa",
+      "R2_sha256": "3a7252c6fbb454e5ea2e6be6be14158c25304488517e70649780390588d9a2aa"
+    },
+    {
+      "stl": "00_dock_fit_coupon.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "b188adb0fa370275bf3475ab3dbca860b100676e0eb65e6975ca9fdc6ac6eee9",
+      "R2_sha256": "b188adb0fa370275bf3475ab3dbca860b100676e0eb65e6975ca9fdc6ac6eee9"
+    },
+    {
+      "stl": "01_wall_corners.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "8985d82a952a29fa72ec89e6273e9f0341ba93955c60632b1a96dbe1f31794e6",
+      "R2_sha256": "8985d82a952a29fa72ec89e6273e9f0341ba93955c60632b1a96dbe1f31794e6"
+    },
+    {
+      "stl": "01_wall_front_back.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "2e443ec2eb8027bc148f8b579ebf9cc75a9a545c2e38de7b35898f8f91065896",
+      "R2_sha256": "2e443ec2eb8027bc148f8b579ebf9cc75a9a545c2e38de7b35898f8f91065896"
+    },
+    {
+      "stl": "01_wall_sides.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "ab10868658478cbd54c5fc3f6fef4775dc518c305443887b34b81ce84e98e435",
+      "R2_sha256": "ab10868658478cbd54c5fc3f6fef4775dc518c305443887b34b81ce84e98e435"
+    },
+    {
+      "stl": "02_joint_strap.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "f14d7b66b7bf43a09de0652c8ab08ac8e88cf261beadbbb5614e7951232fba7c",
+      "R2_sha256": "f14d7b66b7bf43a09de0652c8ab08ac8e88cf261beadbbb5614e7951232fba7c"
+    },
+    {
+      "stl": "03_m3_angle_bracket.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "df245eb323e622df75e94e015cce1632657788bc93ca60f5f0d34a2da211728b",
+      "R2_sha256": "df245eb323e622df75e94e015cce1632657788bc93ca60f5f0d34a2da211728b"
+    },
+    {
+      "stl": "04_base_NE.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "a39f8d4c575e001f7c3bd2c0ee76a247fe6abc85094977b9fe7f361d4f12822c",
+      "R2_sha256": "a39f8d4c575e001f7c3bd2c0ee76a247fe6abc85094977b9fe7f361d4f12822c"
+    },
+    {
+      "stl": "04_base_NW.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "98ffce8208597860ef4c9d04032229f1a0713a24d810371b406fd6423ab04b15",
+      "R2_sha256": "98ffce8208597860ef4c9d04032229f1a0713a24d810371b406fd6423ab04b15"
+    },
+    {
+      "stl": "04_base_SE.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "810e096875fbe72fc481e4f21378fa6c34824dbd6528d22b37293c5e90f095c2",
+      "R2_sha256": "810e096875fbe72fc481e4f21378fa6c34824dbd6528d22b37293c5e90f095c2"
+    },
+    {
+      "stl": "04_base_SW.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "34dfa6f3d6ea59b8c7cc84e54bea1697937f404669dc7f3af50994fba7da5325",
+      "R2_sha256": "34dfa6f3d6ea59b8c7cc84e54bea1697937f404669dc7f3af50994fba7da5325"
+    },
+    {
+      "stl": "05_deck_NE.stl",
+      "status": "changed",
+      "R1_sha256": "58eb0c8d26cfc72a7d80cb5e43a15ead66bfd4349470f7655fd18ace10c599f6",
+      "R2_sha256": "7cb2689c3b446f563f72c748bdad1472a24634508ea9ee1bfbe0175214ceab9c"
+    },
+    {
+      "stl": "05_deck_NW.stl",
+      "status": "changed",
+      "R1_sha256": "7d30ebe5b754f6f9ad400cd0513e9b01ef5f8e0f5d8749af3f18bfd18f1ca213",
+      "R2_sha256": "f29661f7adccaf0374237198c79aa05676c9649d50d44792d1f42f58f333aa04"
+    },
+    {
+      "stl": "05_deck_SE.stl",
+      "status": "changed",
+      "R1_sha256": "ac570470e32d49b145c0e73aca90a2fbdebb539d01360f5113253374641c3778",
+      "R2_sha256": "968e928b441550ccf35fc69c494c47d73650510a189370d2a646234a3c60b4c1"
+    },
+    {
+      "stl": "05_deck_SW.stl",
+      "status": "changed",
+      "R1_sha256": "dd1d9e77b8fffdd5c0acbd6dabe53fa435c62670e15a7f48d70c8cff9a7576b8",
+      "R2_sha256": "02de86c8cba5b05728c39279d569c07278a4ae58af6db56390c0dd97d31e5852"
+    },
+    {
+      "stl": "06_led_window_cup.stl",
+      "status": "changed",
+      "R1_sha256": "56fcaf99b33bc7265041597941c98ab49ec6b666118b7e30de5e498371187359",
+      "R2_sha256": "30a1f6aa608d8be8de170b3e41cd5c1617ba0429f80e691bcbf930bd5cfd5e1e"
+    },
+    {
+      "stl": "07_amber_light_diffuser.stl",
+      "status": "removed",
+      "R1_sha256": "9fb12265ed3d71ee1ead8c62358cc32256079a6bf3677f8f0920d70b0c85a6a5",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "07_grille_diffuser_NE.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "9caedf09e49399178ac2c8c17787faf2bd994b0dca5728e61412c86d0d983b9c"
+    },
+    {
+      "stl": "07_grille_diffuser_NW.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "1283de65441eeb728579c56c255fd25ccb158641e2a9f410e5e44f6d207619ac"
+    },
+    {
+      "stl": "07_grille_diffuser_SE.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "c699b0bdd79d461cfdf905ec9032b49f2bb466a886e779b8ac9e1baea09eff5e"
+    },
+    {
+      "stl": "07_grille_diffuser_SW.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "6f4b84d94bfa5478ab4e403f3e708fd62d66e0241fa440450623aba42bbfc4fe"
+    },
+    {
+      "stl": "08_circular_pit_collar_left.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "b48d230ffee7b22befd0ff0782092157e832400a32840a83bba4f8b620a4c51a"
+    },
+    {
+      "stl": "08_circular_pit_collar_right.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "dd0a6b0a1dcf75bb1eed1ccd73be510e572c58b53d567556e8e7d30c40545ec7"
+    },
+    {
+      "stl": "10_z_lower_rod_mount.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "5bda0634be78dff0328decee4e92d993472a4faffcca93ad1153701ad2a1de49",
+      "R2_sha256": "5bda0634be78dff0328decee4e92d993472a4faffcca93ad1153701ad2a1de49"
+    },
+    {
+      "stl": "11_thrust_stool.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "3a1a93f6d7f70fb860b5adc3de3c8e0f218e29f4696d310771aab0a4fc666e01",
+      "R2_sha256": "3a1a93f6d7f70fb860b5adc3de3c8e0f218e29f4696d310771aab0a4fc666e01"
+    },
+    {
+      "stl": "12_thrust_support_plate.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "81ec4bdf3d91af2f8504c94e50b122033a39fbc4056c88bfd65cf8d04118d8b3",
+      "R2_sha256": "81ec4bdf3d91af2f8504c94e50b122033a39fbc4056c88bfd65cf8d04118d8b3"
+    },
+    {
+      "stl": "13_motor_tower_post_half.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "fae2901348dd437babfd4e3b6dfbded0d60241a40003ec656d05d7f2b07a872a",
+      "R2_sha256": "fae2901348dd437babfd4e3b6dfbded0d60241a40003ec656d05d7f2b07a872a"
+    },
+    {
+      "stl": "14_tower_joint_strap.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "4f81a58b45d37685ad6d385cffe55f387ebde8381fa9c13462d7f3b95eb4f433",
+      "R2_sha256": "4f81a58b45d37685ad6d385cffe55f387ebde8381fa9c13462d7f3b95eb4f433"
+    },
+    {
+      "stl": "15_z_motor_mount.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "25505e2381721707c2ba9c5a697498ef3cc2997a3f75a131648daef255eb8109",
+      "R2_sha256": "25505e2381721707c2ba9c5a697498ef3cc2997a3f75a131648daef255eb8109"
+    },
+    {
+      "stl": "16_z_top_rod_bridge.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "da1d76208d3e0524cfde5549f33e269f383638763bfd7f3317c10283ae5c9447",
+      "R2_sha256": "da1d76208d3e0524cfde5549f33e269f383638763bfd7f3317c10283ae5c9447"
+    },
+    {
+      "stl": "17_z_lower_hard_stop.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "2724f2ca0698d93f7069ea15554772c57d60d2d4d7955e4692d49f4eb50987d3",
+      "R2_sha256": "2724f2ca0698d93f7069ea15554772c57d60d2d4d7955e4692d49f4eb50987d3"
+    },
+    {
+      "stl": "18_lift_yoke.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "4a6bdb333a443a7c62ba91c27784245fd999ef3147bd236f9191cea07f8b41c1",
+      "R2_sha256": "4a6bdb333a443a7c62ba91c27784245fd999ef3147bd236f9191cea07f8b41c1"
+    },
+    {
+      "stl": "19_t8_nut_adapter.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "da65899be60ae272dd40fac95c2991b7b7b31c9b53fec942397d8d2756a3d136",
+      "R2_sha256": "da65899be60ae272dd40fac95c2991b7b7b31c9b53fec942397d8d2756a3d136"
+    },
+    {
+      "stl": "20_pickup_dowel.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "6fca200e5bd7d4483a12b0737fd681f77d825313019d12fcfff10e2e351ea13b",
+      "R2_sha256": "6fca200e5bd7d4483a12b0737fd681f77d825313019d12fcfff10e2e351ea13b"
+    },
+    {
+      "stl": "21_manual_parking_bar.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "f1d32fb6c49c72ac19a64dea29284155769ba52ff20dcb71f20e980828d3e1e3",
+      "R2_sha256": "f1d32fb6c49c72ac19a64dea29284155769ba52ff20dcb71f20e980828d3e1e3"
+    },
+    {
+      "stl": "30_x_dual_rod_endstand.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "13dcf44e6f0d62282dab20e8baeb7fc31ce0a3d4a803f0890f03ecdd998c5c42",
+      "R2_sha256": "13dcf44e6f0d62282dab20e8baeb7fc31ce0a3d4a803f0890f03ecdd998c5c42"
+    },
+    {
+      "stl": "31_x_lm8uu_clamp_half.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "5fbd54cf840567c572b396b8ac6cf2c6e054750ead71bd1b532079539c008daa",
+      "R2_sha256": "5fbd54cf840567c572b396b8ac6cf2c6e054750ead71bd1b532079539c008daa"
+    },
+    {
+      "stl": "32_two_station_shuttle.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "c7d11683c192a6cd0db7f5ee1f1a3ede57faa61ac9a75d9968b1c3446b08616e",
+      "R2_sha256": "c7d11683c192a6cd0db7f5ee1f1a3ede57faa61ac9a75d9968b1c3446b08616e"
+    },
+    {
+      "stl": "33_belt_clamp_cap.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "4de599f452562edb9a87c0b528cb1ccd37b556fb66feaa486390b5c7f26a6e1a",
+      "R2_sha256": "4de599f452562edb9a87c0b528cb1ccd37b556fb66feaa486390b5c7f26a6e1a"
+    },
+    {
+      "stl": "34_x_motor_cradle.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "bde35d61d621851a67cf8355f3675e72d633038b858a7c5ccd16ae06a260a5a1",
+      "R2_sha256": "bde35d61d621851a67cf8355f3675e72d633038b858a7c5ccd16ae06a260a5a1"
+    },
+    {
+      "stl": "35_x_idler_pedestal.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "44e919661418a48a0ddb69acb1cdeb12c897a077cc5e03ae677bd2857a8d5781",
+      "R2_sha256": "44e919661418a48a0ddb69acb1cdeb12c897a077cc5e03ae677bd2857a8d5781"
+    },
+    {
+      "stl": "40_han_figure_tray.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "47a2e2a16c5a9e614838b907021be71a816921f917b942e907ced03ce67bb51e",
+      "R2_sha256": "47a2e2a16c5a9e614838b907021be71a816921f917b942e907ced03ce67bb51e"
+    },
+    {
+      "stl": "41_carbonite_tray.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "e6384be3b77687ec1e221f699e208b8f869ba16739d66d4d707bc3bd08b4d443",
+      "R2_sha256": "e6384be3b77687ec1e221f699e208b8f869ba16739d66d4d707bc3bd08b4d443"
+    },
+    {
+      "stl": "42_figure_back_support.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "cb71df2233216b29818f16608a1593e957cc3f0508e9814f5cdd52a07f8a77d6",
+      "R2_sha256": "cb71df2233216b29818f16608a1593e957cc3f0508e9814f5cdd52a07f8a77d6"
+    },
+    {
+      "stl": "50_electronics_mounting_tray.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "1d99dd8305eeac16aae40bf666b963416b58eeaea375881272e392968772322c",
+      "R2_sha256": "1d99dd8305eeac16aae40bf666b963416b58eeaea375881272e392968772322c"
+    },
+    {
+      "stl": "51_electronics_standoff.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "d25823763a5a7a63ae288a673fbd5902a13b36e9f7a4fa8ca638fe94e4b17a97",
+      "R2_sha256": "d25823763a5a7a63ae288a673fbd5902a13b36e9f7a4fa8ca638fe94e4b17a97"
+    },
+    {
+      "stl": "52_adjustable_switch_bracket.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "7fbdc3e853aaefc509be0844b867080f91fd8e71b3ff8724753a2a1d0d28be47",
+      "R2_sha256": "7fbdc3e853aaefc509be0844b867080f91fd8e71b3ff8724753a2a1d0d28be47"
+    },
+    {
+      "stl": "53_limit_switch_striker.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "cd937ece206f90fecc3718b3a5a83ec7b774088550e638528ee2499a8f616004",
+      "R2_sha256": "cd937ece206f90fecc3718b3a5a83ec7b774088550e638528ee2499a8f616004"
+    },
+    {
+      "stl": "54_wire_clip.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "1fa63e06179b53f01a673197a48cf81a704fed262aab0e6b12c8a17390c9cf54",
+      "R2_sha256": "1fa63e06179b53f01a673197a48cf81a704fed262aab0e6b12c8a17390c9cf54"
+    },
+    {
+      "stl": "55_clear_guard_corner.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "25c9f8e45526d1101988c1d94e3e36d5dd54127c4738b1f96904a2871704bbe5",
+      "R2_sha256": "25c9f8e45526d1101988c1d94e3e36d5dd54127c4738b1f96904a2871704bbe5"
+    },
+    {
+      "stl": "56_clear_guard_lid_frame.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "48d3b80e1047c9adab673e347ee8081167642295a297e2aecec2564b01c0adce",
+      "R2_sha256": "48d3b80e1047c9adab673e347ee8081167642295a297e2aecec2564b01c0adce"
+    },
+    {
+      "stl": "60_stair_flight.stl",
+      "status": "removed",
+      "R1_sha256": "e83f26329a285f8fea65954cedbdb95bb4b7c1c6d8136da25212f1490cc4c712",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "61_upper_stair_riser.stl",
+      "status": "removed",
+      "R1_sha256": "0892fe0983da8e77ba51483bd4c6321fdd75e5fa5637e547884450ad4e8b38de",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "62_base_and_stair_foot.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "bfcc7d0286283736655e1fecc3799e7731163a52be66c4835ad8b05e6f62c944",
+      "R2_sha256": "bfcc7d0286283736655e1fecc3799e7731163a52be66c4835ad8b05e6f62c944"
+    },
+    {
+      "stl": "70_scenery_balcony_fascia_diffuser.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "47209d027bf7af028318c411d6676a151426f6da3bfed374596b8f805712d41b"
+    },
+    {
+      "stl": "70_scenery_balcony_join_strap.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "f9b15d059c5908e6340ca057a62e855eb36cd199e0c14e612ae120c5235f0806"
+    },
+    {
+      "stl": "70_scenery_balcony_triple_rail.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "2796d51eae62419b998a84f2d9547054c46566b21420e8df102a28c8dd221676"
+    },
+    {
+      "stl": "70_scenery_carbonite_block_stylized.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "4912c3e9262bc545dc717c9394da501b95bd6667e099ef9b489a509d34634555",
+      "R2_sha256": "4912c3e9262bc545dc717c9394da501b95bd6667e099ef9b489a509d34634555"
+    },
+    {
+      "stl": "70_scenery_claw_bridge_left.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "0afb01ab57b22ac8345c438aa51d7b407bd1cf6497e14f0c90e8ae640c19db6f"
+    },
+    {
+      "stl": "70_scenery_claw_bridge_right.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "861ac5c37935cadf91c98f0633f8124bc97633bdf2efffa70419e5ef51b57003"
+    },
+    {
+      "stl": "70_scenery_claw_bridge_standoff.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "41747d4bdab38a63638359a342c3a426f33da9ef47ea9b901853cd52719bb1bc"
+    },
+    {
+      "stl": "70_scenery_column_diffuser_liner.stl",
+      "status": "removed",
+      "R1_sha256": "6c92650938c0150b1b3b3c1ad3b0ea51e66af701eefc8a67c6d62c7951e088ad",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_control_console.stl",
+      "status": "identical STL geometry",
+      "R1_sha256": "8ede0c17184677de0a10fef8446107b29f62002c1abb995ce1c9d59d5b4adc35",
+      "R2_sha256": "8ede0c17184677de0a10fef8446107b29f62002c1abb995ce1c9d59d5b4adc35"
+    },
+    {
+      "stl": "70_scenery_gantry_join_strap_optional.stl",
+      "status": "removed",
+      "R1_sha256": "1ca98b5159dd2c6e651b298166c9e9bc19e49991086830cec88e8823eb40ce55",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_guardrail_90mm.stl",
+      "status": "removed",
+      "R1_sha256": "05978923570ce306fcfa4353bb9ffd8ea8bbd0400b411a65d645b8d53ca70994",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_hanging_hose_loop.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "bda068e7620c2f0b0859b1be61c76321e2bc83691d95f11aa4703bd31fcc2141"
+    },
+    {
+      "stl": "70_scenery_hanging_tool_canister.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "215288d4efdccdd9422feeba2521b273d24e1397c0b43b590fe8118ea871cdab"
+    },
+    {
+      "stl": "70_scenery_hood_downlight_diffuser.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "dfd8d78060b7726a350018a1e5c868d0512bfeadec0859cf6a0b2a9ace967097"
+    },
+    {
+      "stl": "70_scenery_hood_quadrant_NE.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "055797e3b650a55ccb186c06a472e50469169d19cc21e5a6b293942074337936"
+    },
+    {
+      "stl": "70_scenery_hood_quadrant_NW.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "c3fd58bf9df52bada2e6ba1ae9cddccb4393fa8c80b850f7eab7b0f77eeb78bb"
+    },
+    {
+      "stl": "70_scenery_hood_quadrant_SE.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "09c6763b37bcf3629f87c763badd720cfe4323f4c2cef72608c9ff6cf62b0e1b"
+    },
+    {
+      "stl": "70_scenery_hood_quadrant_SW.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "ccc521a1eae68d84ff40483aa51c360bc04dce2c277912169f52dc846efe9b1f"
+    },
+    {
+      "stl": "70_scenery_hood_seam_strap.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "0a4a7a785642e08c3c89fe21f0d2e7c9f3d73e912a00d3ea71acb6b25e5cf619"
+    },
+    {
+      "stl": "70_scenery_light_column_body.stl",
+      "status": "removed",
+      "R1_sha256": "da9462e20f641d2936f1d10d19da39760e813783f0275de07fd25fef4237b01d",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_light_column_bottom_cap.stl",
+      "status": "removed",
+      "R1_sha256": "653142e67861be9b508afff2d04d651925f861e84b4dd4c2c8b3d793150c8021",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_light_column_top_cap.stl",
+      "status": "removed",
+      "R1_sha256": "aa72f2886bf6842d7b7ef7bbd4b4b004b0c2f0191e0bc3c1c5643287234ebe7c",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_nozzle_mount_spacer.stl",
+      "status": "removed",
+      "R1_sha256": "0aaa608e8329fa7a1ecad499030fcdac4a77ae0c8a70f3324e2ccdbaf5edeaaa",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_overhead_nozzle_arm.stl",
+      "status": "removed",
+      "R1_sha256": "37ab7c6f6bbd88a4218643839e9457b5c76e61cb34621b485805a6dbfaf996eb",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_overhead_nozzle_ring.stl",
+      "status": "removed",
+      "R1_sha256": "412bec8337c802d8b3019afe88758633d248d5c0b70c8aeb42d32a1507c2e939",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_rear_balcony_half.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "4a665fe58bf4f223fa9addf69fb53856dd3682037585ecb205971302f656f6c9"
+    },
+    {
+      "stl": "70_scenery_rear_gantry_left.stl",
+      "status": "removed",
+      "R1_sha256": "45b06f7002f691d1ea2678b3053ed8eda84b937acdc0922086c3e892ed441bd7",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_rear_gantry_right.stl",
+      "status": "removed",
+      "R1_sha256": "745abf50e2c9a1f478c5e0a55729a4bd1e665fbca2177f43e7a7bbb75c417afe",
+      "R2_sha256": ""
+    },
+    {
+      "stl": "70_scenery_rear_illuminated_stair.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "08b5e308596bb11b1138d159f67765b023434ccccc36f60ef59754ba57325ef2"
+    },
+    {
+      "stl": "70_scenery_rear_leg_foot.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "ffdbb4882d26f2fa035ffec4e60a0bb9f894cc104f7276338332e72065de5fc4"
+    },
+    {
+      "stl": "70_scenery_rear_leg_half.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "d7e7a9bfc1fa17e385bb70a615aab08c88aa25ee7d2821675db38e8ff7027505"
+    },
+    {
+      "stl": "70_scenery_retracted_claw_static.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "89a9cd65b181e4e5a117331e6be25e94340f4f33efe240bea7ad7067b055dae5"
+    },
+    {
+      "stl": "70_scenery_stair_balcony_join.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "fb7e558b08b23232296e656a112bc71d00eac75c4d4abd8c1e9fb1415532512f"
+    },
+    {
+      "stl": "70_scenery_stair_riser_diffuser.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "2a1617a457a2d288aa45225d64f3bca1d200f54bd9cd0bf191d3666afcff1d02"
+    },
+    {
+      "stl": "70_scenery_tubular_hood_pier.stl",
+      "status": "added",
+      "R1_sha256": "",
+      "R2_sha256": "3d01c4fd6a119f64ed6c5b38626010639537b8031312b8e41eea193410c19ec6"
+    }
+  ]
+}

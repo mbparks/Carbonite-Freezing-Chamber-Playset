@@ -1,0 +1,175 @@
+{
+  "part_id": "CFC-375",
+  "revision": "R2",
+  "units": "mm",
+  "figure_nominal_height": 95.25,
+  "figure_design_envelope": [
+    60,
+    44,
+    112
+  ],
+  "deck_width": 400,
+  "deck_depth": 360,
+  "deck_corner_cut": 60,
+  "deck_top_z": 210,
+  "deck_thickness": 8,
+  "base_width": 380,
+  "base_depth": 340,
+  "base_corner_cut": 50,
+  "base_thickness": 6,
+  "tray_width": 84,
+  "tray_depth": 74,
+  "tray_thickness": 5,
+  "tray_dock_top_z": 75,
+  "tray_pitch": 110,
+  "lift_stroke": 135,
+  "release_overtravel": 15,
+  "lift_bridge_release_z": 28,
+  "lift_bridge_dock_z": 43,
+  "lift_bridge_display_z": 178,
+  "x_rod_y": [
+    -62,
+    -94
+  ],
+  "x_rod_center_z": 50,
+  "x_rod_length": 320,
+  "x_pulley_center_x": [
+    -108,
+    108
+  ],
+  "x_pulley_center_y": -138,
+  "x_belt_center_z": 56,
+  "z_rod_x": [
+    -34,
+    34
+  ],
+  "z_rod_y": 100,
+  "z_rod_bottom_z": 6,
+  "z_rod_length": 220,
+  "z_motor_face_z": 260,
+  "z_motor_body_height": 38,
+  "z_screw_bottom_z": 3,
+  "z_screw_top_z": 232,
+  "z_coupling_bottom_z": 223,
+  "z_coupling_length": 25,
+  "lead_mm_per_rev": 2,
+  "microstep": 8,
+  "motor_full_steps_per_rev": 200,
+  "x_pulley_teeth": 20,
+  "x_belt_pitch_mm": 2,
+  "moving_load_design_kg": 0.35,
+  "maximum_fit_uncertainty_note": "Toy, bearings, nut, coupling, collars, switches, nozzle and material have not been physically measured. Print fit coupons first.",
+  "pit_diameter": 120,
+  "pit_collar_outer_diameter": 148,
+  "pit_collar_height": 6,
+  "floor_grille_bands": [
+    [
+      77,
+      99
+    ],
+    [
+      105,
+      129
+    ],
+    [
+      135,
+      159
+    ]
+  ],
+  "floor_grille_slot_width": 3.2,
+  "floor_grille_slot_pitch_degrees": 5,
+  "hood_outer_diameter": 320,
+  "hood_inner_diameter": 260,
+  "hood_bottom_z": 380,
+  "hood_top_z": 422,
+  "canopy_support_centers": [
+    [
+      -175,
+      -90
+    ],
+    [
+      -175,
+      90
+    ],
+    [
+      175,
+      -90
+    ],
+    [
+      175,
+      90
+    ]
+  ],
+  "rear_stair_start_y": 125,
+  "rear_stair_end_y": 245,
+  "rear_stair_rises": 6,
+  "rear_stair_rise": 15,
+  "rear_stair_going": 20,
+  "rear_stair_width": 90,
+  "balcony_top_z": 300,
+  "balcony_width": 320,
+  "balcony_depth": 50,
+  "balcony_center_y": 270,
+  "hood_bead_outer_diameter": 322,
+  "static_claw_top_z": 432,
+  "balcony_support_y": 280,
+  "floor_pixel_angles_degrees": {
+    "88": [
+      30,
+      150,
+      210,
+      240,
+      300,
+      330
+    ],
+    "96": [
+      12,
+      168
+    ],
+    "117": [
+      25,
+      45,
+      135,
+      155,
+      210,
+      240,
+      300,
+      330
+    ],
+    "147": [
+      30,
+      60,
+      120,
+      150,
+      210,
+      240,
+      300,
+      330
+    ]
+  },
+  "static_claw_bottom_z": 354,
+  "clear_guard_lid_sheet_top_z": 349.5,
+  "static_claw_to_clear_lid_gap": 4.5,
+  "floor_pixel_cup_bottom_z": 192,
+  "floor_pixel_cup_top_z": 202,
+  "grille_diffuser_backing_thickness": 1.2,
+  "grille_diffuser_overall_height": 7.4,
+  "grille_diffuser_key_width": 2.6,
+  "grille_diffuser_top_z": 209.4,
+  "grille_diffuser_side_clearance": 0.3,
+  "canopy_support_foot_holes_local": [
+    [
+      -7,
+      -10
+    ],
+    [
+      -7,
+      10
+    ]
+  ],
+  "console_center": [
+    -165,
+    -35,
+    210
+  ]
+}

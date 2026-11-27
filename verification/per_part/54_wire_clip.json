@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "54_wire_clip",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:42.445940+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 1412.7623916933765,
+        "bounding_box_mm": {
+          "min": [
+            -11.0,
+            -6.0,
+            0.0
+          ],
+          "max": [
+            11.0,
+            6.0,
+            12.0
+          ],
+          "size": [
+            22.0,
+            12.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 1412.7623916933755,
+          "bounding_box_mm": {
+            "min": [
+              -11.0,
+              -6.0,
+              0.0
+            ],
+            "max": [
+              11.0,
+              6.0,
+              12.0
+            ],
+            "size": [
+              22.0,
+              12.0,
+              12.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 9.094947017729282e-13,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 410,
+          "assembled_vertex_count": 192,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 192,
+          "triangles": 384,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 1412.787783721435,
+          "bounding_box_mm": {
+            "min": [
+              -11.0,
+              -6.0,
+              0.0
+            ],
+            "max": [
+              11.0,
+              6.0,
+              12.0
+            ],
+            "size": [
+              22.0,
+              12.0,
+              12.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 1.7973318236599445e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 192,
+        "triangles": 384,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 1412.7877837595352,
+        "bounding_box_mm": {
+          "min": [
+            -11.0,
+            -6.0,
+            0.0
+          ],
+          "max": [
+            11.0,
+            6.0,
+            12.0
+          ],
+          "size": [
+            22.0,
+            12.0,
+            12.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/54_wire_clip.step",
+      "role": "solid_cad",
+      "bytes": 45866,
+      "sha256": "9372ac45ecf561afe8985995e14e75b2fd97f0fd532cb5744229ff9d571796ce"
+    },
+    {
+      "path": "fabrication/stl/54_wire_clip.stl",
+      "role": "prototype_mesh",
+      "bytes": 19284,
+      "sha256": "1fa63e06179b53f01a673197a48cf81a704fed262aab0e6b12c8a17390c9cf54"
+    },
+    {
+      "path": "previews/parts/54_wire_clip.svg",
+      "role": "undimensioned_preview",
+      "bytes": 5558,
+      "sha256": "0b07c3c9a649c3f091588e6772fad525d0f215c9c201a528a2a44dd166a65a4b"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 1412.7623916933765,
+    "bounding_box_mm": {
+      "min": [
+        -11.0,
+        -6.0,
+        0.0
+      ],
+      "max": [
+        11.0,
+        6.0,
+        12.0
+      ],
+      "size": [
+        22.0,
+        12.0,
+        12.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

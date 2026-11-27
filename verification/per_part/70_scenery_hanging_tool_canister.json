@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "70_scenery_hanging_tool_canister",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:54.535529+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 9070.85323719305,
+        "bounding_box_mm": {
+          "min": [
+            -11.0,
+            -11.0,
+            0.0
+          ],
+          "max": [
+            11.0,
+            11.0,
+            30.0
+          ],
+          "size": [
+            22.0,
+            22.0,
+            30.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 9070.853237193114,
+          "bounding_box_mm": {
+            "min": [
+              -11.0,
+              -11.0,
+              0.0
+            ],
+            "max": [
+              11.0,
+              11.0,
+              30.0
+            ],
+            "size": [
+              22.0,
+              22.0,
+              30.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 6.366462912410498e-11,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 2758,
+          "assembled_vertex_count": 1363,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1363,
+          "triangles": 2726,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 9064.002196380206,
+          "bounding_box_mm": {
+            "min": [
+              -11.0,
+              -11.0,
+              0.0
+            ],
+            "max": [
+              11.0,
+              11.0,
+              30.0
+            ],
+            "size": [
+              22.0,
+              22.0,
+              30.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.0007552807474332052
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1363,
+        "triangles": 2726,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 9064.002268681303,
+        "bounding_box_mm": {
+          "min": [
+            -11.0,
+            -11.0,
+            0.0
+          ],
+          "max": [
+            11.0,
+            11.0,
+            30.0
+          ],
+          "size": [
+            22.0,
+            22.0,
+            30.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/70_scenery_hanging_tool_canister.step",
+      "role": "solid_cad",
+      "bytes": 69676,
+      "sha256": "209ff54f7213ffbe09cc3bd5a842f51f70e296f8ff114ddb098c7d7a42325ec9"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_tool_canister.stl",
+      "role": "prototype_mesh",
+      "bytes": 136384,
+      "sha256": "215288d4efdccdd9422feeba2521b273d24e1397c0b43b590fe8118ea871cdab"
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_tool_canister.svg",
+      "role": "undimensioned_preview",
+      "bytes": 70859,
+      "sha256": "96de472f01c6ee05a447f6022211f872a0450cfa0f0e9a6b6de41c2a4d954424"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 9070.85323719305,
+    "bounding_box_mm": {
+      "min": [
+        -11.0,
+        -11.0,
+        0.0
+      ],
+      "max": [
+        11.0,
+        11.0,
+        30.0
+      ],
+      "size": [
+        22.0,
+        22.0,
+        30.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

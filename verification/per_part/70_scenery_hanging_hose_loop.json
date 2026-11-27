@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "70_scenery_hanging_hose_loop",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:54.714702+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 1430.5901685653714,
+        "bounding_box_mm": {
+          "min": [
+            -11.000000000000002,
+            -4.0,
+            5.999999999999998
+          ],
+          "max": [
+            11.000000000000002,
+            4.0,
+            30.0
+          ],
+          "size": [
+            22.000000000000004,
+            8.0,
+            24.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 1430.5901685653562,
+          "bounding_box_mm": {
+            "min": [
+              -11.000000000000002,
+              -4.0,
+              6.0
+            ],
+            "max": [
+              11.000000000000002,
+              4.0,
+              30.0
+            ],
+            "size": [
+              22.000000000000004,
+              8.0,
+              24.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 1.5234036254696548e-11,
+          "maximum_bound_error_mm": 1.7763568394002505e-15,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 980,
+          "assembled_vertex_count": 482,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 482,
+          "triangles": 964,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 1430.0780687512456,
+          "bounding_box_mm": {
+            "min": [
+              -10.999579534630302,
+              -4.0,
+              5.999999999999998
+            ],
+            "max": [
+              10.999579534630302,
+              4.0,
+              30.0
+            ],
+            "size": [
+              21.999159069260603,
+              8.0,
+              24.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 0.000357964024483231
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 482,
+        "triangles": 964,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 1430.078054287958,
+        "bounding_box_mm": {
+          "min": [
+            -10.999579429626465,
+            -4.0,
+            6.0
+          ],
+          "max": [
+            10.999579429626465,
+            4.0,
+            30.0
+          ],
+          "size": [
+            21.99915885925293,
+            8.0,
+            24.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/70_scenery_hanging_hose_loop.step",
+      "role": "solid_cad",
+      "bytes": 31689,
+      "sha256": "a95c6ea23b9ade1720e25b56f44bb83710a8485bae3724ec4fb13937163c5378"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hanging_hose_loop.stl",
+      "role": "prototype_mesh",
+      "bytes": 48284,
+      "sha256": "bda068e7620c2f0b0859b1be61c76321e2bc83691d95f11aa4703bd31fcc2141"
+    },
+    {
+      "path": "previews/parts/70_scenery_hanging_hose_loop.svg",
+      "role": "undimensioned_preview",
+      "bytes": 28442,
+      "sha256": "378bcdba910ad5e3a27a72dfac75933a73b5b9fc666255cfb6cb320dc485e24b"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 1430.5901685653714,
+    "bounding_box_mm": {
+      "min": [
+        -11.000000000000002,
+        -4.0,
+        5.999999999999998
+      ],
+      "max": [
+        11.000000000000002,
+        4.0,
+        30.0
+      ],
+      "size": [
+        22.000000000000004,
+        8.0,
+        24.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

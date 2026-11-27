@@ -1,0 +1,8 @@
+# Direct-package versions present in the reference Python 3.12 environment.
+# These are reproducibility constraints, not a complete transitive lockfile.
+cadquery==2.7.0
+ezdxf==1.4.5
+numpy==2.3.5
+reportlab==4.4.9
+Pillow==13.0.0
+pypdf==6.21.4

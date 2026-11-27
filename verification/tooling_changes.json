@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "change_set": "GitHub source portability and metadata cleanup",
+  "design_revision": "R2",
+  "date": "2026-11-26",
+  "status": "pass",
+  "artwork_provenance": "The existing released artwork was produced from the retained baseline source versions. It was not rerendered or replaced using the current portable tooling. Historical renderer-source hashes still identify those retained baseline bytes, not the modified current scripts.",
+  "baseline_layout": "verification/tooling_baseline/<original relative source path>.txt preserves exact pre-edit bytes without presenting them as the current executable tooling.",
+  "font_behavior": "The original Open Sans and DejaVu fonts remain first choices when installed. Fallback fonts may change the appearance or spacing of newly regenerated artwork. No standalone fonts, Blender binaries, or external dependency implementations are bundled.",
+  "changes": [
+    {
+      "path": "source/render_exploded.py",
+      "before_sha256": "5267ae23c7d6da280c4b1cd744025d3f0598d98d698537df28c5f59d3c912a11",
+      "baseline_path": "verification/tooling_baseline/source/render_exploded.py.txt",
+      "after_sha256": "fd614b01f1b1882ff8fa6d1cea17907675194aec9ec7d4afcde73d47791c7cfe",
+      "reason": "Resolve Blender through BLENDER_EXECUTABLE or PATH; replace mandatory Linux font paths with installed-font discovery and fallback. Explicitly include the script directory for imports when run inside Blender."
+    },
+    {
+      "path": "source/render_part_catalog.py",
+      "before_sha256": "0a695f3383658c32abe057468d36ec7e0048790f6991c200427076562e3e5bd2",
+      "baseline_path": "verification/tooling_baseline/source/render_part_catalog.py.txt",
+      "after_sha256": "760a0880463c926c1c9159c684a32a846a86708a947a49ac059297887bae1798",
+      "reason": "Use the same Blender and font discovery; generate review contact sheets under build/catalog_review rather than a sibling work directory. Explicitly include the script directory for imports when run inside Blender."
+    },
+    {
+      "path": "electronics/draw-wiring.py",
+      "before_sha256": "15abebf43f1839efb16453580b9d2d110c8233014250b410eef4f425991c897c",
+      "baseline_path": "verification/tooling_baseline/electronics/draw-wiring.py.txt",
+      "after_sha256": "e767ea1b1036969276e9df1069fe1397010188aae6e3fb281ec5754b1a35a42c",
+      "reason": "Use an installed regular/bold font pair with system-font, ReportLab Vera and standard PDF-font fallbacks instead of requiring Linux Open Sans paths."
+    },
+    {
+      "path": "verification/part_catalog_render_checks.json",
+      "before_sha256": "507bf142c06cc1d6d29bc9ea537554b30feac9da312f9922e461deefbf1e06d2",
+      "after_sha256": "5d4049519ef2dc2a0c0df5f9ddf1de92421826dd168cd44c6c7ece1198fb75ea",
+      "reason": "Replace one private absolute scratch-path string with a historical external-review description and a relative destination for newly generated contact sheets. All pass results and historical source/image hashes remain unchanged.",
+      "changed_json_field": "visual_review.review_images_retained_outside_package",
+      "original_metadata_not_bundled": "Its pre-edit hash is retained; a second copy containing the private scratch path is deliberately omitted."
+    },
+    {
+      "path": "source/portable_support.py",
+      "before_sha256": null,
+      "after_sha256": "4d2721fb0cfc2eb96fef1514f8ef2ca13a88724e7c5681bf05540d84d6a79444",
+      "reason": "New shared stdlib-only discovery module; Pillow and ReportLab are imported only by their respective font functions. No fonts or executables are bundled."
+    }
+  ],
+  "historical_reports_retained_byte_identical": [
+    "verification/assembly_bounds.json",
+    "verification/assembly_export_report.json",
+    "verification/assembly_sequence_review.json",
+    "verification/document_review.json",
+    "verification/exploded_view_coverage.json",
+    "verification/final_file_consistency.json",
+    "verification/geometry_preservation.json",
+    "verification/geometry_summary.json",
+    "verification/illustrated_guide_checks.json",
+    "verification/illustrated_guide_pages.json",
+    "verification/illustrated_guide_visual_comparison.json",
+    "verification/mechanism_assembly_checks.json",
+    "verification/per_part/00_bearing_fit_coupon.json",
+    "verification/per_part/00_dock_fit_coupon.json",
+    "verification/per_part/01_wall_corners.json",
+    "verification/per_part/01_wall_front_back.json",
+    "verification/per_part/01_wall_sides.json",
+    "verification/per_part/02_joint_strap.json",
+    "verification/per_part/03_m3_angle_bracket.json",
+    "verification/per_part/04_base_NE.json",
+    "verification/per_part/04_base_NW.json",
+    "verification/per_part/04_base_SE.json",
+    "verification/per_part/04_base_SW.json",
+    "verification/per_part/05_deck_NE.json",
+    "verification/per_part/05_deck_NW.json",
+    "verification/per_part/05_deck_SE.json",
+    "verification/per_part/05_deck_SW.json",
+    "verification/per_part/06_led_window_cup.json",
+    "verification/per_part/07_grille_diffuser_NE.json",
+    "verification/per_part/07_grille_diffuser_NW.json",
+    "verification/per_part/07_grille_diffuser_SE.json",
+    "verification/per_part/07_grille_diffuser_SW.json",
+    "verification/per_part/08_circular_pit_collar_left.json",
+    "verification/per_part/08_circular_pit_collar_right.json",
+    "verification/per_part/10_z_lower_rod_mount.json",
+    "verification/per_part/11_thrust_stool.json",
+    "verification/per_part/12_thrust_support_plate.json",
+    "verification/per_part/13_motor_tower_post_half.json",
+    "verification/per_part/14_tower_joint_strap.json",
+    "verification/per_part/15_z_motor_mount.json",
+    "verification/per_part/16_z_top_rod_bridge.json",
+    "verification/per_part/17_z_lower_hard_stop.json",
+    "verification/per_part/18_lift_yoke.json",
+    "verification/per_part/19_t8_nut_adapter.json",
+    "verification/per_part/20_pickup_dowel.json",
+    "verification/per_part/21_manual_parking_bar.json",
+    "verification/per_part/30_x_dual_rod_endstand.json",
+    "verification/per_part/31_x_lm8uu_clamp_half.json",
+    "verification/per_part/32_two_station_shuttle.json",
+    "verification/per_part/33_belt_clamp_cap.json",
+    "verification/per_part/34_x_motor_cradle.json",
+    "verification/per_part/35_x_idler_pedestal.json",
+    "verification/per_part/40_han_figure_tray.json",
+    "verification/per_part/41_carbonite_tray.json",
+    "verification/per_part/42_figure_back_support.json",
+    "verification/per_part/50_electronics_mounting_tray.json",
+    "verification/per_part/51_electronics_standoff.json",
+    "verification/per_part/52_adjustable_switch_bracket.json",
+    "verification/per_part/53_limit_switch_striker.json",
+    "verification/per_part/54_wire_clip.json",
+    "verification/per_part/55_clear_guard_corner.json",
+    "verification/per_part/56_clear_guard_lid_frame.json",
+    "verification/per_part/62_base_and_stair_foot.json",
+    "verification/per_part/70_scenery_balcony_fascia_diffuser.json",
+    "verification/per_part/70_scenery_balcony_join_strap.json",
+    "verification/per_part/70_scenery_balcony_triple_rail.json",
+    "verification/per_part/70_scenery_carbonite_block_stylized.json",
+    "verification/per_part/70_scenery_claw_bridge_left.json",
+    "verification/per_part/70_scenery_claw_bridge_right.json",
+    "verification/per_part/70_scenery_claw_bridge_standoff.json",
+    "verification/per_part/70_scenery_control_console.json",
+    "verification/per_part/70_scenery_hanging_hose_loop.json",
+    "verification/per_part/70_scenery_hanging_tool_canister.json",
+    "verification/per_part/70_scenery_hood_downlight_diffuser.json",
+    "verification/per_part/70_scenery_hood_quadrant_NE.json",
+    "verification/per_part/70_scenery_hood_quadrant_NW.json",
+    "verification/per_part/70_scenery_hood_quadrant_SE.json",
+    "verification/per_part/70_scenery_hood_quadrant_SW.json",
+    "verification/per_part/70_scenery_hood_seam_strap.json",
+    "verification/per_part/70_scenery_rear_balcony_half.json",
+    "verification/per_part/70_scenery_rear_illuminated_stair.json",
+    "verification/per_part/70_scenery_rear_leg_foot.json",
+    "verification/per_part/70_scenery_rear_leg_half.json",
+    "verification/per_part/70_scenery_retracted_claw_static.json",
+    "verification/per_part/70_scenery_stair_balcony_join.json",
+    "verification/per_part/70_scenery_stair_riser_diffuser.json",
+    "verification/per_part/70_scenery_tubular_hood_pier.json",
+    "verification/revision_comparison.json",
+    "verification/scenery_interface_checks.json"
+  ],
+  "checks": {
+    "helper_resolution_and_font_fallbacks": {
+      "blender_override_without_shell": "pass",
+      "blender_PATH_fallback": "pass",
+      "invalid_blender_override": "pass",
+      "installed_pillow_fonts": "pass",
+      "pillow_builtin_fallback_draw": "pass",
+      "installed_pdf_font_pair": "pass",
+      "reportlab_vera_fallback": "pass",
+      "standard_pdf_font_fallback": "pass",
+      "syntax_compilation": "pass"
+    },
+    "wiring_normal": {
+      "status": "pass",
+      "pdf_pages": 1,
+      "page_size_points": [
+        432,
+        648
+      ],
+      "svg_matches_released_bytes": true
+    },
+    "wiring_without_system_fonts": {
+      "status": "pass",
+      "fallback": "standard PDF fonts",
+      "pdf_text_extracts": true
+    },
+    "exploded_annotation_fixture": {
+      "status": "pass",
+      "scene_id": "11_fit_tools",
+      "size_px": [
+        2400,
+        1600
+      ],
+      "part_callout_count": 3,
+      "scope": "Annotations on a synthetic blank raw image using released anchors; no Blender scene was rerendered."
+    },
+    "catalog_contact_sheets": {
+      "status": "pass",
+      "fixture_part_count": 1,
+      "sheet_count": 2,
+      "size_px": [
+        1600,
+        975
+      ],
+      "destination": "build/catalog_review/"
+    },
+    "released_asset_preservation": {
+      "status": "pass",
+      "unchanged_file_count": 399,
+      "scope": "All pre-existing STL/STEP/PDF/PNG/SVG/JPG/GIF assets plus model.py, scenery_source.py, parameters.json."
+    },
+    "metadata_change_only": {
+      "status": "pass",
+      "field": "visual_review.review_images_retained_outside_package",
+      "other_fields_unchanged": true
+    }
+  },
+  "validation_scope": "Tooling smoke tests ran in temporary copies. No CAD regeneration, Blender scene rendering, or physical testing was performed. The retained R2 evidence is historical; these checks add no claim about fabricated fit or powered operation."
+}

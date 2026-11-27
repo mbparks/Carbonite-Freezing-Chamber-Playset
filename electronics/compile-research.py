@@ -1,0 +1,115 @@
+import csv, json
+from pathlib import Path
+out = Path(__file__).parent
+sources = [
+('S1','Pololu 2267 motor','https://www.pololu.com/product/2267','turn103069200view0'),
+('S2','SOYO motor dimension drawing','https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf','turn949958604view0'),
+('S3','Arduino UNO R4 Minima official datasheet','https://docs.arduino.cc/resources/datasheets/ABX00080-datasheet.pdf','turn103069200view2'),
+('S4','Pololu DRV8825 module dimensions','https://www.pololu.com/file/0J1075/drv8825-stepper-motor-driver-carrier-high-current-dimension-diagram.pdf','turn951201798view1'),
+('S5','Pololu D36V50F5 regulator','https://www.pololu.com/product/4091','turn686721487view0'),
+('S6','Adafruit 3919 LED strip','https://www.adafruit.com/product/3919','turn949958604search2'),
+('S7','Pololu DRV8825 integration','https://www.pololu.com/product/2133','turn103069200view1'),
+('S8','Texas Instruments DRV8825 datasheet','https://www.ti.com/lit/ds/symlink/drv8825.pdf','turn951201798view2'),
+('S9','Adafruit NeoPixel power budget','https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels','turn103069200view3'),
+('S10','Adafruit NeoPixel wiring practices','https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices','turn983197209view0'),
+('S11','HTA3D T8x2 flange nut','https://www.hta3d.com/en/t8-2-brass-flange-nut-for-8-mm-trapezoidal-lead-screw','turn533286073view2'),
+('S12','HTA3D T8x2 screw and nut','https://www.hta3d.com/en/t8-2-o8-mm-trapezoidal-lead-screw-with-brass-nut-select-length','turn559738169view1'),
+('S13','EZO F8-16M thrust bearing','https://www.ezo-brg.co.jp/english/product/spec.php?eid=02422&unit=mm','turn533286073view0'),
+('S14','HTA3D 5x8 mm flexible coupling','https://www.hta3d.com/en/5-mm-to-8-mm-flexible-shaft-coupling-for-z-axis-lead-screw','turn616608750view0'),
+('S15','RS PRO shaft collars; part 8236941','https://media.distrelec.com/Web/Downloads/_t/ds/8236976_eng_tds.pdf','turn485353571view0'),
+('S16','Adafruit 2508 one-metre LED strip','https://www.adafruit.com/product/2508','turn949958604search1'),
+('F1','StarWars.com Carbon Freeze Aftermath lighting analysis','https://www.starwars.com/news/studying-skywalkers-carbon-freeze','turn877272726view2'),
+('F2','Lucasfilm Defining Moments: I Know, official set photograph','https://www.lucasfilm.com/news/defining-moments-i-know/','turn877272726view0'),
+]
+pins = [
+('D2','Z_STEP','output','Z driver STEP'),('D3','Z_DIR','output','Z driver DIR'),
+('D4','X_STEP','output','X driver STEP'),('D5','X_DIR','output','X driver DIR'),
+('D6','Z_ENABLE_N','output','Z nENABLE, 10 kohm pull-up to 5 V'),
+('D7','X_ENABLE_N','output','Series independent Z-clear NO contact to X nENABLE; 10 kohm pull-up at driver'),
+('D8','Z_BOTTOM_NC','input_pullup','NC contact to GND; HIGH is limit/open circuit'),
+('D9','Z_TOP_NC','input_pullup','NC contact to GND; HIGH is limit/open circuit'),
+('D10','X_HAN_NC','input_pullup','NC contact to GND; HIGH is index/open circuit'),
+('D11','X_CARBONITE_NC','input_pullup','NC contact to GND; HIGH is index/open circuit'),
+('D12','LED_DATA','output','330 ohm series resistor at first pixel DIN'),
+('A0','START','input_pullup','NO pushbutton to GND'),
+('A1','STOP_AUX','input_pullup','Closed-to-GND healthy STOP auxiliary circuit'),
+('A2','GUARDED_5V','input','5 V through both closed-when-secured guard contacts; 1 kohm pull-down at drivers; also drives both RESET and SLEEP inputs'),
+('A3','Z_FAULT_N','input','Z driver FAULT; module supplies pull-up when SLEEP is high'),('A4','X_FAULT_N','input','X driver FAULT; module supplies pull-up when SLEEP is high'),
+('A5','ACK_HOME','input_pullup','NO pushbutton to GND'),
+]
+bom = [
+('E01',1,'Arduino UNO R4 Minima ABX00080','5 V logic; powered at VIN/barrel from 12 V','S3'),
+('E02',2,'Pololu DRV8825 2133 or 2982 pre-soldered','Socketed on carrier/protoboard; start at 0.70 A phase limit','S4;S7;S8'),
+('E03',2,'NEMA17 Pololu 2267 / SOYO SY42STH38-1684A','42.3 x 42.3 x 38 mm; 31 mm M3 mount; 5 mm shaft; identical X and Z motors','S1;S2'),
+('E04',1,'External regulated certified 12 V DC 5 A adapter','DC connector and switch must be rated for selected input; no mains inside','design selection'),
+('E05',1,'Pololu D36V50F5 5 V / 5.5 A nominal buck','At least 4 A sustained capability required at 12 V input; verify actual enclosure temperature','S5'),
+('E06',1,'RGB addressable 60 LED/m 5 V strip','43 pixels: 24 floor + 7 hood + 6 riser + 4 balcony + 2 blue; budget 48; buy 1 m; use bare 10 mm strip cut at marked lines; 80/255 cap planned','S6;S9;S16'),
+('E07',2,'100 uF 25 V electrolytic capacitor','One across each driver VMOT/GND','S7'),
+('E08',1,'1000 uF 10 V electrolytic capacitor','Across LED 5 V input/GND','S10'),
+('E09',1,'330 ohm resistor','LED DIN series resistor','S10'),
+('E10',2,'10 kohm resistor','Driver nENABLE pull-ups','design selection'),
+('E11',4,'SPDT lever microswitch for NC travel sensing','Two Z and two X; bracket and actuation must match purchased switch','design selection'),
+('E12',1,'Additional SPDT lever microswitch','NO Z-clear hardware permission in X-enable circuit','design selection'),
+('E13',2,'Signal-rated guard switches','One pit guard and one rear cover; contacts in series closed only when guards secured; hardware RESET/SLEEP inhibit','design selection'),
+('E14',1,'Latching STOP switch with auxiliary contact','Main pole opens 12 V motor-positive branch; DC-rated for branch current','design selection'),
+('E15',2,'Momentary NO pushbutton','START and ACK/HOME','design selection'),
+('E16',1,'Input fuse holder and preliminary 4 A fuse','Verify current and coordinate to wire/connector ratings','design selection'),
+('E17',1,'Master power switch plus mating DC connector','Rated at least for supply voltage/current','design selection'),
+('E18',1,'Perfboard/socket carrier and screw terminals','No custom PCB required; avoid loose breadboard for completed display','design selection'),
+('E19',1,'Wiring connectors strain relief and mounting set','20 AWG or larger power trunk; branch wires selected for load; 24-26 AWG signals subject to actual ratings','design selection'),
+('E20',1,'1 kohm resistor','GUARDED_5V pull-down at drivers; at least 0.125 W','design selection'),
+('E21',1,'Optional LED-branch fuse holder and 4 A fuse','Coordinate to actual wire and connector ratings; power branches feed scenic zones','design selection'),
+('M01',1,'T8x2 lead screw and matching flange nut','300 mm stock cut and deburred to 229 mm; 2 mm lead, single start','S11;S12'),
+('M02',2,'EZO F8-16M thrust bearing','8 x 16 x 5 mm; opposed pair around lower stationary support','S13'),
+('M03',2,'RS PRO 8236941 set-screw shaft collar','8 mm bore x 16 mm OD x 8 mm width; M4 set screw; verify retention on screw-end journals','S15'),
+('M04',1,'HTA3D 5 x 8 mm flexible shaft coupling','20 mm OD x 25 mm long; torque transmission only; verify actual bore depths','S14'),
+('M05',1,'GT2 open-ended belt, 6 mm wide','At least 700 mm stock; trim after assembly; not a closed-loop belt','design selection'),
+('M06',1,'20-tooth GT2 drive pulley, 5 mm bore','For 6 mm belt; X motor shaft; verify vertical envelope and set-screw access','design selection'),
+('M07',1,'20-tooth GT2 idler for 6 mm belt','Bearing bore and mounting bolt must match final CAD; both pulleys at 216 mm center distance','design selection'),
+('M08',2,'8 mm diameter guide rod, 320 mm length','X rods at y=-62 and y=-94 mm, z=50 mm','design selection'),
+('M09',2,'8 mm diameter guide rod, 220 mm length','Z rods at x=+/-34 mm, y=100 mm, z=6..226 mm','design selection'),
+('M10',6,'LM8UU linear bearing','Four X bearings and two Z bearings; match actual bearings to printed clamps','design selection'),
+('M11',1,'608 radial bearing','Upper rod bridge pocket at z214..221; retain from below with two M3 bolts and 12 mm OD washers at x+/-16','design selection'),
+('M12',2,'M3 threaded rod, 270 mm length','Two vertical tie rods secure the Z tower; cut and deburr','design selection'),
+]
+data = {
+ 'project':'Carbon freezing chamber for 3.75-inch figures',
+ 'revision':'R2','research_date':'2026-11-26','status':'MODULE_WIRING_CONCEPT',
+ 'source_of_final_dimensions':'Authoritative mechanical release; this research does not override final CAD',
+ 'physical_tests':'not_run','firmware_build':'not_run','pcb_design':'not_applicable',
+ 'motor':{'example':'Pololu 2267','quantity':2,'body_mm':[42.3,42.3,38],'mount_square_mm':31,'shaft_d_mm':5,'shaft_projection_mm':24,'face_boss_d_mm':22,'face_boss_h_mm':2,'mount_thread':'M3','max_thread_depth_mm':4.5,'rated_current_A_per_phase':1.68,'holding_torque_Nm_approx':0.363,'source':['S1','S2']},
+ 'nut':{'example':'HTA3D T8x2 standard brass flange','lead_mm_per_rev':2,'starts':1,'flange_d_mm':22,'flange_h_mm':3.5,'barrel_d_mm_approx':10.2,'barrel_length_from_flange_mm':10,'mount_hole_count':4,'mount_hole_d_mm':3.5,'mount_pitch_circle_d_mm':16,'status':'published_nominal_measure_actual','source':['S11']},
+ 'thrust_bearing':{'example':'EZO F8-16M','shaft_bore_mm':8,'outer_d_mm':16,'height_mm':5,'source':['S13']},
+ 'proposed_envelopes_mm':{'controller':[80,65,30],'each_driver_installed':[35,30,25],'buck_installed':[40,35,22],'service_bay_count':2,'each_service_bay':[110,72,50],'actual_printed_tray':[108,70],'bay_centers_xy':[[-126,85],[126,85]],'right_envelope_bounds_xy':[[71,181],[49,121]],'left_envelope_bounds_xy':[[-181,-71],[49,121]],'right_tray_bounds_xy':[[72,180],[50,120]],'left_tray_bounds_xy':[[-180,-72],[50,120]],'tray_mount_z':18,'service_bay_z':[18,68],'populated_socket_and_terminal_carrier_fit':'not physically verified; use compact socket strips and trial-fit actual connectors','LED_strip_basis':'10 mm bare strip cut into one-pixel segments; actual scenic pockets are defined by final parts.json; silicone jackets are not assumed to fit'},
+ 'power':{'input_V':12,'adapter_A':5,'controller_input':'VIN or barrel','led_V':5,'pixel_count':43,'pixel_zones':{'radial_floor_grilles':24,'hood_downlights':7,'rear_stair_risers':6,'balcony_fascia':4,'blue_background_washes':2},'wiring_pixel_budget':48,'conservative_pixel_A':0.06,'full_white_LED_A':2.58,'wiring_full_white_LED_A':2.88,'planned_brightness_cap_255':80,'led_buck_min_sustained_A':4,'led_buck_nominal_A':5.5,'buck_example':'Pololu D36V50F5','input_fuse_preliminary_A':4,'power_allowance_W':43.4,'driver_initial_limit_A':0.7,'genuine_pololu_2133_vref_V':0.35,'motor_rail_STOP':'hardware latching switch; controller and LEDs remain powered'},
+ 'scenic_lighting_R2':{'source':['F1','F2'],'observed_visual_basis':'Dark circular platform with amber radial slots, illuminated rear risers, distant blue light and broad overhead machinery hood','film_measurement_status':'No scale survey; all dimensions and pixel counts are original model packaging choices','data_map_file':'lighting-layout-R2.csv','routing_file':'lighting-routing-R2.txt','floor_pixel_radii_mm':[88,96,117,147],'floor_pixel_global_angles_deg':{'88':[30,150,210,240,300,330],'96':[12,168],'117':[25,45,135,155,210,240,300,330],'147':[30,60,120,150,210,240,300,330]},'floor_cup_overall_dimensions_mm':[18,26,10],'floor_cup_body_dimensions_mm':[18,26,5],'floor_cup_body_z_mm':[192,197],'floor_cup_corner_posts_height_mm':5,'floor_cup_z_mm':[192,202],'floor_estimated_LED_face_to_diffuser_mm':7,'floor_light_spread_status':'approximate mixing depth only; actual hot spots and intensity require an optical trial','floor_diffuser_backing_z_mm':[202,203.2],'floor_diffuser_z_mm':[202,209.4],'floor_diffuser_total_height_mm':7.4,'floor_diffuser_backing_thickness_mm':1.2,'floor_diffuser_key_height_mm':6.2,'floor_diffuser_key_width_mm':2.6,'floor_grille_slot_width_mm':3.2,'floor_diffuser_key_side_clearance_mm':0.3,'floor_diffuser_print_orientation':'Flat backing down, keys upward; no supports for diffuser parts','hood_pier_centers_xy_mm':[[-175,-90],[-175,90],[175,-90],[175,90]],'hood_pier_base_holes_local_mm':[[-7,-10],[-7,10]],'hood_pier_local_x_direction':'radially outward','console_origin_mm':[-165,-35,210],'console_wire_feedthrough_xy_mm':[-165,-35],'console_deck_mounts_xy_mm':[[-175,-35],[-155,-35]],'hood_pixel_radius_mm':145,'hood_pixel_angles_deg':[15,65,115,165,195,245,295],'static_claw':'Unpowered scenic prop; reveal remains driven by the elevator underneath','physical_optical_test':'not_run'},
+ 'motion_starting_values':{'steps_per_rev':200,'microsteps':8,'Z_steps_per_mm_at_2mm_lead':800,'X_steps_per_mm_at_GT2_20T':40,'Z_speed_mm_s':[6,8],'X_speed_mm_s':[10,20],'minimum_STEP_high_us':3,'minimum_STEP_low_us':3,'X_index_mm':110,'X_index_microsteps':4400,'Z_clear_to_show_mm':150,'Z_clear_to_show_microsteps':120000,'position_counter':'signed 32-bit or wider','calibrate_final_geometry':True},
+ 'mechanical_coordinates_mm':{
+  'datum':'All absolute z coordinates are from the final CAD assembly datum, not firmware home zero.',
+  'X_motor_axis_xy':[-108,-138],'X_idler_axis_xy':[108,-138], 'X_pulley_center_distance':216,'X_belt_center_z':56,
+  'X_motor_body_z':[6,44],'X_motor_face_z':44,'X_motor_shaft_z':[44,68],'X_mounting_plate_z':[44,50],'X_pulley_envelope_z':[51,67],
+  'X_near_belt_run_y':-131.634,'X_far_belt_run_y':-144.366,'X_belt_theoretical_loop_path':472,'X_open_belt_stock_minimum':700,
+  'X_rod_y':[-62,-94],'X_rod_z':50,'X_rod_length':320,'X_LM8_clamp_z':[39,61],'X_frame_pads_z':[61,65],'X_pocket_ledges_z':[65,70],
+  'Z_rod_length':220,'Z_rod_z':[6,226],'Z_rod_x':[-34,34],'Z_rod_y':100,'Z_tower_tie_rod_length':270,'Z_tower_tie_rod_quantity':2,'Z_tower_tie_rod_thread':'M3','Z_hard_stop_height':6,'Z_hard_stop_z':[21,27],'Z_motor_axis_xy':[0,100],'Z_motor_face_z':260,'Z_motor_body_z':[260,298],'Z_motor_shaft_z':[236,260],
+  'Z_coupling_z':[223,248],'Z_motor_shaft_engagement':12,'Z_screw_engagement':9,'Z_shaft_end_gap':4,
+  'Z_screw_z':[3,232],'Z_screw_cut_length':229,'Z_lower_collar_z':[3,11],'Z_lower_thrust_z':[11,16],'Z_stationary_thrust_plate_z':[16,21],'Z_upper_thrust_z':[21,26],'Z_upper_collar_z':[26,34],
+  'Z_base_local_clearance_diameter':20,'Z_bridge_collar_relief_diameter':18.6,'Z_collar_maximum_outer_diameter':16,
+  'Z_nut_adapter_size':[40,30,6],'Z_nut_adapter_relative_to_bridge_z':[10,16],'Z_nut_flange_relative_to_bridge_z':[16,19.5],'Z_nut_barrel_top_relative_to_bridge':29.5,'Z_nut_adapter_attachment_x':[-16,16],
+  'Z_nut_adapter_underside_clearance_above_collar_at_CLEAR':4,'minimum_nominal_hardware_clearance_at_CLEAR':1.5,'maximum_fastener_projection_below_adapter':2.5,
+  'work_positions':{'PICKUP_CLEAR':{'bridge_bottom_z':28,'pickup_reference_z':60,'docked_tray_top_z':75,'release_clearance':15},'DOCK':{'bridge_bottom_z':43,'tray_top_z':75},'SHOW':{'bridge_bottom_z':178,'tray_top_z':210}},
+  'fit_status':'Derived design geometry; all printed fits, purchased hardware and physical travel require bench verification.'
+ },
+ 'guard_interlock':{'path':'UNO 5 V -> closed-when-secured pit-guard contact -> closed-when-secured rear-cover contact -> GUARDED_5V','node_connections':['Both drivers RESET','Both drivers SLEEP','UNO A2 (INPUT, no pull-up)'],'node_pull_down_ohms':1000,'closed_guards_state':'HIGH, approximately 5 V','open_guard_or_broken_series_wire':'LOW, approximately 0 V','recovery':'Keep nENABLE high; wait at least 5 ms after driver wake; check faults; require deliberate homing','limitation':'Single-channel hobby interlock; shorts can defeat it; opening guards removes Z holding torque.'},
+ 'pins':[dict(zip(('pin','signal','direction','connection'),r)) for r in pins],
+ 'invariants':['Never move both axes simultaneously','X enabled only with pickup physically clear below shuttle','X disabled before Z leaves clear position','A static NC-limit open signal is not proof of position','No automatic startup or recovery motion','All faults latch and require inspection plus homing','No reliance on motor holding torque after power loss','Guards must enclose access to the moving aperture; no firmware is supplied'],
+ 'sources':[{'id':i,'title':t,'url':u,'web_ref':r} for i,t,u,r in sources],
+ 'BOM':[dict(zip(('ref','qty','part','notes','sources'),r)) for r in bom]
+}
+(out/'electronics-research.json').write_text(json.dumps(data,indent=2)+'\n')
+with (out/'electronics-bom.csv').open('w',newline='') as f:
+ w=csv.writer(f); w.writerow(['ref','qty','part','notes','sources']); w.writerows(bom)
+with (out/'pin-map.csv').open('w',newline='') as f:
+ w=csv.writer(f); w.writerow(['pin','signal','direction','connection']); w.writerows(pins)
+with (out/'sources.csv').open('w',newline='') as f:
+ w=csv.writer(f); w.writerow(['id','title','url','web_ref']); w.writerows(sources)
+print('Wrote electronics-research.json, electronics-bom.csv, pin-map.csv, sources.csv')

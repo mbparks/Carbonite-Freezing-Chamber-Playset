@@ -1,0 +1,907 @@
+{
+  "edition": "R2 illustrated assembly",
+  "sequence_basis": "First use of each distinct STL, followed by the remaining installation sequence. Repeated designs have one catalogue page and identify later use. The STL filename prefixes are stable identifiers, not assembly step numbers.",
+  "coordinate_note": "All coordinates and dimensions are millimetres. Front is -Y, rear is +Y, right is +X. NE/NW/SW/SE identify model quadrants; they are not compass directions in the room.",
+  "quantity_note": "The 75 distinct STL designs represent 214 planned pieces. The nominal CAD assembly places 179 printed instances. The remaining 35 are two fit coupons, one removable parking prop, eight optional angle brackets, seven adjustable switch brackets, five strikers and twelve routing clips. Locations of switches, strikers and routing clips are selected and verified on the actual build; their absence from the assembly model is not permission to omit required control functions.",
+  "phases": [
+    {
+      "id": "01",
+      "title": "Fit checks before the full print",
+      "summary": "Print the coupons and first tray; confirm real hardware fits before committing to the enclosure.",
+      "checkpoint": "The tray settles freely, actual rods and bearings fit without cracking, and measured corrections are local to the relevant interface. Keep the first Han tray for phase 05."
+    },
+    {
+      "id": "02",
+      "title": "Base platform and feet",
+      "summary": "Join four base quadrants with underside straps, then install and level the four main feet.",
+      "checkpoint": "The base is flat, all underside heads and ends clear the table, and the remaining eight joint straps are reserved for the deck."
+    },
+    {
+      "id": "03",
+      "title": "Vertical lift and motor tower",
+      "summary": "Assemble the guides, thrust bearings, tower, yoke, lead screw and motor; verify manual vertical travel.",
+      "checkpoint": "With power absent, the empty lift moves smoothly between bridge-bottom heights CLEAR 28, DOCK 43 and SHOW 178. Flush lower hardware does not steal the 15 mm release clearance."
+    },
+    {
+      "id": "04",
+      "title": "Horizontal shuttle and belt drive",
+      "summary": "Assemble the two-rod shuttle and belt drive; verify the full index with the pickup clear.",
+      "checkpoint": "With Z at CLEAR, the shuttle moves 110 mm, its rear dock gaps clear the lift neck, and the belt/clamps avoid both pulleys throughout travel."
+    },
+    {
+      "id": "05",
+      "title": "Payload trays and docking trial",
+      "summary": "Fit both payload interfaces and optional figure support; prove docking before adding real display loads.",
+      "checkpoint": "Both empty trays dock and release under their own weight. After checking the prop fit, remove it and the action figure until commissioning reaches the loaded tests."
+    },
+    {
+      "id": "06",
+      "title": "Electronics and control fittings",
+      "summary": "Mount the electronics, sensors and harness while open; reserve guard fittings for the final enclosure.",
+      "checkpoint": "Both 110 x 72 x 50 mm equipment bays include real plugs and wire bends. Motion and guard-control functions are retained; no firmware is supplied and automatic movement remains disabled."
+    },
+    {
+      "id": "07",
+      "title": "Deck and floor lighting on the bench",
+      "summary": "Prepare the deck, keyed diffusers, floor cups and collar on the bench with underside access.",
+      "checkpoint": "The circular mouth is clear, diffuser keys seat without force, lights pass a separate low-voltage test, and no cup wiring hangs below z192. This bench-built deck is fitted in phase 08 after temporarily removing the upper Z bridge and motor cap."
+    },
+    {
+      "id": "08",
+      "title": "Wall frame and deck installation",
+      "summary": "Fit walls; remove the upper Z bridge and motor cap, install the deck, then refit them.",
+      "checkpoint": "The deck cannot pass over the installed upper Z bridge, coupling or motor cap. With power absent, lower and support the empty lift, disconnect the motor, remove the cap, entire coupling and upper bridge, then lower the deck over the bare rods/posts/screw. Refit, realign and repeat manual travel checks. Keep service panels removable."
+    },
+    {
+      "id": "09",
+      "title": "Rear illuminated stair and balcony",
+      "summary": "Prewire the stair and walkway, join them, then fit and level the rear legs and rails.",
+      "checkpoint": "The walkway top is z300, the rear feet share the base table plane z-8, and lower rod hardware fits completely inside the foot recesses. Scenic rails are not the moving-pit guard."
+    },
+    {
+      "id": "10",
+      "title": "Overhead machinery hood",
+      "summary": "Install tubular piers, assemble and prewire the hood, then add fixed machinery and the high bridge.",
+      "checkpoint": "The open wire trough and bolted joints remain serviceable. Hanging scenery stays outside the guard and moving envelopes; the hood is carried by its supports, not by the payload mechanism."
+    },
+    {
+      "id": "11",
+      "title": "Console and clear guard",
+      "summary": "Mount the console, measure and fit clear panels, then secure the lid and verify real interlocks.",
+      "checkpoint": "The guard and mechanism cover prevent access during automatic operation. Opening either guard removes the hardware permission to move; closing it must not restart a sequence."
+    },
+    {
+      "id": "12",
+      "title": "Final details and parked display",
+      "summary": "Fit the optional static claw after checking lid clearance; label and store the removable display prop.",
+      "checkpoint": "The claw is static and clears the closed lid. The parking prop is removed before any motion. The finished build remains uncommissioned until the documented physical and firmware checks are passed."
+    }
+  ],
+  "parts": [
+    {
+      "callout": "A01",
+      "name": "00_dock_fit_coupon",
+      "phase": "01",
+      "title": "Dock fit coupon",
+      "action": "Print this small docking sample first, together with the Han tray on the next page. Clean only burrs, then lower the tray locating rim into the coupon repeatedly. The tray must seat and lift freely without being pushed or twisted; record actual clearance before committing to the shuttle and deck.",
+      "interface": "Represents the shuttle docking opening and the locating rim under either payload tray; nominal side clearance is 0.4 mm.",
+      "caution": "Adjust the local interface if needed; do not scale the whole playset to cure a tight fit.",
+      "role": "coupon",
+      "later_use": "Retain for checking replacement trays; this part is not installed in the chamber."
+    },
+    {
+      "callout": "A02",
+      "name": "40_han_figure_tray",
+      "phase": "01",
+      "title": "Han figure tray",
+      "action": "Print one tray for the coupon check and retain it for the final build. Test its locating rim and two pickup holes before painting. In phase 05, dry-fit it in both shuttle docks and on the lift, then check the actual figure and soft ankle restraints.",
+      "interface": "84 x 74 mm payload tray with underside docking rim, two pickup-dowel holes and slots for soft figure restraints.",
+      "caution": "No commercial figure foot-peg diameter is assumed. Keep glue, paint and projecting restraint hardware off the pickup and docking faces.",
+      "role": "installed",
+      "later_use": "Revisit in phase 05 for docking and figure-support fitting; install the figure only after unloaded commissioning passes."
+    },
+    {
+      "callout": "A03",
+      "name": "00_bearing_fit_coupon",
+      "phase": "01",
+      "title": "Rod and bearing fit coupon",
+      "action": "Print this coupon with the intended mechanical-part material and settings. Compare its bores with the actual guide rods and LM8UU bearings, checking insertion and retention without force. Measure the printed holes and record which clearance gives a sound fit before printing the bearing housings and rod feet.",
+      "interface": "The five trial bores are 8.1, 8.2, 8.3, 15.1 and 15.3 mm from left to right in the model.",
+      "caution": "Purchased hardware and printed hole size can differ from their nominal values. Do not hammer a bearing into a brittle print.",
+      "role": "coupon",
+      "later_use": "Keep as a process reference; this part is not installed."
+    },
+    {
+      "callout": "A04",
+      "name": "04_base_NE",
+      "phase": "02",
+      "title": "Base quadrant - rear right",
+      "action": "Lay this six-millimetre base quadrant on a flat bench with the NE region at the rear right of the chamber. Dry-fit the adjoining NW and SE edges, keeping the central seams straight. Gather the other quadrants before fitting the underside joint straps; preserve access to the mechanism mounting holes.",
+      "interface": "NE base region, with the original mechanical hole pattern; joins the other three base quadrants at the X/Y centre seams.",
+      "caution": "STL coordinates retain their design origin. Do not mirror this part or substitute a deck quadrant.",
+      "role": "installed",
+      "later_use": "The right electronics bay and mechanism/frame fasteners attach to this quadrant in later phases."
+    },
+    {
+      "callout": "A05",
+      "name": "04_base_NW",
+      "phase": "02",
+      "title": "Base quadrant - rear left",
+      "action": "Place this base quadrant at the rear left, matching the NE centre seam without a step. Check the outline and mounting pattern against the assembly view before fastening. Temporarily support the joined plates on a flat surface so the later underside straps pull the seam together without introducing twist.",
+      "interface": "NW base region mates to NE along the rear centre seam and to SW along the left centre seam.",
+      "caution": "Do not use fastener force to correct a warped plate; the guide rods and tower depend on a flat base.",
+      "role": "installed",
+      "later_use": "The left electronics bay and rear lift/frame fittings attach in subsequent phases."
+    },
+    {
+      "callout": "A06",
+      "name": "04_base_SW",
+      "phase": "02",
+      "title": "Base quadrant - front left",
+      "action": "Fit this quadrant at the front left and align its inside edges with the rear-left and front-right plates. Confirm that the clipped outer corners continue the base outline. Leave the top face open so the X guide endstands, drive support and wall flanges remain accessible during installation.",
+      "interface": "SW base region joins NW and SE; its front mechanical holes support the horizontal exchange mechanism.",
+      "caution": "Check the labelled orientation before bolting; the front and rear mechanical patterns are intentionally different.",
+      "role": "installed",
+      "later_use": "Receives front mechanism and wall fasteners after the base seams are secured."
+    },
+    {
+      "callout": "A07",
+      "name": "04_base_SE",
+      "phase": "02",
+      "title": "Base quadrant - front right",
+      "action": "Complete the four-part base with this front-right quadrant. Check that the entire base lies flat and that all four seam directions meet cleanly. Trial-fit the underside straps before tightening any one joint, then work around the base gradually while maintaining the same level reference surface.",
+      "interface": "SE base region joins NE and SW; the four-quadrant base supports the rods, drive hardware, electronics and wall frame.",
+      "caution": "The base is 380 x 340 mm overall; the later deck is larger and is a separate assembly.",
+      "role": "installed",
+      "later_use": "Front drive and wall/frame fittings are installed after the seams and feet."
+    },
+    {
+      "callout": "A08",
+      "name": "02_joint_strap",
+      "phase": "02",
+      "title": "Base and deck seam strap",
+      "action": "Use eight of the sixteen identical straps beneath the base seams, placing them at the modelled positions 40 and 100 mm from the centre on each axis. Insert the lower bolts upward with nuts inside. Reserve the other eight straps for the deck bench assembly in phase 07.",
+      "interface": "Two M3 through holes join adjoining panels; lower straps sit below the six-millimetre base and upper straps below the eight-millimetre deck.",
+      "caution": "A base strap is 4 mm thick; its screw head and washer must fit within the remaining underside foot clearance.",
+      "role": "installed",
+      "later_use": "Install eight deck straps at 70 and 145 mm from the centre in phase 07. Total quantity is sixteen, not sixteen per platform."
+    },
+    {
+      "callout": "A09",
+      "name": "62_base_and_stair_foot",
+      "phase": "02",
+      "title": "Base foot",
+      "action": "Fit the four feet beneath the base at x +/-150 and y +/-140. Use the recessed side to contain the chosen mounting hardware, then stand the base on a level surface. Check with a straightedge that no seam strap, nut or screw end extends below the feet.",
+      "interface": "Four 8 mm feet support the main base at table plane z-8; the rear balcony has two different feet fitted in phase 09.",
+      "caution": "TPU or suitable bought rubber feet are suggested. Match any added nonslip pad thickness across all six finished support points.",
+      "role": "installed",
+      "later_use": "Recheck base level together with the two rear support feet in phase 09."
+    },
+    {
+      "callout": "A10",
+      "name": "10_z_lower_rod_mount",
+      "phase": "03",
+      "title": "Lower Z guide-rod mount",
+      "action": "Locate the two rod feet at x +/-34, y100 on the base. Insert the purchased 8 mm guide rods provisionally and bolt each foot through its four mounting holes. Leave alignment adjustment available until the yoke bearings and upper bridge are fitted, then retain the rods using the verified fit method.",
+      "interface": "Each nine-millimetre-high foot locates one 220 mm Z guide rod; separate feet leave room for the central thrust-bearing stool.",
+      "caution": "The 8.3 mm nominal bore is a clearance design, not proof that a particular print grips the actual rod.",
+      "role": "installed",
+      "later_use": "Final tightening follows the upper bridge and full manual Z-travel check."
+    },
+    {
+      "callout": "A11",
+      "name": "11_thrust_stool",
+      "phase": "03",
+      "title": "Lower thrust-bearing stool",
+      "action": "Position the open-centred stool at x0, y100 on the base. Dry-build the screw, lower shaft collar and lower thrust bearing through its opening before closing the stack with the support plate. Keep the four corner bolt passages aligned, and do not substitute printed material for the purchased bearing races.",
+      "interface": "Ten-millimetre stool raises the stationary thrust plate above the lower collar and bearing; the corner bolts continue through the base.",
+      "caution": "The T8 screw and lower hardware must turn without rubbing the stool or base opening.",
+      "role": "installed",
+      "later_use": "Inspect the assembled thrust stack again at the Z CLEAR position."
+    },
+    {
+      "callout": "A12",
+      "name": "12_thrust_support_plate",
+      "phase": "03",
+      "title": "Stationary thrust support plate",
+      "action": "Place this plate over the lower thrust bearing and stool, then fit the upper thrust bearing and upper shaft collar on the screw. The purchased bearings act on opposite faces of the plate. Tighten the support fasteners evenly while keeping the screw free and the bearing races seated correctly.",
+      "interface": "Five-millimetre plate at z16..21 lies between two 8 x 16 x 5 mm thrust bearings; collar positions follow the dimensioned stack.",
+      "caution": "Do not squeeze the plastic to preload the bearings. The flexible motor coupling must not carry this axial load.",
+      "role": "installed",
+      "later_use": "The two lower hard stops mount on this plate next."
+    },
+    {
+      "callout": "A13",
+      "name": "17_z_lower_hard_stop",
+      "phase": "03",
+      "title": "Lower lift hard stop",
+      "action": "Install the two stops on the thrust support plate at x +/-14, y100. Prepare the specified screw seats so both heads finish flush with the top surface. Verify their assembled top height before lowering the yoke; these stops protect the mechanism but must not obstruct its calibrated release position.",
+      "interface": "Six-millimetre stops finish at z27, one millimetre below the nominal CLEAR yoke-bridge bottom at z28.",
+      "caution": "An ordinary projecting screw head can prevent full tray release. Add a compliant pad only after measuring the remaining clearance.",
+      "role": "installed",
+      "later_use": "Check the stop-to-yoke gap with the complete nut-adapter hardware installed."
+    },
+    {
+      "callout": "A14",
+      "name": "13_motor_tower_post_half",
+      "phase": "03",
+      "title": "Z motor-tower post half",
+      "action": "Stack two post halves at each tower position x +/-60, y100. Pass one continuous M3 tie rod through each two-part stack and the base, initially leaving the top hardware loose. Align the side holes for the joint straps and upper guide bridge before tightening the tower assembly.",
+      "interface": "Four identical 124 mm halves make two 248 mm towers between base top z6 and motor-mount underside z254.",
+      "caution": "The side holes are offset +5.5 mm in local X to avoid the central tie rod; do not replace them with centred cross-drilling.",
+      "role": "installed",
+      "later_use": "The motor mount closes the tie-rod stack after the upper guide bridge is installed."
+    },
+    {
+      "callout": "A15",
+      "name": "14_tower_joint_strap",
+      "phase": "03",
+      "title": "Z tower joint strap",
+      "action": "Fit one external strap across the joint in each two-piece tower post. Align its two transverse holes with the offset post holes and fit the specified M3 bolts, washers and nuts. Tighten just enough to secure the joint while preserving the tower alignment needed by the upper rod bridge.",
+      "interface": "A strap spans each tower seam at z130; its transverse fasteners pass beside the central M3 tie rod.",
+      "caution": "Check real bolt and washer seating rather than using the strap to pull misaligned tower halves into place.",
+      "role": "installed",
+      "later_use": "Recheck these joints after the motor cap and upper guide bridge are secured."
+    },
+    {
+      "callout": "A16",
+      "name": "18_lift_yoke",
+      "phase": "03",
+      "title": "Lift yoke and pickup arm",
+      "action": "Seat two purchased LM8UU bearings in the split rear housings and retain them with cable ties placed in the provided grooves. Slide the yoke onto the Z rods before fitting their upper bridge. Orient the narrow arm toward the front so its pickup pad lies beneath the central pit.",
+      "interface": "The rear bridge runs on two guides at y100; the 30 mm neck passes through the open rear of either shuttle dock.",
+      "caution": "Do not crush the bearing shells with the ties. Support the yoke while fitting the nut adapter and lead screw.",
+      "role": "installed",
+      "later_use": "After adding the adapter and pickup dowels, manually verify the complete 150 mm CLEAR-to-SHOW bridge travel."
+    },
+    {
+      "callout": "A17",
+      "name": "19_t8_nut_adapter",
+      "phase": "03",
+      "title": "T8 nut adapter",
+      "action": "Attach the actual T8 nut to the adapter with its barrel facing upward, then mount the adapter above the yoke bridge. Use flush heads on the yoke underside and measure the projection below the nut flange. Turn the lead screw by hand to check nut alignment before final tightening.",
+      "interface": "Adapter accepts the planned 22 mm nut flange with four holes on a 16 mm pitch circle and bolts to the yoke at x +/-16.",
+      "caution": "Nut-flange hardware below the adapter must project no more than 2.5 mm; yoke attachment heads must be flush to clear the lower stops.",
+      "role": "installed",
+      "later_use": "Recheck the upper collar and lower-stop clearances at CLEAR with all real fasteners fitted."
+    },
+    {
+      "callout": "A18",
+      "name": "20_pickup_dowel",
+      "phase": "03",
+      "title": "Tray pickup dowel",
+      "action": "Fit two dowels into the holes in the pickup pad, seating each four millimetres deep and leaving four millimetres exposed. Use the already-printed tray to check smooth engagement. A purchased smooth 5 mm pin can replace a printed dowel if its actual length and retention are controlled.",
+      "interface": "Two 5 x 8 mm pins at x +/-15 on the pickup pad locate either payload tray during lifting.",
+      "caution": "Pins must release completely before X moves. Remove rough layer ridges or correct the local fit; do not let the motor force a tight pickup.",
+      "role": "installed",
+      "later_use": "Use both trays during the manual docking tests in phase 05."
+    },
+    {
+      "callout": "A19",
+      "name": "16_z_top_rod_bridge",
+      "phase": "03",
+      "title": "Upper Z rod and radial-bearing bridge",
+      "action": "Fit the purchased 608 bearing into the underside pocket and retain its outer ring with the specified large washers. Slide the bridge over the two guide rods and tower posts, then bolt its rear tabs to the offset tower holes. Align the guides before tightening the lower feet and bridge.",
+      "interface": "Bridge underside is z214; rods end at z226. The 608 provides radial guidance and floats axially beneath the coupler relief.",
+      "caution": "Retaining washers must not touch the bearing inner ring or screw. Keep coupling thrust out of the radial bearing.",
+      "role": "installed",
+      "later_use": "Temporarily remove this bridge, motor cap and coupling to install the deck in phase 08, then refit and repeat alignment/travel checks."
+    },
+    {
+      "callout": "A20",
+      "name": "15_z_motor_mount",
+      "phase": "03",
+      "title": "Z motor mounting cap",
+      "action": "Set the cap on the two tower posts and complete the tie-rod hardware. Mount the purchased NEMA17 above it, fit the flexible coupling to the motor shaft and lead screw, and verify their measured insertions and separation. Turn the entire axis by hand before any powered connection.",
+      "interface": "Six-millimetre plate carries the 31 x 31 mm motor-hole pattern, with the motor mounting face at z260.",
+      "caution": "Motor screw penetration must not exceed 4.5 mm. Do not bottom the shafts together or use the coupling to preload the thrust stack.",
+      "role": "installed",
+      "later_use": "In phase 08, lower and support the empty lift with power absent; disconnect the motor and remove this cap, the entire coupling and upper bridge. Refit them after the deck passes over the bare rods/posts/screw."
+    },
+    {
+      "callout": "A21",
+      "name": "30_x_dual_rod_endstand",
+      "phase": "04",
+      "title": "X guide-rod endstand",
+      "action": "Position one endstand at each end of the two horizontal rods and fit the base bolts loosely. Thread the rods through the four carriage bearings before closing and tightening the second stand. Align both rods parallel to one another, then tighten the split-clamp fasteners only enough to retain them.",
+      "interface": "Two 320 mm rods sit at y-62 and -94, with centre height z50; endstands are centred at x +/-160.",
+      "caution": "Dry-fit the carriage and shuttle as a subassembly before locking the rod ends; the bearings cannot be loaded through a closed stand.",
+      "role": "installed",
+      "later_use": "Final alignment is checked with the shuttle attached and the belt still slack."
+    },
+    {
+      "callout": "A22",
+      "name": "31_x_lm8uu_clamp_half",
+      "phase": "04",
+      "title": "Horizontal bearing clamp half",
+      "action": "Pair the eight identical halves around four purchased LM8UU bearings. Fit the pairs to the underside of the shuttle using the specified long M3 bolts, then feed the rods through the bearings as the endstands are assembled. Tighten each pair evenly without crushing its bearing shell.",
+      "interface": "Two halves form each 15.3 mm nominal bearing cavity; four housings attach to the moving shuttle with through bolts.",
+      "caution": "The M3 x 35 selection has limited remaining nut space. Verify full real engagement and keep projecting ends clear of the tray rims.",
+      "role": "installed",
+      "later_use": "Recheck smooth sliding after the shuttle and belt are installed."
+    },
+    {
+      "callout": "A23",
+      "name": "32_two_station_shuttle",
+      "phase": "04",
+      "title": "Two-station exchange shuttle",
+      "action": "Attach the four bearing housings beneath this frame and place it on the two X rods. Keep the open backs of both U-shaped docks facing the rear lift arm. Slide the frame manually between its two station positions with Z fully CLEAR before adding belt tension or payloads.",
+      "interface": "The two docks are 110 mm apart; frame origin shifts from x+55 to x-55 while tray seats stay at z70.",
+      "caution": "Do not close or brace across the open rear gaps; the lift neck must pass through them during pickup and release.",
+      "role": "installed",
+      "later_use": "Use the existing Han tray and carbonite tray in phase 05 to prove both stations."
+    },
+    {
+      "callout": "A24",
+      "name": "34_x_motor_cradle",
+      "phase": "04",
+      "title": "X motor cradle",
+      "action": "Bolt the cradle to its base pattern, keeping the clipped corner toward the matching octagonal wall. Install the horizontal-drive NEMA17 below its top plate and fit the 20-tooth GT2 pulley. Set the pulley height with the actual motor shaft and belt before securing the pulley grub screws.",
+      "interface": "Drive axis is at x-108, y-138; motor face is z44 and the planned belt centre is z56.",
+      "caution": "Use the specified maximum 4.5 mm motor-screw penetration and check access around the long cradle mounting bolts.",
+      "role": "installed",
+      "later_use": "Align its pulley with the opposite idler before fitting and trimming the belt."
+    },
+    {
+      "callout": "A25",
+      "name": "35_x_idler_pedestal",
+      "phase": "04",
+      "title": "X belt idler pedestal",
+      "action": "Fit the pedestal opposite the drive motor and secure its four foot holes to the base. Install the purchased 20-tooth idler with the chosen M5 shoulder axle and measured spacers. Adjust the bearing stack so the belt runs level and the rotating idler clears the stationary pedestal.",
+      "interface": "Idler axis is at x+108, y-138; the pedestal top is z51 and the required belt centre is z56.",
+      "caution": "Select the axle after measuring the idler. Clamp only its bearing inner race; a catalogue bolt length does not establish the correct stack.",
+      "role": "installed",
+      "later_use": "Check belt tracking at both shuttle endpoints and through the full travel."
+    },
+    {
+      "callout": "A26",
+      "name": "33_belt_clamp_cap",
+      "phase": "04",
+      "title": "Shuttle belt clamp cap",
+      "action": "Route the open GT2 belt around the aligned motor pulley and idler, then clamp its ends against the shuttle arms with the two caps. Keep the belt square in both clamps, take up slack gradually and slide the complete index by hand before cutting the spare belt length.",
+      "interface": "Each cap uses four M3 through bolts; asymmetric clamp positions are intentional to clear the pulleys at opposite endpoints.",
+      "caution": "Confirm neither cap nor its bolt ends reaches the motor or idler anywhere in the 110 mm index.",
+      "role": "installed",
+      "later_use": "Recheck tension and full travel with the docked empty trays before any powered test."
+    },
+    {
+      "callout": "A27",
+      "name": "41_carbonite_tray",
+      "phase": "05",
+      "title": "Carbonite socket tray",
+      "action": "Check this tray in the fit coupon, both shuttle docks and on the pickup pins, just as for the Han tray. Dry-fit the supplied upright block in its socket, face toward the front. Use thin felt shims and light nylon-tipped retention only after the real printed fit is known.",
+      "interface": "Same 84 x 74 mm docking/pickup interface as the Han tray, with a socket for the 56 x 16 mm block section.",
+      "caution": "The printed 3.4 mm clamp holes are clearance holes, not threads; use an external retained nut or a measured revised fitting.",
+      "role": "installed",
+      "later_use": "Remove the block for initial empty-tray commissioning, then reinstall for measured-load tests."
+    },
+    {
+      "callout": "A28",
+      "name": "42_figure_back_support",
+      "phase": "05",
+      "title": "Optional figure back support",
+      "action": "Try the actual Han figure on the retained tray with soft ankle restraints. Add this back support only if the figure needs extra stability, using its two base holes and a soft waist tie. Check the supported figure through the full intended vertical path by hand, then remove the figure for commissioning.",
+      "interface": "Optional support bolts to the Han tray and provides a discreet rear anchorage for a soft elastic or fabric waist restraint.",
+      "caution": "Keep underside fasteners clear of the dock rim and pickup pad; the support must not push the figure outside the allowed envelope.",
+      "role": "optional",
+      "later_use": "The nominal CAD assembly includes one support; it can be omitted if the actual figure remains secure with the tray restraints alone."
+    },
+    {
+      "callout": "A29",
+      "name": "70_scenery_carbonite_block_stylized",
+      "phase": "05",
+      "title": "Stylized carbonite block",
+      "action": "Print with the broad back flat and inspect the relief before finishing. Dry-fit the lower end in the carbonite tray, with the face toward the front of the chamber. Confirm the assembled tray, block and chosen retention remain within the moving envelope; set the block aside until empty-cycle tests pass.",
+      "interface": "Nominal block envelope is 56 x 112 x 16 mm; two lower holes provide optional removable mounting points.",
+      "caution": "This is an original simplified relief, not a scanned or licensed portrait. The overhead scenic claw never carries this block.",
+      "role": "installed",
+      "later_use": "Return it to the socket only for the controlled payload fit and loaded commissioning stages."
+    },
+    {
+      "callout": "A30",
+      "name": "51_electronics_standoff",
+      "phase": "06",
+      "title": "Electronics tray standoff",
+      "action": "Place four spacers beneath each slotted electronics tray at its modelled base holes. Fit through bolts from the selected accessible side and verify that every metal head, washer and nut remains separated from the actual circuit boards. Use additional insulated module mounts above the tray as required by the bought boards.",
+      "interface": "Eight 12 mm spacers raise two tray undersides from base top z6 to z18; these are not a specific controller-board hole pattern.",
+      "caution": "Do not force an M3 fastener through a smaller electronics mounting hole or allow a board solder joint to touch metal hardware.",
+      "role": "installed",
+      "later_use": "The slotted trays and their populated boards fit above these spacers next."
+    },
+    {
+      "callout": "A31",
+      "name": "50_electronics_mounting_tray",
+      "phase": "06",
+      "title": "Slotted electronics mounting tray",
+      "action": "Secure each tray above its four spacers and trial-mount the actual controller, driver carriers and regulator using insulated standoffs or ties. Include USB/DC plugs, terminal blocks and bend radii when checking the bay. Label and route the fixed wiring before closing the surrounding frame or applying power.",
+      "interface": "Two 108 x 70 mm trays are centred at x +/-126, y85; each populated bay is limited to 110 x 72 x 50 mm.",
+      "caution": "The slots are universal supports. Controller, driver and regulator footprints are not guaranteed by the printable tray geometry.",
+      "role": "installed",
+      "later_use": "Keep the electronics removable and accessible for voltage, current-limit and commissioning checks."
+    },
+    {
+      "callout": "A32",
+      "name": "03_m3_angle_bracket",
+      "phase": "06",
+      "title": "Optional universal angle bracket",
+      "action": "Use these brackets only where the actual frame, switch mounting or service-panel arrangement needs additional support. Dry-position each bracket against the chosen fixed surfaces, check the full screw path and wire clearance, then select the appropriate through hardware. Unneeded brackets can remain spare rather than being placed arbitrarily.",
+      "interface": "Eight optional 28 mm-wide brackets provide two mounting holes on each perpendicular face; their final positions are not fixed in the CAD assembly.",
+      "caution": "Do not add a bracket inside the lift or shuttle swept space, across a removable tray opening, or against an uninsulated board.",
+      "role": "loose",
+      "later_use": "May also support final cover/interlock fittings in phase 11; the planned quantity is an allowance."
+    },
+    {
+      "callout": "A33",
+      "name": "52_adjustable_switch_bracket",
+      "phase": "06",
+      "title": "Adjustable switch bracket",
+      "action": "Check the purchased switch hole pattern against this bracket, then prepare the four travel sensors, independent Z-clear permission contact and two guard functions. Position and adjust the mechanism sensors with power absent. Reserve the guard fittings for the real enclosure and lid, checking actual mounting and actuation before locking the screws.",
+      "interface": "Seven provisional brackets have elongated base slots and nominal 18 mm switch-hole spacing; actual switch and striker geometry controls the final installation.",
+      "caution": "Bracket locations are not modelled or validated. Preserve all specified switch functions, and modify the local fitting if the real switch does not match.",
+      "role": "loose",
+      "later_use": "Temporarily remove any switch fitting that obstructs a closed deck hole at A47-A49, then refit and recalibrate it. Complete the two guard functions in phase 11."
+    },
+    {
+      "callout": "A34",
+      "name": "53_limit_switch_striker",
+      "phase": "06",
+      "title": "Adjustable limit-switch striker",
+      "action": "Position five strikers to operate X Han, X carbonite, Z upper, Z lower and the independent Z-clear permission contact. Move the relevant axis by hand and adjust each flag so its switch changes state before a hard collision. Lock the fasteners only after repeatable actuation and full travel are confirmed.",
+      "interface": "Single-hole adjustable flags attach to the chosen real moving or fixed interface opposite each mechanism switch; final locations require physical calibration.",
+      "caution": "The X-permission contact must close only after the pickup and pins fully clear the shuttle. A software position value does not replace this contact.",
+      "role": "loose",
+      "later_use": "Recheck striker retention and switch repeatability during the separate commissioning procedure."
+    },
+    {
+      "callout": "A35",
+      "name": "54_wire_clip",
+      "phase": "06",
+      "title": "Fixed-frame wire clip",
+      "action": "Use the clips to retain the stationary wiring harness against suitable fixed frame surfaces. Route service loops outside the entire lift, shuttle and belt envelope, and add strain relief at connectors and feedthroughs. Leave enough slack to remove the deck or hood without pulling on solder joints, then secure that slack out of motion.",
+      "interface": "Twelve loose U-shaped clips use an M3 mounting hole; select their positions from the actual harness and accessible supporting surfaces.",
+      "caution": "Do not route wiring by the current displayed pose alone; check every position and keep conductors away from rotating screws and sharp edges.",
+      "role": "loose",
+      "later_use": "Release and stow wires crossing deck passages before A49. Use remaining clips for later scenery wiring; twelve is the total allowance."
+    },
+    {
+      "callout": "A36",
+      "name": "05_deck_NE",
+      "phase": "07",
+      "title": "Deck quadrant - rear right",
+      "action": "Prepare this eight-millimetre rear-right deck panel on the bench, underside accessible. Match it to the other three quadrants and check the rod/tower openings and solid mounting lands. Dry-fit its NE keyed diffuser before joining the full deck; reserve the completed deck for installation on the wall frame in phase 08.",
+      "interface": "NE region of the 400 x 360 mm stage; contains its quadrant of the circular pit, radial grille slots and fixed hardware interfaces.",
+      "caution": "The rear openings are specific to the lift/tower. Do not mirror the part or apply the removed R1 column pattern.",
+      "role": "installed",
+      "later_use": "Join with reserved straps and complete underside lighting now. Follow A47-A49 to clear the upper Z hardware and seat the deck on its frame."
+    },
+    {
+      "callout": "A37",
+      "name": "05_deck_NW",
+      "phase": "07",
+      "title": "Deck quadrant - rear left",
+      "action": "Place this rear-left panel beside the NE deck quadrant and inspect the centre seam and rear mechanism openings. Keep the underside free while fitting the matching keyed diffuser and preparing the cup positions. Align all four panels dry before the underside seam straps are tightened, checking the circular opening stays round.",
+      "interface": "NW stage region mates with NE and SW and preserves the left rear tower/rod and support interfaces.",
+      "caution": "Protect the thin grille bars during support cleanup; avoid paint or adhesive in the diffuser key slots.",
+      "role": "installed",
+      "later_use": "The finished quadrant is installed as part of the joined deck in phase 08."
+    },
+    {
+      "callout": "A38",
+      "name": "05_deck_SW",
+      "phase": "07",
+      "title": "Deck quadrant - front left",
+      "action": "Add the front-left panel to the bench layout, keeping its console land and wire passage visible for inspection. Dry-fit the SW diffuser from below and check that it does not cover screw or guard lands. Continue the deck seam assembly only after all keyed diffusers sit flat without force.",
+      "interface": "SW stage region includes the front-left grille bands and the control-console mounting area and feedthrough.",
+      "caution": "Use the final R2 console location and holes. Do not enlarge the thin diffuser backing for structural fasteners.",
+      "role": "installed",
+      "later_use": "The decorative console is attached here in phase 11."
+    },
+    {
+      "callout": "A39",
+      "name": "05_deck_SE",
+      "phase": "07",
+      "title": "Deck quadrant - front right",
+      "action": "Complete the deck bench layout with this front-right panel. Fit the eight reserved straps underneath and tighten gradually with all panels supported flat. Finish its lighting while access is open. In phase 08, temporarily remove the Z motor cap, entire coupling and upper bridge before lowering the deck over the bare rods, posts and screw.",
+      "interface": "SE stage region joins NE and SW; the combined deck underside is z202 and its walking surface is z210.",
+      "caution": "The printed panel is a structural deck part, not a diffuser. Do not use a translucent insert as a substitute for its grille support.",
+      "role": "installed",
+      "later_use": "After the deck is seated on the wall frame, refit the upper Z bridge and motor cap, realign the axis and repeat manual travel checks."
+    },
+    {
+      "callout": "A40",
+      "name": "07_grille_diffuser_NE",
+      "phase": "07",
+      "title": "Keyed floor diffuser - rear right",
+      "action": "Print the flat backing down with the raised keys upward. Align every NE key with its matching deck slot before lowering the panel into the underside recess. Once the fit and a sample lighting test pass, retain it with small compatible adhesive dots on solid lands while keeping service joints clear.",
+      "interface": "Translucent NE insert has a 1.2 mm backing and 6.2 mm keys; assembled key tops finish 0.6 mm below the stage.",
+      "caution": "The 2.6 mm keys have only 0.3 mm nominal side clearance in 3.2 mm slots. Do not press a misaligned key through the deck.",
+      "role": "installed",
+      "later_use": "Its underside carries selected cup post contacts; verify final light spread before completing the whole zone."
+    },
+    {
+      "callout": "A41",
+      "name": "07_grille_diffuser_NW",
+      "phase": "07",
+      "title": "Keyed floor diffuser - rear left",
+      "action": "Match this insert to the NW deck quadrant, keeping the unkeyed mounting lands aligned with the rear mechanism and hardware openings. Dry-seat all keys without bowing the backing. Check a real LED segment beneath it before final retention, and preserve access to the nearby tower and deck fasteners.",
+      "interface": "NW insert fills only its matching radial grille slots and recess; it is not interchangeable with a mirrored NE print.",
+      "caution": "Keep this thin backing free of drilled cup mounting holes and retain it only on suitable solid lands.",
+      "role": "installed",
+      "later_use": "Check that rear cup wiring remains outside the lift bearing and tower envelopes."
+    },
+    {
+      "callout": "A42",
+      "name": "07_grille_diffuser_SW",
+      "phase": "07",
+      "title": "Keyed floor diffuser - front left",
+      "action": "Align the SW diffuser with its deck slots, respecting the solid console and guard mounting areas. Seat its backing in the underside recess and inspect the top for keys sitting proud. Use the intended amber lighting and finish on a sample before securing the complete panel with small adhesive dots.",
+      "interface": "Matching SW translucent backing and keyed grille insert; the console and fastener lands stay unobstructed.",
+      "caution": "Adhesive must not enter the pit edge, sliding clearances, cable opening or small gaps around the diffuser keys.",
+      "role": "installed",
+      "later_use": "Verify the console cable route remains open before the console is installed in phase 11."
+    },
+    {
+      "callout": "A43",
+      "name": "07_grille_diffuser_SE",
+      "phase": "07",
+      "title": "Keyed floor diffuser - front right",
+      "action": "Fit the last keyed insert to the SE panel and inspect the completed circular grille pattern from the top and a low viewing angle. Check that all four backings lie flat and every screw land remains accessible. Confirm the chosen material and lighting mix before proceeding with all twenty-four floor cups.",
+      "interface": "SE keyed insert completes the three concentric illuminated grille bands across the four-part deck.",
+      "caution": "Uniform glow is a physical test item; the rendered preview does not prove that the selected filament and LEDs will hide every hotspot.",
+      "role": "installed",
+      "later_use": "Include this quadrant in the final low-voltage floor-zone test before closing the frame."
+    },
+    {
+      "callout": "A44",
+      "name": "06_led_window_cup",
+      "phase": "07",
+      "title": "Floor LED cup and mixing standoffs",
+      "action": "Fit one actual bare pixel or strip segment inside each cup, insulate its solder joints and test it. Place all twenty-four cups according to the lighting layout, then bond only their corner-post tops to the deck underside or diffuser lands. Secure the harness separately so it cannot pull the cups loose.",
+      "interface": "Each cup has a nominal 13.5 x 22.6 mm cavity; body bottom is z192 and post tops meet the underside at z202.",
+      "caution": "Do not drill the 1.2 mm diffuser backing. Keep solder, leads and adhesive above the cup bottom to preserve the nominal 5 mm docked-payload gap.",
+      "role": "installed",
+      "later_use": "Recheck cup retention after the closed-enclosure lighting and thermal test."
+    },
+    {
+      "callout": "A45",
+      "name": "08_circular_pit_collar_right",
+      "phase": "07",
+      "title": "Pit collar - right half",
+      "action": "Set this half on the right side of the circular stage opening and align its two counterbored mounts. Fit the chosen screws with heads at or below the collar top and nuts beneath the deck. Leave both halves slightly adjustable until the entire circular mouth and tray passage have been checked.",
+      "interface": "One half of the 148 mm OD, 120 mm ID, six-millimetre-high collar; mounts lie on radius 67.",
+      "caution": "Keep paint, glue and fastener ends clear of the moving tray path. Nominal tray-corner radial clearance is about 4.03 mm.",
+      "role": "installed",
+      "later_use": "Final alignment follows installation of the left half and the manual tray-through-pit check."
+    },
+    {
+      "callout": "A46",
+      "name": "08_circular_pit_collar_left",
+      "phase": "07",
+      "title": "Pit collar - left half",
+      "action": "Fit this half beside the right collar and align their two seams. Tighten the four total collar bolts only after confirming the full 120 mm opening remains clear. Bring each empty tray through the opening manually once the deck is supported, checking diagonal corners and the underside nut clearances.",
+      "interface": "Completes the heavy circular pit rim above the stage, with its top at z216.",
+      "caution": "The collar is scenery and an edge frame; it does not replace the clear guard around the automatic moving opening.",
+      "role": "installed",
+      "later_use": "Recheck pit clearance after painting and with the actual loaded trays during commissioning."
+    },
+    {
+      "callout": "A47",
+      "name": "01_wall_front_back",
+      "phase": "08",
+      "title": "Front and rear wall panel",
+      "action": "Fit two panels across the front and two across the rear using the base holes. Keep the prepared deck aside until the side and corner panels are ready. With power absent, lower and support the empty lift, disconnect the Z motor and remove its cap, entire coupling and upper bridge for deck installation.",
+      "interface": "Four identical 139.4 mm-wide panels support the base-to-deck span through structural upper and lower flanges; rear copies rotate 180 degrees.",
+      "caution": "The deck cannot pass over the fitted Z cap, coupling or upper bridge. Also remove temporary switch fittings or harness attachments that obstruct its closed rod/post holes.",
+      "role": "installed",
+      "later_use": "At A49, lower the deck over the bare rods/posts/screw, then refit the removed Z hardware. Secure service panels only after wiring, guards and travel checks are complete."
+    },
+    {
+      "callout": "A48",
+      "name": "01_wall_sides",
+      "phase": "08",
+      "title": "Left and right wall panel",
+      "action": "Add two panels along each side of the base, rotating the copies so their broad decorative faces point outward and flanges inward. Check the upper flange holes against the prepared deck and keep the electronics accessible. Leave upper fastening until the remaining corner panels and deck are positioned at the next step.",
+      "interface": "Four 119.4 mm-wide side panels link the base and deck around the two electronics bays.",
+      "caution": "Preserve access to the populated boards and connectors; no screw or panel should press against a heatsink, terminal or cable bend.",
+      "role": "installed",
+      "later_use": "Use the removable panel arrangement for electronics servicing after power is disconnected."
+    },
+    {
+      "callout": "A49",
+      "name": "01_wall_corners",
+      "phase": "08",
+      "title": "Clipped-corner wall panel",
+      "action": "Fit the four corner panels. With the empty lift lowered and supported and the upper Z bridge, motor cap and entire coupling removed, lower the deck over the bare rods/posts/screw onto all wall flanges. Fasten the deck, refit the upper Z parts and coupling, realign the axis and repeat full manual travel checks before closing service access.",
+      "interface": "Four angled wall panels complete the octagonal frame and support the deck at its corner regions.",
+      "caution": "Clear all closed deck holes of switch flags, brackets and wires before lowering. Refit and recalibrate removed switch fittings afterward; keep the empty lift supported throughout.",
+      "role": "installed",
+      "later_use": "Complete the underside-fastener and no-wire-pinch inspection; final operation requires the service panels, rear cover and clear guard secured."
+    },
+    {
+      "callout": "A50",
+      "name": "70_scenery_rear_illuminated_stair",
+      "phase": "09",
+      "title": "Rear illuminated stair",
+      "action": "Prepare the six riser diffusers and their LEDs through the open underside before placing the stair on the deck. Align its front bosses at x +/-37, y135, and leave the fasteners loose while the balcony and stepped rear connectors are assembled. Preserve rear motor and coupling access beneath this scenery.",
+      "interface": "90 mm-wide stair climbs six 15 mm rises over a 120 mm run from stage z210 to walkway z300.",
+      "caution": "Use the modelled solid front bolt bosses; do not clamp across the open stair cavity or pinch wires beneath the deck edge.",
+      "role": "installed",
+      "later_use": "Final tightening follows stair-to-balcony connection and levelling of the rear support legs."
+    },
+    {
+      "callout": "A51",
+      "name": "70_scenery_stair_riser_diffuser",
+      "phase": "09",
+      "title": "Stair-riser light diffuser",
+      "action": "Fit one translucent strip behind each stair riser so it spans the central slot and both round marker openings. Bond it lightly to the rear of the riser, then place an insulated LED segment behind it and secure the leads. Test one completed riser for coverage before wiring all six.",
+      "interface": "Six 79 x 10 x 1.2 mm strips bridge the three openings in each three-millimetre-thick riser face.",
+      "caution": "Maintain underside service access and prevent loose conductors or adhesive from obstructing the stair-to-deck or stair-to-balcony fasteners.",
+      "role": "installed",
+      "later_use": "Include all six pixels in the separate low-voltage stair-zone test before tightening the scenery assembly."
+    },
+    {
+      "callout": "A52",
+      "name": "70_scenery_rear_balcony_half",
+      "phase": "09",
+      "title": "Raised rear balcony half",
+      "action": "Set two copies side by side to make the rear walkway and prefit their fascia diffusers and light wiring from below. Align the centre seam with its join strap, then offer the walkway to the stair using the two stepped connectors. Support it temporarily until both rear legs are installed.",
+      "interface": "Two 160 x 50 mm halves, each with a 6 mm deck and 24 mm overall fascia envelope, form the walkway at y245..295, top z300. Outer legs are at x +/-138, y280.",
+      "caution": "Use the final rail holes that clear the leg pads. The inner spare leg holes are intentional and do not require extra legs.",
+      "role": "installed",
+      "later_use": "Attach the decorative rails only after the walkway, stairs and rear legs are secured and level."
+    },
+    {
+      "callout": "A53",
+      "name": "70_scenery_balcony_fascia_diffuser",
+      "phase": "09",
+      "title": "Balcony fascia light diffuser",
+      "action": "Fit one translucent panel behind the two front fascia windows in each balcony half. Retain it lightly against the inner face and place two insulated LED segments behind it, keeping the open lower service channel accessible. Test the amber appearance and secure the fixed leads before joining the walkway fully.",
+      "interface": "Two 140 x 9.6 x 1.2 mm panels cover the four total balcony windows; each panel serves two planned pixels.",
+      "caution": "Keep wiring and adhesive clear of the centre strap, stepped stair connectors and rear leg/rail hardware.",
+      "role": "installed",
+      "later_use": "Recheck fascia retention and light spread during the completed-enclosure thermal test."
+    },
+    {
+      "callout": "A54",
+      "name": "70_scenery_balcony_join_strap",
+      "phase": "09",
+      "title": "Balcony centre-seam strap",
+      "action": "Place the single strap beneath the seam between the two balcony halves and align its two holes with the deck. Fit the nominal M3 x 16 through bolts and check actual nut engagement. Support both halves on the same level surface while tightening so the walkway remains flat across the join.",
+      "interface": "38 x 14 x 4 mm strap sits at x0, y282 below the six-millimetre walkway, with bolts at x +/-12.",
+      "caution": "Keep the underside light channel accessible and do not let the strap pinch the fascia harness.",
+      "role": "installed",
+      "later_use": "The joined walkway connects to the stair before the rear legs are tightened."
+    },
+    {
+      "callout": "A55",
+      "name": "70_scenery_stair_balcony_join",
+      "phase": "09",
+      "title": "Stepped stair-to-balcony connector",
+      "action": "Fit two stepped connectors beneath the stair-to-walkway joint at x +/-30. Orient each raised side against the matching stair thickness and install its two through bolts at y238 and y252. Assemble these joints while their underside remains accessible, before tightening the long rear support-leg rods.",
+      "interface": "Each connector includes a 4 mm strap and a 2 mm stair-side shim so both clamped stacks are 10 mm.",
+      "caution": "Do not reverse the stepped face or substitute an ordinary flat strap; the two neighbouring undersides are offset.",
+      "role": "installed",
+      "later_use": "Complete final tightening after the rear feet and posts are installed and the walkway is level."
+    },
+    {
+      "callout": "A56",
+      "name": "70_scenery_rear_leg_foot",
+      "phase": "09",
+      "title": "Rear balcony support foot",
+      "action": "Place one foot under each rear support position and trial-fit the M3 threaded rod, lower nut and washer in its underside recess. Confirm the entire lower hardware stack and rod end stay inside that recess. Stand the feet on the same reference plane as the four main-base feet before adding the posts.",
+      "interface": "Two 34 x 34 x 6 mm feet sit at x +/-138, y280, with undersides at table plane z-8.",
+      "caution": "The 3.4 mm recess must contain the full nut, washer and rod-end projection. Full nut engagement is required without an end protruding below the table.",
+      "role": "installed",
+      "later_use": "Level these feet with the main base before the upper leg nuts are tightened."
+    },
+    {
+      "callout": "A57",
+      "name": "70_scenery_rear_leg_half",
+      "phase": "09",
+      "title": "Rear support-leg half",
+      "action": "Stack two post halves over each rear foot, passing one M3 threaded rod through the foot, both posts and the balcony. Start with about 315 mm of rod and trim only after measuring the assembled stack. Tighten the upper nuts after levelling the walkway and checking the lower recesses.",
+      "interface": "Four 148 mm halves make two rear legs from z-2 to z294 beneath the six-millimetre balcony deck.",
+      "caution": "Leave at least two thread pitches beyond the upper nut only. The lower rod end must remain flush or recessed above the foot contact plane.",
+      "role": "installed",
+      "later_use": "Recheck the stair joints and all six contact points after final support-leg tightening."
+    },
+    {
+      "callout": "A58",
+      "name": "70_scenery_balcony_triple_rail",
+      "phase": "09",
+      "title": "Rear triple-rail section",
+      "action": "Attach the two delicate rail sections to the back of the completed walkway, using the final paired holes at local x +/-42. Verify all four bolts clear the support-leg pads and lighting wires. Tighten lightly with washers, then inspect the thin rails for damage before moving the model.",
+      "interface": "Two 144 mm-wide, 50 mm-high sections sit at the walkway rear; world bolt positions are x-122, -38, +38 and +122 at y290.",
+      "caution": "These are decorative rails, not lifting handles or an automatic-motion guard. Carry the playset by its main base.",
+      "role": "installed",
+      "later_use": "Remove or protect the fragile railings when transporting the assembled model."
+    },
+    {
+      "callout": "A59",
+      "name": "70_scenery_tubular_hood_pier",
+      "phase": "10",
+      "title": "Tubular hood support pier",
+      "action": "Fit four piers to the deck at x +/-175, y +/-90, orienting the cantilever arms toward the hood. Use the existing wire feedthroughs and inward-offset foot holes, checking actual nut access below the deck. Route the fixed overhead harness through a hollow pier before the hood is attached.",
+      "interface": "Each 170 mm support spans stage z210 to hood bottom z380; two top arm holes sit tangentially +/-7.5 at hood radius145.",
+      "caution": "Foot bolt holes are local (-7, +/-10), with local +X outward. Keep wires clear of the bolts and do not hang loads from the arms.",
+      "role": "installed",
+      "later_use": "The hood subassembly bolts onto these arms after its bench assembly and light test."
+    },
+    {
+      "callout": "A60",
+      "name": "70_scenery_hood_quadrant_NE",
+      "phase": "10",
+      "title": "Machinery hood - rear-right quadrant",
+      "action": "Set this hood segment on the bench with its open trough upward and match the NW and SE adjoining seams. Inspect its pier and light openings before adding the neighbouring quarters. Keep the ring loose until all four segments and underside seam straps are fitted, preserving access for the overhead wiring.",
+      "interface": "One quarter of the OD320/ID260 machinery drum; nominal body height42, decorative outside beads reach OD322.",
+      "caution": "The quarter has a deliberate 0.30 mm butt gap. Do not fill removable seams with rigid adhesive.",
+      "role": "installed",
+      "later_use": "Add its downlight diffuser/LED and mount the complete ring to the piers after bench checks."
+    },
+    {
+      "callout": "A61",
+      "name": "70_scenery_hood_quadrant_NW",
+      "phase": "10",
+      "title": "Machinery hood - rear-left quadrant",
+      "action": "Join this rear-left hood segment to the NE part with the appropriate underside strap, then align it with the SW quarter. Check that the open trough is continuous and clear of sharp edges. Keep its real LED and wire connections accessible while the remaining ring and high bridge fittings are assembled.",
+      "interface": "NW quarter of the open-top circular hood; floor holes serve its seam, support and fixed scenery interfaces.",
+      "caution": "Do not mirror one hood quarter to replace another; the downlight and attachment locations are deliberately distributed.",
+      "role": "installed",
+      "later_use": "Complete electrical testing before placing the full hood on its four support arms."
+    },
+    {
+      "callout": "A62",
+      "name": "70_scenery_hood_quadrant_SW",
+      "phase": "10",
+      "title": "Machinery hood - front-left quadrant",
+      "action": "Place this front-left hood quarter against the rear-left segment and check its lower decorative edge and open wire channel. Fit the seam strap loosely, preserving the planned long-bolt holes for the high bridge. Dry-fit the hanging scenery before wiring so bolts and soldered leads do not compete for space.",
+      "interface": "SW segment completes one side of the circular machinery band, with its final bottom at z380 and upper rim at z422.",
+      "caution": "The X-axis seam fasteners are shared with the bridge; do not install short bolts in those four locations and then force on the bridge.",
+      "role": "installed",
+      "later_use": "The front hanging canister and hose copies are installed after the ring is aligned."
+    },
+    {
+      "callout": "A63",
+      "name": "70_scenery_hood_quadrant_SE",
+      "phase": "10",
+      "title": "Machinery hood - front-right quadrant",
+      "action": "Complete the circular hood with this front-right quarter and check all four butt joints before tightening. Verify that the pier-mount holes align on the assembled ring without bending the supports. Leave the open trough accessible while fitting the light discs, hanging scenery, bridge spacers and detachable wiring connectors.",
+      "interface": "SE segment closes the four-part machinery drum; the ring uses four separate underside seam straps.",
+      "caution": "The hood is removable fixed scenery. Do not glue it to the piers or route an inseparable harness across a service joint.",
+      "role": "installed",
+      "later_use": "Bolt the completed hood to the piers and inspect the hanging parts against the guard envelope."
+    },
+    {
+      "callout": "A64",
+      "name": "70_scenery_hood_seam_strap",
+      "phase": "10",
+      "title": "Hood underside seam strap",
+      "action": "Fit one strap under each hood seam, aligning its two holes with the drum floor. Use the four short bolts at the Y-axis seams and reserve the four X-axis bolt paths for the long fasteners that also support the high bridge. Tighten the ring on a flat support before installation.",
+      "interface": "Four 22 x 36 x 4 mm straps bridge the hood joints; each has two holes 16 mm apart tangentially.",
+      "caution": "Only four of the eight seam bolts are ordinary short bolts. Four shared long bolts clamp strap, hood, spacer and bridge together.",
+      "role": "installed",
+      "later_use": "Install the four 34 mm bridge spacers on the shared X-axis fasteners later in this phase."
+    },
+    {
+      "callout": "A65",
+      "name": "70_scenery_hood_downlight_diffuser",
+      "phase": "10",
+      "title": "Hood downlight diffuser disc",
+      "action": "Place one small translucent disc in each of the seven downlight pockets above its round opening. Retain it lightly, then fit an insulated bare LED above it facing downward. Test every segment and keep its connection reachable from the open trough before the high bridge and final harness are secured.",
+      "interface": "Seven 9 mm diameter, 1 mm thick discs sit above 7.5 mm light apertures around the hood.",
+      "caution": "Do not permanently seal the LED pocket or allow a solder joint to touch a bolt; the disc and pixel must remain serviceable.",
+      "role": "installed",
+      "later_use": "The seven hood pixels follow the twenty-four floor pixels in the supplied lighting address map."
+    },
+    {
+      "callout": "A66",
+      "name": "70_scenery_hanging_tool_canister",
+      "phase": "10",
+      "title": "Hanging machinery canister",
+      "action": "Install four copies beneath their hood mounting positions using central through bolts and nuts accessible in the open trough. Check the actual washer and nut stack before tightening. Keep each canister fixed and clear of the future guard, then inspect nearby LED wires so none rubs a bolt end.",
+      "interface": "Each 30 mm canister hangs from the eight-millimetre hood floor; its lowest modelled point is z350.",
+      "caution": "These are decorative housings. Do not attach a payload, moving cable or functional lifting mechanism to them.",
+      "role": "installed",
+      "later_use": "Verify all fixed hanging scenery against the closed guard and complete tray travel during final fitting."
+    },
+    {
+      "callout": "A67",
+      "name": "70_scenery_hanging_hose_loop",
+      "phase": "10",
+      "title": "Fixed hanging hose loop",
+      "action": "Bolt the four printed hose-loop silhouettes to their hood lugs after checking the broad printed faces and thin loop sections for defects. Orient each copy as shown in the assembly view and keep the open interior unobstructed. Confirm the loops remain entirely within their fixed scenic positions when the hood is moved for service.",
+      "interface": "Four one-piece decorative loops hang from hood mounting lugs; their modelled lowest point is z356.",
+      "caution": "Any optional real flexible tubing must stay outside all moving and guard envelopes and must not be used as a handle.",
+      "role": "installed",
+      "later_use": "Remove or protect these fragile parts during hood removal and transport."
+    },
+    {
+      "callout": "A68",
+      "name": "70_scenery_claw_bridge_standoff",
+      "phase": "10",
+      "title": "High-bridge standoff",
+      "action": "Place four spacers over the shared long X-axis seam bolts inside the hood trough. Keep their bottom and top faces clean so the high bridge sits level. Guide the overhead harness around the fixed spacers, preserving access to the downlights and ensuring no wire is trapped under a clamping face.",
+      "interface": "Four OD8/ID3.4 spacers extend 34 mm from the hood floor top z388 to bridge underside z422.",
+      "caution": "The complete shared grip is 52 mm before washers/nut. Verify the proposed long bolt length with the actual assembled hardware.",
+      "role": "installed",
+      "later_use": "The two high-bridge halves clamp onto these spacers next; the claw is fitted only after the guard lid."
+    },
+    {
+      "callout": "A69",
+      "name": "70_scenery_claw_bridge_left",
+      "phase": "10",
+      "title": "High claw bridge - left half",
+      "action": "Set the left bridge half onto its two hood-trough spacers and start the shared long fasteners without final tightening. Align the centre joint with the right half and check the circular stem clearance. Support both halves level until the matching half is fitted; leave the static claw off for guard installation.",
+      "interface": "160 mm half of the overhead bridge sits at z422..428, above the hood wiring trough.",
+      "caution": "The centre is finally joined by the static claw mounting plate. Do not load the unsupported middle or use it to lift the hood.",
+      "role": "installed",
+      "later_use": "For phase 12, support the hood and both bridge halves while temporarily removing one half. Preserve its shared long-bolt, strap and spacer stack; recheck hood-seam clamping after refitting."
+    },
+    {
+      "callout": "A70",
+      "name": "70_scenery_claw_bridge_right",
+      "phase": "10",
+      "title": "High claw bridge - right half",
+      "action": "Fit the right bridge half on the remaining two spacers, align it with the left half and snug the four shared long bolts evenly. Check the centre stem opening and both top faces for alignment. Keep the central claw attachment accessible and route the overhead cable away from that removable connection.",
+      "interface": "Completes the high bridge with a 14 mm centre opening for the 12 mm static claw stem.",
+      "caution": "The bridge supports a lightweight static scenic claw only. It has no connection to the powered lift or carbonite tray.",
+      "role": "installed",
+      "later_use": "Capture the claw stem laterally between the open half-notches in phase 12. Refit the removed half and shared outer bolt stacks, then check hood-seam clamping. Reverse this supported procedure for lid access."
+    },
+    {
+      "callout": "A71",
+      "name": "70_scenery_control_console",
+      "phase": "11",
+      "title": "Control-console scenery",
+      "action": "Mount the console at the final front-left location with its service opening accessible from the rear. Feed any planned low-voltage lighting through the existing deck opening, then fasten through the two floor mounts using rear-cavity access. Keep actual operating controls distinct and accessible in their measured fittings.",
+      "interface": "Console origin is (-165,-35,210), with deck bolts at (-175,-35) and (-155,-35) and an 8 mm wire feedthrough.",
+      "caution": "The sculpted buttons are static. Installing a real switch requires a measured, suitably revised panel rather than forcing it into the decorative relief.",
+      "role": "installed",
+      "later_use": "Secure the console wiring to the fixed frame and confirm it cannot enter the moving pit."
+    },
+    {
+      "callout": "A72",
+      "name": "55_clear_guard_corner",
+      "phase": "11",
+      "title": "Clear guard corner post",
+      "action": "Bolt four posts around the pit, rotating each copy so its two sheet slots face the neighbouring sides. Measure the actual installed slot spacing before cutting the purchased 1.5 mm clear panels. Fit the panels without bowing them, and complete the real guard-switch fittings reserved from phase 06.",
+      "interface": "Corner post origins are (x +/-68, y +/-63, z210); the slots retain four purchased clear side sheets.",
+      "caution": "Printed corner posts alone do not close the guard. Measure, cut and secure the real sheets and prove the interlock with the actual assembled access panels.",
+      "role": "installed",
+      "later_use": "Attach and verify the lid frame next; complete both guard functions before enabling any automatic movement."
+    },
+    {
+      "callout": "A73",
+      "name": "56_clear_guard_lid_frame",
+      "phase": "11",
+      "title": "Clear guard lid frame",
+      "action": "Fit a measured clear sheet to the lid frame and trial-seat it on the four posts while the static claw is still removed. Finish the printed pilots and fasteners appropriately, check retention without stressing the sheet, and adjust the real interlock so an open lid removes the hardware motion permission.",
+      "interface": "148 x 138 mm frame spans z344..348; the planned 1.5 mm clear sheet above it reaches z349.5.",
+      "caution": "The nominal claw-to-lid gap is only 4.5 mm. Remove the claw before lifting the lid, and verify the real sheet/fastener stack.",
+      "role": "installed",
+      "later_use": "Final guard fit precedes the static claw and all powered commissioning tests."
+    },
+    {
+      "callout": "A74",
+      "name": "70_scenery_retracted_claw_static",
+      "phase": "12",
+      "title": "Optional retracted static claw",
+      "action": "With the lid closed, support the hood and both bridge halves. Temporarily remove one half, preserving its shared long-bolt/strap/spacer stack. Seat the claw stem laterally in the other half's open semicircular notch, plate above. Refit the second half around the stem, then secure the two claw-plate bolts and shared outer stacks; recheck hood-seam clamping.",
+      "interface": "The claw plate joins both bridge halves. Its lowest point z354 gives 4.5 mm nominal clearance above the planned lid sheet.",
+      "caution": "The wide claw ends cannot pass through the closed stem hole. Support the hood and reverse the split-bridge procedure to remove the claw before lifting the lid.",
+      "role": "optional",
+      "later_use": "Check the real jaw-to-lid gap. This is static scenery; the hidden elevator raises the carbonite prop."
+    },
+    {
+      "callout": "A75",
+      "name": "21_manual_parking_bar",
+      "phase": "12",
+      "title": "Removable parked-display prop",
+      "action": "Keep this loose U-shaped prop labelled REMOVE BEFORE MOTION. With power off and the lift supported at its intended SHOW position, place the prop on the base below the pickup pad. Confirm stable contact before leaving a static display, and remove it completely before any homing, jogging or exchange command.",
+      "interface": "The 195 mm-high prop stands on base top z6 and supports the pickup-pad underside at z201 in the SHOW pose.",
+      "caution": "This is a removable display support, not an automatic brake, travelling safety device or substitute for verified power-loss protection.",
+      "role": "loose",
+      "later_use": "Store outside the mechanism during operation; record its removal in the pre-motion check."
+    }
+  ]
+}

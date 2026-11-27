@@ -1,0 +1,740 @@
+{
+  "items": [
+    {
+      "name": "50_electronics_mounting_tray",
+      "instance": 0,
+      "stl": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "source_placement": {
+        "xyz": [
+          -126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -126,
+        85,
+        18
+      ],
+      "xyz": [
+        -126,
+        85,
+        73
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        55
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        642.0578956604004,
+        426.4357566833496
+      ],
+      "origin_anchor": [
+        642.0578956604004,
+        640.6678199768066
+      ],
+      "bbox": [
+        366.9187903404236,
+        309.4240188598633,
+        917.1969652175903,
+        543.4474945068359
+      ]
+    },
+    {
+      "name": "50_electronics_mounting_tray",
+      "instance": 1,
+      "stl": "fabrication/stl/50_electronics_mounting_tray.stl",
+      "source_placement": {
+        "xyz": [
+          126,
+          85,
+          18
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        126,
+        85,
+        18
+      ],
+      "xyz": [
+        126,
+        85,
+        73
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        55
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1800.8610248565674,
+        532.5516700744629
+      ],
+      "origin_anchor": [
+        1800.8610248565674,
+        746.7836380004883
+      ],
+      "bbox": [
+        1525.7218837738037,
+        415.53993225097656,
+        2076.0000228881836,
+        649.5633125305176
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 0,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -171,
+        58,
+        6
+      ],
+      "xyz": [
+        -171,
+        58,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        414.43591117858887,
+        719.1493034362793
+      ],
+      "origin_anchor": [
+        414.43591117858887,
+        719.1493034362793
+      ],
+      "bbox": [
+        387.6116752624512,
+        681.0402870178223,
+        441.2600040435791,
+        757.258415222168
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 1,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -171,
+        112,
+        6
+      ],
+      "xyz": [
+        -171,
+        112,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        455.8217525482178,
+        582.7146530151367
+      ],
+      "origin_anchor": [
+        455.8217525482178,
+        582.7146530151367
+      ],
+      "bbox": [
+        428.9975166320801,
+        544.605541229248,
+        482.645845413208,
+        620.8236694335938
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 2,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -81,
+        58,
+        6
+      ],
+      "xyz": [
+        -81,
+        58,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        828.2941102981567,
+        757.0478439331055
+      ],
+      "origin_anchor": [
+        828.2941102981567,
+        757.0478439331055
+      ],
+      "bbox": [
+        801.4699459075928,
+        718.9387321472168,
+        855.118203163147,
+        795.1569557189941
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 3,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          -81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -81,
+        112,
+        6
+      ],
+      "xyz": [
+        -81,
+        112,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        869.6798801422119,
+        620.6130981445312
+      ],
+      "origin_anchor": [
+        869.6798801422119,
+        620.6130981445312
+      ],
+      "bbox": [
+        842.8557872772217,
+        582.5040817260742,
+        896.5040445327759,
+        658.7222099304199
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 4,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          81,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        81,
+        58,
+        6
+      ],
+      "xyz": [
+        81,
+        58,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1573.2388973236084,
+        825.2652168273926
+      ],
+      "origin_anchor": [
+        1573.2388973236084,
+        825.2652168273926
+      ],
+      "bbox": [
+        1546.4148044586182,
+        787.1561050415039,
+        1600.063133239746,
+        863.3742809295654
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 5,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          81,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        81,
+        112,
+        6
+      ],
+      "xyz": [
+        81,
+        112,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1614.6247386932373,
+        688.8304710388184
+      ],
+      "origin_anchor": [
+        1614.6247386932373,
+        688.8304710388184
+      ],
+      "bbox": [
+        1587.800645828247,
+        650.7214546203613,
+        1641.448974609375,
+        726.939582824707
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 6,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          171,
+          58,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        171,
+        58,
+        6
+      ],
+      "xyz": [
+        171,
+        58,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        1987.09716796875,
+        863.1637573242188
+      ],
+      "origin_anchor": [
+        1987.09716796875,
+        863.1637573242188
+      ],
+      "bbox": [
+        1960.2730751037598,
+        825.0546455383301,
+        2013.9212608337402,
+        901.2728214263916
+      ]
+    },
+    {
+      "name": "51_electronics_standoff",
+      "instance": 7,
+      "stl": "fabrication/stl/51_electronics_standoff.stl",
+      "source_placement": {
+        "xyz": [
+          171,
+          112,
+          6
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        171,
+        112,
+        6
+      ],
+      "xyz": [
+        171,
+        112,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#9c9cb7",
+      "guide": true,
+      "group": "Electronics mounts",
+      "anchor": [
+        2028.483009338379,
+        726.7290115356445
+      ],
+      "origin_anchor": [
+        2028.483009338379,
+        726.7290115356445
+      ],
+      "bbox": [
+        2001.6589164733887,
+        688.6199951171875,
+        2055.307102203369,
+        764.8381233215332
+      ]
+    },
+    {
+      "name": "03_m3_angle_bracket",
+      "instance": 0,
+      "stl": "fabrication/stl/03_m3_angle_bracket.stl",
+      "source_placement": {
+        "xyz": [
+          -150,
+          -90,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -150,
+        -90,
+        0
+      ],
+      "xyz": [
+        -150,
+        -90,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        397.5749731063843,
+        1101.924467086792
+      ],
+      "origin_anchor": [
+        397.5749731063843,
+        1101.924467086792
+      ],
+      "bbox": [
+        324.00015592575073,
+        1018.9688205718994,
+        471.14975452423096,
+        1184.8801612854004
+      ]
+    },
+    {
+      "name": "52_adjustable_switch_bracket",
+      "instance": 0,
+      "stl": "fabrication/stl/52_adjustable_switch_bracket.stl",
+      "source_placement": {
+        "xyz": [
+          -55,
+          -90,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        -55,
+        -90,
+        0
+      ],
+      "xyz": [
+        -55,
+        -90,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        834.4252824783325,
+        1141.928482055664
+      ],
+      "origin_anchor": [
+        834.4252824783325,
+        1141.928482055664
+      ],
+      "bbox": [
+        752.4200677871704,
+        1060.6571674346924,
+        916.4305686950684,
+        1223.1997728347778
+      ]
+    },
+    {
+      "name": "53_limit_switch_striker",
+      "instance": 0,
+      "stl": "fabrication/stl/53_limit_switch_striker.stl",
+      "source_placement": {
+        "xyz": [
+          45,
+          -90,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        45,
+        -90,
+        0
+      ],
+      "xyz": [
+        45,
+        -90,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        1294.2678451538086,
+        1187.93306350708
+      ],
+      "origin_anchor": [
+        1294.2678451538086,
+        1187.93306350708
+      ],
+      "bbox": [
+        1239.0867233276367,
+        1125.2952575683594,
+        1349.4489669799805,
+        1250.5709409713745
+      ]
+    },
+    {
+      "name": "54_wire_clip",
+      "instance": 0,
+      "stl": "fabrication/stl/54_wire_clip.stl",
+      "source_placement": {
+        "xyz": [
+          140,
+          -90,
+          0
+        ],
+        "rx": 0,
+        "ry": 0,
+        "rz": 0
+      },
+      "base_xyz": [
+        140,
+        -90,
+        0
+      ],
+      "xyz": [
+        140,
+        -90,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "color": "#8499a8",
+      "guide": false,
+      "group": "Overhead machinery",
+      "loose": true,
+      "anchor": [
+        1731.1181545257568,
+        1247.4127292633057
+      ],
+      "origin_anchor": [
+        1731.1181545257568,
+        1247.4127292633057
+      ],
+      "bbox": [
+        1675.937032699585,
+        1204.2505264282227,
+        1786.2992763519287,
+        1290.5749559402466
+      ]
+    }
+  ],
+  "wh": [
+    2400,
+    1600
+  ]
+}

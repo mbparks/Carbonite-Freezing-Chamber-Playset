@@ -1,0 +1,7 @@
+CFC-375 R2 scenery revision
+
+The official Lucasfilm set photograph and StarWars.com film frames informed the broad circular machinery hood, hanging canisters and hose loops, rear ascending illuminated stairs, raised balcony with rounded light slots, and triple horizontal rails. All absolute sizes and four support piers are packaging decisions for this model, not claimed measurements of the film set.
+
+24 scenic designs replace the R1 luminous square columns, narrow gantry, nozzle ring and plain side rails. Existing carbonite block and console geometry are preserved. The complete model envelope is400x477x440mm including the root deck and six table contact feet. The static claw is optional and retracted; its jaws start atz354 and clear the actual1.5mm guard sheet at349.5 by4.5mm. It does not lift the prop; the concealed elevator retains that function. Remove the claw before lifting the guard lid.
+
+Exact solids, original editable source and actual STL export checks are used. The final staircase fix creates overlapping tread/riser junctions rather than edge-only contacts; the export reopens without manifold errors. Rail bolt holes are atlocal+/-42, with matching balconyholes, to clear the rearlegpads. Nominal M3 shank probes in source/verify_scenery_interfaces.py test actual assembled hole alignment. Fastener heads/nuts, print tolerance, light mixing and structural behavior require a physical prototype. No slicing, printing, powered motion or load rating is claimed.

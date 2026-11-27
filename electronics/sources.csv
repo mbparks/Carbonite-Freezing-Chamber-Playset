@@ -1,0 +1,19 @@
+id,title,url,web_ref
+S1,Pololu 2267 motor,https://www.pololu.com/product/2267,turn103069200view0
+S2,SOYO motor dimension drawing,https://www.pololu.com/file/0J714/SY42STH38-1684A.pdf,turn949958604view0
+S3,Arduino UNO R4 Minima official datasheet,https://docs.arduino.cc/resources/datasheets/ABX00080-datasheet.pdf,turn103069200view2
+S4,Pololu DRV8825 module dimensions,https://www.pololu.com/file/0J1075/drv8825-stepper-motor-driver-carrier-high-current-dimension-diagram.pdf,turn951201798view1
+S5,Pololu D36V50F5 regulator,https://www.pololu.com/product/4091,turn686721487view0
+S6,Adafruit 3919 LED strip,https://www.adafruit.com/product/3919,turn949958604search2
+S7,Pololu DRV8825 integration,https://www.pololu.com/product/2133,turn103069200view1
+S8,Texas Instruments DRV8825 datasheet,https://www.ti.com/lit/ds/symlink/drv8825.pdf,turn951201798view2
+S9,Adafruit NeoPixel power budget,https://learn.adafruit.com/adafruit-neopixel-uberguide/powering-neopixels,turn103069200view3
+S10,Adafruit NeoPixel wiring practices,https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices,turn983197209view0
+S11,HTA3D T8x2 flange nut,https://www.hta3d.com/en/t8-2-brass-flange-nut-for-8-mm-trapezoidal-lead-screw,turn533286073view2
+S12,HTA3D T8x2 screw and nut,https://www.hta3d.com/en/t8-2-o8-mm-trapezoidal-lead-screw-with-brass-nut-select-length,turn559738169view1
+S13,EZO F8-16M thrust bearing,https://www.ezo-brg.co.jp/english/product/spec.php?eid=02422&unit=mm,turn533286073view0
+S14,HTA3D 5x8 mm flexible coupling,https://www.hta3d.com/en/5-mm-to-8-mm-flexible-shaft-coupling-for-z-axis-lead-screw,turn616608750view0
+S15,RS PRO shaft collars; part 8236941,https://media.distrelec.com/Web/Downloads/_t/ds/8236976_eng_tds.pdf,turn485353571view0
+S16,Adafruit 2508 one-metre LED strip,https://www.adafruit.com/product/2508,turn949958604search1
+F1,StarWars.com Carbon Freeze Aftermath lighting analysis,https://www.starwars.com/news/studying-skywalkers-carbon-freeze,turn877272726view2
+F2,"Lucasfilm Defining Moments: I Know, official set photograph",https://www.lucasfilm.com/news/defining-moments-i-know/,turn877272726view0

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "70_scenery_hood_quadrant_SE",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:54.206960+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 97392.15285897464,
+        "bounding_box_mm": {
+          "min": [
+            0.14999999999989028,
+            -160.99993012420845,
+            0.0
+          ],
+          "max": [
+            160.99993012420845,
+            -0.15000000000003452,
+            42.0
+          ],
+          "size": [
+            160.84993012420856,
+            160.8499301242084,
+            42.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 97392.15285897952,
+          "bounding_box_mm": {
+            "min": [
+              0.14999999999989028,
+              -160.99993012420845,
+              0.0
+            ],
+            "max": [
+              160.99993012420845,
+              -0.15,
+              42.0
+            ],
+            "size": [
+              160.84993012420856,
+              160.84993012420844,
+              42.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 4.874891601502895e-09,
+          "maximum_bound_error_mm": 3.452793606584237e-14,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 4018,
+          "assembled_vertex_count": 1982,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1982,
+          "triangles": 3988,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 97383.30162981027,
+          "bounding_box_mm": {
+            "min": [
+              0.14999999999989028,
+              -160.99993012420845,
+              0.0
+            ],
+            "max": [
+              160.99993012420845,
+              -0.15000000000004118,
+              42.0
+            ],
+            "size": [
+              160.84993012420856,
+              160.8499301242084,
+              42.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 9.088236479573208e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1982,
+        "triangles": 3988,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 97383.30290005654,
+        "bounding_box_mm": {
+          "min": [
+            0.15000000596046448,
+            -160.9999237060547,
+            0.0
+          ],
+          "max": [
+            160.9999237060547,
+            -0.15000000596046448,
+            42.0
+          ],
+          "size": [
+            160.84992370009422,
+            160.84992370009422,
+            42.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/70_scenery_hood_quadrant_SE.step",
+      "role": "solid_cad",
+      "bytes": 121015,
+      "sha256": "3ba01c6ab719bb58246643c13f4da74050a4addcacb102c940b8c26beb9c8d8d"
+    },
+    {
+      "path": "fabrication/stl/70_scenery_hood_quadrant_SE.stl",
+      "role": "prototype_mesh",
+      "bytes": 199484,
+      "sha256": "09c6763b37bcf3629f87c763badd720cfe4323f4c2cef72608c9ff6cf62b0e1b"
+    },
+    {
+      "path": "previews/parts/70_scenery_hood_quadrant_SE.svg",
+      "role": "undimensioned_preview",
+      "bytes": 110857,
+      "sha256": "24c7464dbbd4e46dc5796467fc901fee50e40b2ee2cffcda7f9dc18e390d3762"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 97392.15285897464,
+    "bounding_box_mm": {
+      "min": [
+        0.14999999999989028,
+        -160.99993012420845,
+        0.0
+      ],
+      "max": [
+        160.99993012420845,
+        -0.15000000000003452,
+        42.0
+      ],
+      "size": [
+        160.84993012420856,
+        160.8499301242084,
+        42.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

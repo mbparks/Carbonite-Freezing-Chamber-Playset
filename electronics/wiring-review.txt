@@ -1,0 +1,62 @@
+CARBON-FREEZING CHAMBER - WIRING AND FAILURE REVIEW
+Revision R2, 2026-11-26
+Method: independent desk review of the final connection plan against the module documentation. No physical wiring, firmware build, electrical measurement or functional motion test was performed.
+
+The plan uses two independent hardware inhibit paths. The latching STOP opens the positive 12 V motor branch while leaving ground, controller power and lighting connected. The series guard loop controls both drivers' RESET and SLEEP inputs independently of the MCU. The X nENABLE signal also passes through a separate switch that closes only when the pickup is physically clear below the shuttle.
+
+INPUT AND OUTPUT TRUTH TABLE
+
+Signal                    Normal/allowed                         Triggered or failed state
+Z nENABLE, D6             LOW requests energized motor           HIGH disables; 10 kohm pull-up makes MCU reset disabled.
+X nENABLE, D7 path        LOW plus closed Z-clear contact         HIGH or open Z-clear contact disables X.
+Z/X NC travel inputs     LOW means intact, unactuated circuit    HIGH means actuated switch OR open/broken wire.
+START and ACK/HOME       HIGH means released                     LOW means deliberate button press.
+STOP auxiliary, A1       LOW means healthy closed-to-GND loop    HIGH means STOP or broken auxiliary wire.
+GUARDED_5V, A2           HIGH means both guards secured          LOW means open guard or broken series guard wire.
+Driver nFAULT, A3/A4     HIGH while drivers awake and healthy    LOW means fault, inhibited state or power condition needing diagnosis.
+
+A2, A3 and A4 are plain INPUT, with no MCU pull-up. A2 has the explicit 1 kohm hardware pull-down. The selected Pololu drivers pull FAULT toward SLEEP through an onboard resistor, so their FAULT signals are meaningful only after the guarded SLEEP node is high and VMOT is present. Check STOP and guard state first. Do not interpret a FAULT value with a disabled driver as a positional fact.
+
+REVIEW FINDINGS
+
+1. Logic and motor supply separation - accepted as a design.
+The UNO R4 uses 5 V logic and accepts 12 V through VIN/barrel. DRV8825 carriers accept 12 V motor power and 5 V control signals. LEDs receive an independent regulated 5 V branch. There is no external LED-buck connection to the UNO 5 V power pin. All grounds remain common. Physical polarity and rail measurements are still required.
+
+2. MCU reset or unprogrammed controller - accepted with the specified pull-ups.
+Both nENABLE pins must each have a real 10 kohm pull-up at the driver. The MCU starts with STEP signals inactive. A blank MCU therefore cannot intentionally generate motion. The future program must write the inactive enable state before configuring output direction, then remain in BOOT_LOCKED. Do not rely solely on firmware initialization: the DRV8825 ENABLE pin otherwise has a default that can energize its outputs.
+
+3. Guard removal or a broken guard-loop wire - accepted as a hardware inhibit design; physical test pending.
+Either open guard interrupts 5 V to GUARDED_5V. The 1 kohm pull-down drives both RESET and SLEEP low even if the MCU is stuck. A2 reports LOW. A short around a contact defeats this single-channel design, so protect the wiring and verify real guard action. Contacts must be electrically closed only when their guards are secured, regardless of which SPDT terminal is labelled NC or NO.
+
+4. Guard removal while the lift is high - conditional; unresolved mechanical test.
+Hardware sleep/reset removes Z holding torque. This is intentional for motion inhibition but can permit gravity descent. The complete design must prove power-loss retention or add a mechanical catch/brake before loaded automatic operation. Screw lead and published motor holding torque alone do not establish retention. The lower physical stop reduces travel but does not itself protect a tray from dropping into the shuttle.
+
+5. Independent X permission - accepted as collision reduction; not a certified interlock.
+With the pickup above CLEAR, the independent NO permission contact is open and X nENABLE is pulled HIGH. A broken wire therefore inhibits X. A shorted contact can defeat this feature; firmware must additionally require the Z position/limit sequence and never issue simultaneous axis motion. The permission switch must actuate only after the measured 15 mm release clearance is achieved, not merely when a tray appears seated.
+
+6. Broken travel-switch wire - requires transition checking.
+NC travel wiring makes a broken wire look active. Firmware must reject impossible pairs and verify release/reapproach transitions; a static HIGH is insufficient for homing. If Z_BOTTOM is active at startup while physical position is unknown, require operator inspection instead of automatically backing away into a possible obstruction. Timeouts and bounded motion remain required.
+
+7. Stepper stall or lost steps - not directly sensed by this module set.
+DRV8825 fault outputs do not report every stall or missed step. Check the expected index/limit transition within a bounded travel window and abort if absent. A move that reaches an expected step count without the corresponding sensor transition is not a successful move. Use light loads and slow commissioning. The current limit is not a calibrated pinch-force limit.
+
+8. STOP pressed and released - accepted as an architecture; functional latch is a firmware requirement.
+STOP opens the positive motor branch immediately. Its auxiliary contact changes A1. The future firmware must latch the event; releasing STOP must not cause a continuation. Keep nENABLE HIGH through the recovery process and require deliberate homing. STOP must be rated for switching the actual DC branch current; an AC-only current marking does not establish this rating.
+
+9. Driver overtemperature, overcurrent or power interruption - requires fault latch and positional invalidation.
+Either driver can remove torque. Stop step generation, mark position unknown and require inspection/homing. Do not assume the mechanical load remains fixed. Keep driver modules ventilated and test their temperature at the selected current. The 0.70 A initial phase limit is a starting value, not proof of successful lift or thermal margin.
+
+10. Coupled supply transient - mitigated, not measured.
+Each driver has a nearby 100 uF / 25 V electrolytic on VMOT. LED input has 1000 uF / 10 V and a 330 ohm data resistor at the first pixel. The scenic plan contains 43 pixels (2.58 A full-white bound); power wiring is budgeted for 48 pixels (2.88 A). The selected buck is Pololu D36V50F5, 5 V / 5.5 A nominal, with a required installed capability of at least 4 A. The future brightness cap is 80/255. Keep power distribution wiring short and do not daisy-chain motor return current through the controller. Never disconnect motor coils while powered. Inspect actual polarity and test supply sag during motion plus bright lighting.
+
+11. Timing and counter size - future firmware acceptance item.
+At 1/8 microsteps, the Z span is 120000 commanded microsteps and needs a signed 32-bit or wider position representation. Maintain at least 3 microseconds for STEP high and low periods. LED writes and button debounce must not interrupt required motor pulses. After guard closure, keep enables high and allow at least 5 ms wake-up time before reading driver health and requesting homing. No firmware is supplied in this package.
+
+12. Final coordinate reconciliation - accepted as a documented design.
+X pulley centers are (-108, -138) and (+108, -138) mm; belt center is z56 mm. X index is 110 mm. The motor face is z44 mm, mounting plate z44..50 mm, pulley z51..67 mm. Z guides are 220 mm long at z6..226 mm; lower hard stops span z21..27 mm; tower tie rods are M3 x 270 mm (two). Z motor face is z260 mm, coupling z223..248 mm, screw z3..232 mm (229 mm cut length). Bridge underside work positions are z28 CLEAR, z43 DOCK and z178 SHOW; tray top is z75 docked and z210 displayed. The sourced 8 mm-wide collars span z3..11 and z26..34 mm. The adapter underside at z38 mm leaves 4 mm above the upper collar, or 1.5 mm after 2.5 mm maximum hardware projection. Each electronics bay is 110 x 72 x 50 mm, centered at x=+/-126 mm, y=85 mm, with an actual 108 x 70 mm printed tray mounted at z18 mm. Compact driver sockets and actual terminal/wire-bend clearance require a trial fit. These are design coordinates; actual hardware fits and switch locations remain provisional.
+
+RESULT
+Desk review found no unresolved pin allocation conflict after the A2 guard-sense polarity and A3/A4 input modes were corrected. The electronics remains a module-level prototype plan. The critical physical acceptance items are correct guard operation, verified power-loss retention, actual docking/pickup clearance, switch transitions, current-limit calibration and thermal behavior. No firmware or completed electrical assembly has been tested or supplied.
+
+R2 LIGHTING RECONCILIATION
+The unchanged 43-pixel power allowance is now allocated as 24 radial floor-grille pixels, 7 hood downlights, 6 stair-riser pixels, 4 balcony-fascia pixels and 2 blue background washes. The data ranges in lighting-layout-R2.csv are a proposed future-firmware map. This does not change the UNO pin allocation, power distribution topology, driver enable logic or mechanical work coordinates. The new optical and service-wire routing remain physical acceptance items.

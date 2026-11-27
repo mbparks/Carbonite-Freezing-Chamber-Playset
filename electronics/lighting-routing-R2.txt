@@ -1,0 +1,43 @@
+CFC-375 R2 - LIGHTING LAYOUT AND ASSEMBLY
+
+Purpose
+The visible lighting follows the film's amber floor slots and rear stairs, with restrained blue light behind the dark machinery. It replaces the previous four luminous square columns. The allocation below is an original model design, not a count of lamps on the film set. Sources: https://www.starwars.com/news/studying-skywalkers-carbon-freeze and the set photograph at https://www.lucasfilm.com/news/defining-moments-i-know/ .
+
+Proposed data allocation (zero based; to implement in later firmware)
+0-23: 24 floor pixels, eight per radial band. Assign addresses by increasing radius, then by the angle order below. +X is right, +Y is rear; global angles increase from +X toward +Y. The rear locations are offset to clear the Z tower, bearing housings, deck seam straps and opaque guard-foot lands; they are not a repeated six-pixel quadrant pattern.
+  r=88 mm: 30, 150, 210, 240, 300, 330 degrees.
+  r=96 mm: 12, 168 degrees.
+  Together the six r88 pixels and two r96 pixels illuminate the inner grille band.
+  r=117 mm: 25, 45, 135, 155, 210, 240, 300, 330 degrees.
+  r=147 mm: 30, 60, 120, 150, 210, 240, 300, 330 degrees.
+Each floor cup has an 18 x 26 x 5 mm body at z192..197 and four 5 mm corner posts reaching z202, for an 18 x 26 x 10 mm overall envelope. The post tops bond beneath the diffuser; do not drill the 1.2 mm diffuser backing. The long local Y axis points radially (rotate Z by angle minus 90 degrees). Each of the four translucent quadrant diffusers has a 1.2 mm backing at z202..203.2 plus 6.2 mm-high slot keys, giving 7.4 mm total height and key tops at z209.4. The keys are 2.6 mm wide inside 3.2 mm grille slots, leaving 0.3 mm nominal clearance per side. They bring amber surfaces close to the deck top for shallow viewing angles; actual optical performance remains untested. Print with the flat backing down and keys upward, without supports on these diffuser parts. The final CAD placements control; do not move the rear cups back into the mechanism.
+24-30: 7 hood downlights. Their pockets are at r=145 mm and angles 15, 65, 115, 165, 195, 245, 295 degrees. These positions clear the pier bolts; use the final part coordinates for assembly.
+31-36: 6 rear stair-riser pixels, one for each 15 mm rise.
+37-40: 4 rear balcony-fascia pixels.
+41-42: 2 restrained blue background washes. Choose their stationary mounting and aim after the actual hood and rear structure are assembled; these are an installation allowance, not a claim of modeled optics.
+Total: 43. Supply/wiring reserve: 48. No firmware implementing these indices is included.
+
+Fit and diffusers
+Use nominal 10 mm bare 60 LED/m addressable strip, cut only at the manufacturer's marks. The hood pockets provide nominal 20.6 x 11.4 x 6 mm space around a cut segment and a 7.5 mm light window. A silicone jacket is not assumed to fit. Check solder joints, insulation, polarity markings and wire bend space on a real segment before bonding. The stair and balcony strips are accessible from their service face; final parts.json/source defines the cavities. Never pack the cavity solid with adhesive.
+
+The raised corner posts place the LED face roughly 7 mm below the diffuser backing underside, depending on the real PCB/LED thickness. This improves the available mixing distance but does not establish uniform brightness. The cup bottom at z192 is nominally 5 mm above the docked maximum payload height z187; keep wires and adhesive inside the intended envelope and verify that clearance by hand. The floor grilles contain many slots but only 24 point sources. Translucent material, surface frosting, distance and viewing angle will determine whether the light looks continuous. Print and illuminate one full quadrant first. Uniform brightness is not yet tested or promised. Wide stair diffusers also need a hot-spot check. Keep matte black masks around each diffuser so light does not leak through structural joints.
+
+Fixed wiring route
+1. Assemble and check the mechanism by hand before fitting light wiring. Keep all wiring outside the complete tray, pickup, shuttle, screw and belt motion envelopes.
+2. Feed the floor quadrants from the 5 V terminal block in the electronics bay, running fixed wire along the upper stationary perimeter. Bond the cup corner-post tops with compatible adhesive and clip the harness to the fixed deck/frame; the 1.2 mm diffuser backing is not drilled for cup screws. Put a keyed plug at each removable quadrant; keep any necessary slack behind the fixed wall rather than beneath a moving tray.
+3. Route the hood harness up one hollow fixed pipe support. The support has a 10 mm internal passage and an 8 mm deck feedthrough; allow room for insulation and the actual wires. The support centers and wire ports remain at world (+/-175,+/-90) mm. Each support foot uses local (-7,-10) and(-7,+10) mm mounting holes, with local +X pointing radially outward; the 7 mm inward shift clears the chassis flange. The console now sits at (-165,-35,210), with wire feedthrough(-165,-35) and deck mounts(-175,-35)/(-155,-35). All four support feedthroughs and the console feedthrough are already cut in the R2 deck STLs; do not drill the former R1 pattern. The support is stationary. Secure the harness before it enters the hood's open-top annular channel. Put removable plugs near the segmented hood joints, with no wire under a bolt head or structural seam.
+4. Feed the rear stair and balcony along their fixed support members, with connections accessible from below/rear. Keep stair wire out of the rear Z motor, shaft and service-cover area. Route blue wash wiring along the fixed rear balcony structure.
+5. Use a separate power branch for floor, hood, rear stair/balcony and background wash. The data line may continue through every section in the proposed order; each section also needs ground. Daisy-chained data does not imply daisy-chaining the full power current through every pixel.
+6. At the first LED input, fit the 330 ohm DIN series resistor and 1000 uF / 10 V electrolytic across LED 5 V and GND. Use the existing electrical plan's 5 V buck, input protection, common-ground scheme and STOP/guard circuits. Do not connect the buck output to the UNO 5 V pin.
+7. With motor power off, light one zone at a time and verify the index/color map. Close all covers and check for compressed wires. Then recheck every pose manually with power removed and the actual figure fitted.
+
+Power and effects
+43 x 0.06 A  = 2.58 A at the conservative all-white bound (12.9 W at 5 V). The 48-pixel reserve is 2.88 A (14.4 W). The selected nominal 5.5 A buck must provide at least 4 A sustained in the installed enclosure, verified by measurement. A future global brightness cap of 80/255 is planned; the power hardware is still sized for full white. These are calculations and starting requirements, not measured performance.
+
+Use a steady dim amber floor with slightly brighter risers during idle. Deepen the orange while the figure lowers, then use a brief, restrained reveal and return to dim amber. Blue should remain a background accent. The optional retracted claw is static scenery; the concealed elevator raises the frozen block. There is no powered claw, fog generator or synchronized sound in this electrical plan.
+
+Changes from R1 / purchase effect
+The 43 installed pixels, 48 reserve, one-metre strip purchase, two motors, two drivers, UNO, regulator, main capacitors, resistor and power adapter quantities are unchanged. Reassign the former 12 column pixels as 6 stair + 4 fascia + 2 blue. The former 7 nozzle pixels become 7 hood downlights. Remove the old square-column harnesses and their old gantry routing. Additional connectors and fixed wiring depend on the final assembled lengths; the BOM wiring/connector set remains an allowance and must be measured. Scenic fasteners/supports are revised in setup/hardware-fastener-schedule.csv; do not buy the removed R1 column/gantry hardware from an old list.
+
+Qualification status
+No physical light-transmission, thermal, wire-fit or powered motion tests have been run. No firmware, PCB or rated toy safety certification is supplied. Complete the existing commissioning acceptance checks plus the R2 scenic optical check before operation.

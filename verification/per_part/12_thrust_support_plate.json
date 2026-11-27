@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "geometry_status": "PASS",
+  "scope": "file_geometry_only",
+  "part_id": "12_thrust_support_plate",
+  "revision": "R2",
+  "units": "mm",
+  "created_utc": "2026-11-26T21:05:39.348858+00:00",
+  "software": {
+    "cadquery": "2.7.0",
+    "ezdxf": "1.4.5"
+  },
+  "metadata": {
+    "units": "mm",
+    "target": "bambulab",
+    "status": "concept"
+  },
+  "checks": [
+    {
+      "name": "input_solid",
+      "status": "PASS",
+      "details": {
+        "solid_count": 1,
+        "valid": true,
+        "volume_mm3": 7437.183676109389,
+        "bounding_box_mm": {
+          "min": [
+            -20.0,
+            -20.0,
+            0.0
+          ],
+          "max": [
+            20.0,
+            20.0,
+            5.0
+          ],
+          "size": [
+            40.0,
+            40.0,
+            5.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "step_roundtrip",
+      "status": "PASS",
+      "details": {
+        "reopened_model": {
+          "solid_count": 1,
+          "valid": true,
+          "volume_mm3": 7437.183676109376,
+          "bounding_box_mm": {
+            "min": [
+              -20.0,
+              -20.0,
+              0.0
+            ],
+            "max": [
+              20.0,
+              20.0,
+              5.0
+            ],
+            "size": [
+              40.0,
+              40.0,
+              5.0
+            ]
+          }
+        },
+        "comparison": {
+          "matches": true,
+          "volume_absolute_error_mm3": 1.2732925824820995e-11,
+          "maximum_bound_error_mm": 0.0,
+          "absolute_bound_tolerance_mm": 1e-06,
+          "absolute_volume_tolerance_mm3": 1e-06,
+          "relative_tolerance": 1e-07
+        }
+      }
+    },
+    {
+      "name": "mesh_geometry",
+      "status": "PASS",
+      "details": {
+        "settings": {
+          "linear_deflection_mm": 0.04,
+          "angular_deflection_rad": 0.15,
+          "relative_deflection": false,
+          "raw_face_vertex_count": 2390,
+          "assembled_vertex_count": 1184,
+          "seam_coordinate_grid_mm": 1e-07,
+          "maximum_shared_seam_distance_mm": 0.0,
+          "seam_note": "Only near-identical vertices from adjacent tessellated CAD faces share indices; no solid healing is performed."
+        },
+        "measurements": {
+          "vertices": 1184,
+          "triangles": 2392,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "orientation_conflicts": 0,
+          "degenerate_triangles": 0,
+          "duplicate_triangles": 0,
+          "signed_volume_mm3": 7437.708356827626,
+          "bounding_box_mm": {
+            "min": [
+              -20.0,
+              -20.0,
+              0.0
+            ],
+            "max": [
+              20.0,
+              20.0,
+              5.0
+            ],
+            "size": [
+              40.0,
+              40.0,
+              5.0
+            ]
+          },
+          "basic_manifold_check_passed": true,
+          "volume_relative_error_vs_solid": 7.054830713970904e-05
+        }
+      }
+    },
+    {
+      "name": "stl_roundtrip",
+      "status": "PASS",
+      "details": {
+        "vertices": 1184,
+        "triangles": 2392,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "orientation_conflicts": 0,
+        "degenerate_triangles": 0,
+        "duplicate_triangles": 0,
+        "signed_volume_mm3": 7437.7083677365445,
+        "bounding_box_mm": {
+          "min": [
+            -20.0,
+            -20.0,
+            0.0
+          ],
+          "max": [
+            20.0,
+            20.0,
+            5.0
+          ],
+          "size": [
+            40.0,
+            40.0,
+            5.0
+          ]
+        },
+        "basic_manifold_check_passed": true
+      }
+    },
+    {
+      "name": "svg_preview",
+      "status": "PASS",
+      "details": {
+        "note": "CAD-projected isometric preview; visual inspection remains required."
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cad/step/12_thrust_support_plate.step",
+      "role": "solid_cad",
+      "bytes": 40950,
+      "sha256": "8dd8f6a839ab65511f4942ad1e9415eb7795b57406433754d6996d64a10d4779"
+    },
+    {
+      "path": "fabrication/stl/12_thrust_support_plate.stl",
+      "role": "prototype_mesh",
+      "bytes": 119684,
+      "sha256": "81ec4bdf3d91af2f8504c94e50b122033a39fbc4056c88bfd65cf8d04118d8b3"
+    },
+    {
+      "path": "previews/parts/12_thrust_support_plate.svg",
+      "role": "undimensioned_preview",
+      "bytes": 38518,
+      "sha256": "a5cc2aeb7fbf7a8da2a9571b22d53d3178f51d45469227e68815a4993d673d78"
+    }
+  ],
+  "errors": [],
+  "unchecked": [
+    "Description, feature dimensions, and fit intent against CAD and drawing.",
+    "Drawing view, dimension, tolerance, material, and revision correctness.",
+    "Current vendor material, thickness, process, bend, and minimum-feature rules.",
+    "Structural strength, fatigue, thermal behavior, and service-load suitability.",
+    "Vendor upload preview, selected services, quoted dimensions, and manufacturing acceptance.",
+    "Mesh self-intersections and local geometric deviation from CAD are not exhaustively measured; deflection settings and basic topology are checked.",
+    "STL and OBJ are unitless formats; import their coordinates as millimetres and verify scale."
+  ],
+  "model": {
+    "solid_count": 1,
+    "valid": true,
+    "volume_mm3": 7437.183676109389,
+    "bounding_box_mm": {
+      "min": [
+        -20.0,
+        -20.0,
+        0.0
+      ],
+      "max": [
+        20.0,
+        20.0,
+        5.0
+      ],
+      "size": [
+        40.0,
+        40.0,
+        5.0
+      ]
+    }
+  },
+  "path_base": "Paths in files are relative to the project root; verified bytes were relocated without changes."
+}

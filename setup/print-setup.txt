@@ -1,0 +1,59 @@
+CFC-375 R2 - PROVISIONAL FDM PRINT SETUP
+
+Target: individual millimeter STL imports, compatible with Bambu Studio.
+Actual printer, plate, nozzle, filament and slicer profiles: not confirmed.
+Scenic hood, balcony and floor are split for printing. Check each final parts.csv
+bounding box, required orientation and support/brim footprint against the actual
+printer area. Do not infer printability from the assembled playset dimensions.
+
+STARTING SETTINGS (TO VALIDATE)
+Mechanical brackets/yoke/shuttle/trays: PETG, 0.4 mm nozzle, 0.20 mm layers,
+5 walls, 35-45% infill, at least 5 top/bottom layers.
+Walls/deck/hood/supports/rails/stairs: PLA or PETG, 0.20 mm layers, 3-4 walls,
+15-20% infill. Use PETG near warm drivers/motors. Carbonite relief: back flat,
+0.12-0.16 mm layers. Diffusers: translucent/natural/orange PETG. Feet: TPU
+or purchased rubber. Manufacturer filament profiles set temperatures/drying.
+
+FIT FIRST
+Print both 00_* coupons, the figure tray, and carbonite block before committing
+to the enclosure. Measure the rod/bearing holes and dock fit. Adjust local
+clearance, never overall scale. Check captive features before applying finish.
+
+ORIENTATION
+The STL files retain design-coordinate origins, including negative Z on some
+parts. Use Drop to plate after importing, and verify millimeter scale.
+Wall panels: outside broad face down. Deck: underside down. Carbonite: back
+flat. Yoke: inspect supported pickup pad/bearing housings. Shuttle: underside
+pads down and inspect belt-arm support removal. Hood and rear-stair cavities:
+keep the accessible service face open and inspect bridge spans; do not trap
+internal supports. Thin radial grille bars need clean top surfaces and sound
+layer bonding. Prop: lay on a broad
+side and support the small offset as needed. Per-part notes are in parts.csv.
+
+FINISHING
+Clean bores, remove burrs, keep bearing/rod/tray fits unpainted. The four pipe-support wire
+feedthroughs and the console feedthrough are already in the R2 deck STLs;
+do not drill the former R1 column/console pattern. Match-countersink the hard-stop/yoke attachment
+heads as specified in the guide. Trial-fit actual purchased fasteners. Cut guard sheet
+only after measuring the assembled channels. Use washers on printed plastic.
+
+NOT YET DONE
+No Bambu Studio import or sliced toolpath was available in this environment.
+No physical print, fit calibration, support-removal test or thermal/load test
+was performed. No print time or filament consumption is asserted.
+
+R2 FINISH AND OPTICS
+Use a dark charcoal/near-black stage, muted metallic machinery and amber
+translucent floor/riser diffusers. Add blue ambient wash at the rear rather than
+painting the whole set blue. Keep the circular collar solid and dark. Test a
+single grille quadrant for light transmission and hot spots before printing
+all diffusers. The movie-inspired appearance does not establish a scale survey
+of the actual film set.
+
+R2 FLOOR DIFFUSER ORIENTATION
+Each quarter has a 1.2 mm translucent backing plus 6.2 mm raised slot keys,
+7.4 mm total height. Print flat backing down with keys upward and no supports
+on these diffuser parts. The 2.6 mm keys fit 3.2 mm grille slots with nominal
+0.3 mm side clearance; check local fit rather than scaling the whole part.
+Key tops assemble at z209.4, 0.6 mm below the deck. The LED mixing gap remains
+approximately 7 mm to the backing underside; optical performance is untested.
